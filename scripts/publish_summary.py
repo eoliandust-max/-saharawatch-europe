@@ -19,6 +19,10 @@ def clean(obj):
 
 d=read("summary.json")
 g=read("gfs-summary.json")
+bsc=read("bsc-products.json")
+verified_dod=[e for e in bsc.get("median_dod",[]) if e.get("data_verified") and e.get("valid_time")=="verified_dashboard_label"]
+# Preserve fallback for dates when the dashboard could not provide time-verified data.
+daily_dod=verified_dod or d.get("dust",[])
 for f in g.get("forecasts",[]):
     for field in f.get("fields",{}).values():
         if f.get("lead_hours")!=0: field.pop("grid_samples",None)
@@ -30,10 +34,10 @@ for w in d.get("weather",[]):
         item["visible_text_unverified_time"]=w.get("visible_text","")[:3500]
     checks.append(item)
 summary={
-    "schema_version":1,
+    "schema_version":2,
     "workflow_run_id":os.environ.get("GITHUB_RUN_ID"),
     "published_utc":dt.datetime.now(dt.timezone.utc).isoformat(),
-    "dust":d.get("dust",[]),"dust_collection_error":d.get("error"),
+    "dust":daily_dod,"dust_collection_error":d.get("error"),"bsc_products":bsc,
     "source_checks":checks,"gfs":g,
     "dod_legend":{"source":"https://dust.aemet.es/resources/model-intercomparison-and-evaluation-of-dust-forecasts/@@images/file#page=16",
     "class_ranges":{"0.05":"0–0.1","0.15":"0.1–0.2","0.3":"0.2–0.4","0.6":"0.4–0.8","1":"0.8–1.2","1.4":"1.2–1.6","2.4":"1.6–3.2","4.8":"3.2–6.4","8.2":">6.4"},
