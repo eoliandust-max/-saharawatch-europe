@@ -15,13 +15,15 @@ permissions:
   contents: write
 concurrency:
   group: daily-evidence
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -38,11 +40,12 @@ jobs:
         run: python scripts/bsc_profiles.py
       - run: python scripts/gfs.py
       - name: Publish latest verified evidence
-        if: always()
+        if: ${{ !cancelled() }}
         run: |
           python scripts/publish_summary.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -c 'import json; d=json.load(open("latest/summary.json")); assert any(x.get("data_verified") for x in d["dust"]) or any(p.get("data_verified") for p in d.get("bsc_profiles",{}).get("points",{}).values()) or bool(d.get("gfs",{}).get("forecasts")), "No verified evidence; keep previous publication"'
           cp latest/summary.json "$RUNNER_TEMP/evidence-candidate.json"
           # The evidence is generated from this run; never merge two JSON reports.
           # Rebase by regenerating only the latest file on the current upstream HEAD.
