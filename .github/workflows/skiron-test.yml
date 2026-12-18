@@ -1,6 +1,10 @@
 name: SKIRON download test
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/skiron-test.yml'
+      - 'scripts/collect.py'
 permissions:
   contents: read
 jobs:
@@ -13,7 +17,13 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install requests pillow
+      - name: Diagnose TLS chain
+        run: |
+          timeout 25 openssl s_client -connect forecast.uoa.gr:443 -servername forecast.uoa.gr -showcerts -verify_return_error </dev/null || true
+          curl -IL --max-time 25 https://forecast.uoa.gr/maps/0day/DUST/GRID1/zoomdload/012.zoomdload.png || true
       - run: python scripts/collect.py
+        env:
+          REQUESTS_CA_BUNDLE: /etc/ssl/certs/ca-certificates.crt
       - uses: actions/upload-artifact@v4
         if: always()
         with:
