@@ -19,7 +19,7 @@ jobs:
       - run: python -m playwright install chromium
       - name: Validate selected BDRC layers through public dashboard
         run: |
-          sed -i 's/^LEADS=.*/LEADS=[24]/; s/^LEVELS=.*/LEVELS=[0,4000,8000]/' scripts/bsc_products.py
+          sed -i 's/^LEADS=.*/LEADS=[0,24]/; s/^LEVELS=.*/LEVELS=[0,4000,8000]/' scripts/bsc_products.py
           python scripts/bsc_products.py
           python - <<'PY'
           import json
