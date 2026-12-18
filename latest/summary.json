@@ -1,51 +1,41 @@
 {
-  "schema_version": 2,
-  "workflow_run_id": "50317558102",
-  "published_utc": "2026-12-18T14:49:37.376255+00:00",
+  "schema_version": 3,
+  "workflow_run_id": "50320989631",
+  "published_utc": "2026-12-18T14:59:38.014983+00:00",
   "dust": [
     {
-      "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/00_20261218_OD550_DUST.geojson",
+      "model": "median",
+      "variable": "aod",
+      "lead_hours": 0,
+      "unit": "dimensionless",
+      "height_m": null,
+      "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&step=00",
+      "displayed_variable": "Dust Optical Depth (550nm)",
+      "valid_utc": "2026-12-18T00:00:00+00:00",
+      "nominal_base_utc": "2026-12-18T00:00:00+00:00",
+      "valid_time": "verified_dashboard_label",
+      "displayed_validity": "Valid: 00h 18 Dec 2026 (H+00)",
       "file_date": "20261218",
-      "feature_count": 9,
-      "sample_properties": [
+      "layer_requests": [
         {
-          "value": 0.05,
-          "nan_data": false
-        },
-        {
-          "value": 0.15000000000000002,
-          "nan_data": false
-        },
-        {
-          "value": 0.30000000000000004,
-          "nan_data": false
-        },
-        {
-          "value": 0.6000000000000001,
-          "nan_data": false
-        },
-        {
-          "value": 1.0,
-          "nan_data": false
-        },
-        {
-          "value": 1.4,
-          "nan_data": false
-        },
-        {
-          "value": 2.4000000000000004,
-          "nan_data": false
-        },
-        {
-          "value": 4.800000000000001,
-          "nan_data": false
-        },
-        {
-          "value": 8.2,
-          "nan_data": false
+          "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/00_20261218_OD550_DUST.geojson",
+          "status": 200
         }
       ],
-      "valid_time": "unverified",
+      "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/00_20261218_OD550_DUST.geojson",
+      "http_status": 200,
+      "file_step_index": 0,
+      "feature_count": 9,
+      "nonmissing_feature_count": 7,
+      "class_values": [
+        0.05,
+        0.15000000000000002,
+        0.30000000000000004,
+        0.6000000000000001,
+        1.0,
+        1.4,
+        2.4000000000000004
+      ],
       "regions": {
         "Hungary vicinity": {
           "bounds": [
@@ -56,7 +46,14 @@
           ],
           "intersecting_class_values": [
             0.05
-          ]
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "coverage": "intersections_exist"
         },
         "Carpathian Basin": {
           "bounds": [
@@ -67,7 +64,14 @@
           ],
           "intersecting_class_values": [
             0.05
-          ]
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "coverage": "intersections_exist"
         },
         "Western Mediterranean": {
           "bounds": [
@@ -79,7 +83,18 @@
           "intersecting_class_values": [
             0.05,
             0.15000000000000002
-          ]
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.2
+            }
+          ],
+          "coverage": "intersections_exist"
         },
         "Central Mediterranean": {
           "bounds": [
@@ -91,7 +106,18 @@
           "intersecting_class_values": [
             0.05,
             0.15000000000000002
-          ]
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.2
+            }
+          ],
+          "coverage": "intersections_exist"
         },
         "Eastern Mediterranean": {
           "bounds": [
@@ -102,7 +128,14 @@
           ],
           "intersecting_class_values": [
             0.05
-          ]
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "coverage": "intersections_exist"
         },
         "North Africa": {
           "bounds": [
@@ -116,7 +149,26 @@
             0.15000000000000002,
             0.30000000000000004,
             0.6000000000000001
-          ]
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.8
+            }
+          ],
+          "coverage": "intersections_exist"
         },
         "Central Europe": {
           "bounds": [
@@ -127,7 +179,14 @@
           ],
           "intersecting_class_values": [
             0.05
-          ]
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "coverage": "intersections_exist"
         },
         "Western Europe": {
           "bounds": [
@@ -138,7 +197,14 @@
           ],
           "intersecting_class_values": [
             0.05
-          ]
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "coverage": "intersections_exist"
         }
       },
       "point_classes": {
@@ -148,14 +214,56 @@
         "Kaposvar": [
           0.05
         ]
-      }
+      },
+      "point_class_ranges": {
+        "Budapest": [
+          {
+            "lower": 0,
+            "upper": 0.1
+          }
+        ],
+        "Kaposvar": [
+          {
+            "lower": 0,
+            "upper": 0.1
+          }
+        ]
+      },
+      "data_verified": true
     },
     {
-      "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/24_20261218_OD550_DUST.geojson",
+      "model": "median",
+      "variable": "aod",
+      "lead_hours": 24,
+      "unit": "dimensionless",
+      "height_m": null,
+      "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&date=20261218&view=light&layer=countries&step=24",
+      "displayed_variable": "Dust Optical Depth (550nm)",
+      "valid_utc": "2026-12-19T00:00:00+00:00",
+      "nominal_base_utc": "2026-12-18T00:00:00+00:00",
+      "valid_time": "verified_dashboard_label",
+      "displayed_validity": "Valid: 00h 19 Dec 2026 (H+24)",
       "file_date": "20261218",
-      "filename_prefix": "24",
-      "valid_time": "unverified",
+      "layer_requests": [
+        {
+          "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/08_20261218_OD550_DUST.geojson",
+          "status": 200
+        }
+      ],
+      "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/08_20261218_OD550_DUST.geojson",
+      "http_status": 200,
+      "file_step_index": 8,
       "feature_count": 9,
+      "nonmissing_feature_count": 7,
+      "class_values": [
+        0.05,
+        0.15000000000000002,
+        0.30000000000000004,
+        0.6000000000000001,
+        1.0,
+        1.4,
+        2.4000000000000004
+      ],
       "regions": {
         "Hungary vicinity": {
           "bounds": [
@@ -166,7 +274,14 @@
           ],
           "intersecting_class_values": [
             0.05
-          ]
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "coverage": "intersections_exist"
         },
         "Carpathian Basin": {
           "bounds": [
@@ -176,9 +291,15 @@
             50
           ],
           "intersecting_class_values": [
-            0.05,
-            0.15000000000000002
-          ]
+            0.05
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "coverage": "intersections_exist"
         },
         "Western Mediterranean": {
           "bounds": [
@@ -189,7 +310,14 @@
           ],
           "intersecting_class_values": [
             0.05
-          ]
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "coverage": "intersections_exist"
         },
         "Central Mediterranean": {
           "bounds": [
@@ -202,7 +330,22 @@
             0.05,
             0.15000000000000002,
             0.30000000000000004
-          ]
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.4
+            }
+          ],
+          "coverage": "intersections_exist"
         },
         "Eastern Mediterranean": {
           "bounds": [
@@ -212,10 +355,15 @@
             42
           ],
           "intersecting_class_values": [
-            0.05,
-            0.15000000000000002,
-            0.30000000000000004
-          ]
+            0.05
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "coverage": "intersections_exist"
         },
         "North Africa": {
           "bounds": [
@@ -229,7 +377,26 @@
             0.15000000000000002,
             0.30000000000000004,
             0.6000000000000001
-          ]
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.8
+            }
+          ],
+          "coverage": "intersections_exist"
         },
         "Central Europe": {
           "bounds": [
@@ -240,7 +407,14 @@
           ],
           "intersecting_class_values": [
             0.05
-          ]
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "coverage": "intersections_exist"
         },
         "Western Europe": {
           "bounds": [
@@ -251,24 +425,2325 @@
           ],
           "intersecting_class_values": [
             0.05
-          ]
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "coverage": "intersections_exist"
         }
-      }
+      },
+      "point_classes": {
+        "Budapest": [
+          0.05
+        ],
+        "Kaposvar": [
+          0.05
+        ]
+      },
+      "point_class_ranges": {
+        "Budapest": [
+          {
+            "lower": 0,
+            "upper": 0.1
+          }
+        ],
+        "Kaposvar": [
+          {
+            "lower": 0,
+            "upper": 0.1
+          }
+        ]
+      },
+      "data_verified": true
     },
     {
-      "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/48_20261218_OD550_DUST.geojson",
-      "filename_prefix": "48",
-      "error": "404 Client Error: NOT FOUND for url: https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/48_20261218_OD550_DUST.geojson"
+      "model": "median",
+      "variable": "aod",
+      "lead_hours": 48,
+      "unit": "dimensionless",
+      "height_m": null,
+      "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&date=20261218&view=light&layer=countries&step=48",
+      "displayed_variable": "Dust Optical Depth (550nm)",
+      "valid_utc": "2026-12-20T00:00:00+00:00",
+      "nominal_base_utc": "2026-12-18T00:00:00+00:00",
+      "valid_time": "verified_dashboard_label",
+      "displayed_validity": "Valid: 00h 20 Dec 2026 (H+48)",
+      "file_date": "20261218",
+      "layer_requests": [
+        {
+          "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/16_20261218_OD550_DUST.geojson",
+          "status": 200
+        }
+      ],
+      "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/16_20261218_OD550_DUST.geojson",
+      "http_status": 200,
+      "file_step_index": 16,
+      "feature_count": 9,
+      "nonmissing_feature_count": 5,
+      "class_values": [
+        0.05,
+        0.15000000000000002,
+        0.30000000000000004,
+        0.6000000000000001,
+        1.0
+      ],
+      "regions": {
+        "Hungary vicinity": {
+          "bounds": [
+            16,
+            45.7,
+            23,
+            48.7
+          ],
+          "intersecting_class_values": [
+            0.05
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "coverage": "intersections_exist"
+        },
+        "Carpathian Basin": {
+          "bounds": [
+            15,
+            44,
+            26,
+            50
+          ],
+          "intersecting_class_values": [
+            0.05
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "coverage": "intersections_exist"
+        },
+        "Western Mediterranean": {
+          "bounds": [
+            -6,
+            35,
+            10,
+            44
+          ],
+          "intersecting_class_values": [
+            0.05
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "coverage": "intersections_exist"
+        },
+        "Central Mediterranean": {
+          "bounds": [
+            10,
+            30,
+            20,
+            45
+          ],
+          "intersecting_class_values": [
+            0.05,
+            0.15000000000000002,
+            0.30000000000000004
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.4
+            }
+          ],
+          "coverage": "intersections_exist"
+        },
+        "Eastern Mediterranean": {
+          "bounds": [
+            20,
+            30,
+            36,
+            42
+          ],
+          "intersecting_class_values": [
+            0.05,
+            0.15000000000000002
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.2
+            }
+          ],
+          "coverage": "intersections_exist"
+        },
+        "North Africa": {
+          "bounds": [
+            -15,
+            20,
+            35,
+            35
+          ],
+          "intersecting_class_values": [
+            0.05,
+            0.15000000000000002,
+            0.30000000000000004,
+            0.6000000000000001
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.8
+            }
+          ],
+          "coverage": "intersections_exist"
+        },
+        "Central Europe": {
+          "bounds": [
+            8,
+            47,
+            25,
+            55
+          ],
+          "intersecting_class_values": [
+            0.05
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "coverage": "intersections_exist"
+        },
+        "Western Europe": {
+          "bounds": [
+            -10,
+            43,
+            8,
+            55
+          ],
+          "intersecting_class_values": [
+            0.05
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "coverage": "intersections_exist"
+        }
+      },
+      "point_classes": {
+        "Budapest": [
+          0.05
+        ],
+        "Kaposvar": [
+          0.05
+        ]
+      },
+      "point_class_ranges": {
+        "Budapest": [
+          {
+            "lower": 0,
+            "upper": 0.1
+          }
+        ],
+        "Kaposvar": [
+          {
+            "lower": 0,
+            "upper": 0.1
+          }
+        ]
+      },
+      "data_verified": true
     },
     {
-      "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/72_20261218_OD550_DUST.geojson",
-      "filename_prefix": "72",
-      "error": "404 Client Error: NOT FOUND for url: https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/72_20261218_OD550_DUST.geojson"
+      "model": "median",
+      "variable": "aod",
+      "lead_hours": 72,
+      "unit": "dimensionless",
+      "height_m": null,
+      "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&date=20261218&view=light&layer=countries&step=72",
+      "displayed_variable": "Dust Optical Depth (550nm)",
+      "valid_utc": "2026-12-21T00:00:00+00:00",
+      "nominal_base_utc": "2026-12-18T00:00:00+00:00",
+      "valid_time": "verified_dashboard_label",
+      "displayed_validity": "Valid: 00h 21 Dec 2026 (H+72)",
+      "file_date": "20261218",
+      "layer_requests": [
+        {
+          "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/24_20261218_OD550_DUST.geojson",
+          "status": 200
+        }
+      ],
+      "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/24_20261218_OD550_DUST.geojson",
+      "http_status": 200,
+      "file_step_index": 24,
+      "feature_count": 9,
+      "nonmissing_feature_count": 4,
+      "class_values": [
+        0.05,
+        0.15000000000000002,
+        0.30000000000000004,
+        0.6000000000000001
+      ],
+      "regions": {
+        "Hungary vicinity": {
+          "bounds": [
+            16,
+            45.7,
+            23,
+            48.7
+          ],
+          "intersecting_class_values": [
+            0.05
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "coverage": "intersections_exist"
+        },
+        "Carpathian Basin": {
+          "bounds": [
+            15,
+            44,
+            26,
+            50
+          ],
+          "intersecting_class_values": [
+            0.05,
+            0.15000000000000002
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.2
+            }
+          ],
+          "coverage": "intersections_exist"
+        },
+        "Western Mediterranean": {
+          "bounds": [
+            -6,
+            35,
+            10,
+            44
+          ],
+          "intersecting_class_values": [
+            0.05
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "coverage": "intersections_exist"
+        },
+        "Central Mediterranean": {
+          "bounds": [
+            10,
+            30,
+            20,
+            45
+          ],
+          "intersecting_class_values": [
+            0.05,
+            0.15000000000000002,
+            0.30000000000000004
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.4
+            }
+          ],
+          "coverage": "intersections_exist"
+        },
+        "Eastern Mediterranean": {
+          "bounds": [
+            20,
+            30,
+            36,
+            42
+          ],
+          "intersecting_class_values": [
+            0.05,
+            0.15000000000000002,
+            0.30000000000000004
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.4
+            }
+          ],
+          "coverage": "intersections_exist"
+        },
+        "North Africa": {
+          "bounds": [
+            -15,
+            20,
+            35,
+            35
+          ],
+          "intersecting_class_values": [
+            0.05,
+            0.15000000000000002,
+            0.30000000000000004,
+            0.6000000000000001
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.8
+            }
+          ],
+          "coverage": "intersections_exist"
+        },
+        "Central Europe": {
+          "bounds": [
+            8,
+            47,
+            25,
+            55
+          ],
+          "intersecting_class_values": [
+            0.05
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "coverage": "intersections_exist"
+        },
+        "Western Europe": {
+          "bounds": [
+            -10,
+            43,
+            8,
+            55
+          ],
+          "intersecting_class_values": [
+            0.05
+          ],
+          "intersecting_class_ranges": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "coverage": "intersections_exist"
+        }
+      },
+      "point_classes": {
+        "Budapest": [
+          0.05
+        ],
+        "Kaposvar": [
+          0.05
+        ]
+      },
+      "point_class_ranges": {
+        "Budapest": [
+          {
+            "lower": 0,
+            "upper": 0.1
+          }
+        ],
+        "Kaposvar": [
+          {
+            "lower": 0,
+            "upper": 0.1
+          }
+        ]
+      },
+      "data_verified": true
     }
   ],
   "dust_collection_error": null,
   "bsc_products": {
-    "error": "FileNotFoundError(2, 'No such file or directory')"
+    "retrieved_utc": "2026-12-18T14:59:05.622425+00:00",
+    "provider": "WMO Barcelona Dust Regional Center and SDS-WAS NAMEE partners",
+    "documentation": "https://dust.aemet.es/products/user-guide",
+    "median_dod": [
+      {
+        "model": "median",
+        "variable": "aod",
+        "lead_hours": 0,
+        "unit": "dimensionless",
+        "height_m": null,
+        "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&step=00",
+        "displayed_variable": "Dust Optical Depth (550nm)",
+        "valid_utc": "2026-12-18T00:00:00+00:00",
+        "nominal_base_utc": "2026-12-18T00:00:00+00:00",
+        "valid_time": "verified_dashboard_label",
+        "displayed_validity": "Valid: 00h 18 Dec 2026 (H+00)",
+        "file_date": "20261218",
+        "layer_requests": [
+          {
+            "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/00_20261218_OD550_DUST.geojson",
+            "status": 200
+          }
+        ],
+        "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/00_20261218_OD550_DUST.geojson",
+        "http_status": 200,
+        "file_step_index": 0,
+        "feature_count": 9,
+        "nonmissing_feature_count": 7,
+        "class_values": [
+          0.05,
+          0.15000000000000002,
+          0.30000000000000004,
+          0.6000000000000001,
+          1.0,
+          1.4,
+          2.4000000000000004
+        ],
+        "regions": {
+          "Hungary vicinity": {
+            "bounds": [
+              16,
+              45.7,
+              23,
+              48.7
+            ],
+            "intersecting_class_values": [
+              0.05
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Carpathian Basin": {
+            "bounds": [
+              15,
+              44,
+              26,
+              50
+            ],
+            "intersecting_class_values": [
+              0.05
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Western Mediterranean": {
+            "bounds": [
+              -6,
+              35,
+              10,
+              44
+            ],
+            "intersecting_class_values": [
+              0.05,
+              0.15000000000000002
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Central Mediterranean": {
+            "bounds": [
+              10,
+              30,
+              20,
+              45
+            ],
+            "intersecting_class_values": [
+              0.05,
+              0.15000000000000002
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Eastern Mediterranean": {
+            "bounds": [
+              20,
+              30,
+              36,
+              42
+            ],
+            "intersecting_class_values": [
+              0.05
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "North Africa": {
+            "bounds": [
+              -15,
+              20,
+              35,
+              35
+            ],
+            "intersecting_class_values": [
+              0.05,
+              0.15000000000000002,
+              0.30000000000000004,
+              0.6000000000000001
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.8
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Central Europe": {
+            "bounds": [
+              8,
+              47,
+              25,
+              55
+            ],
+            "intersecting_class_values": [
+              0.05
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Western Europe": {
+            "bounds": [
+              -10,
+              43,
+              8,
+              55
+            ],
+            "intersecting_class_values": [
+              0.05
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              }
+            ],
+            "coverage": "intersections_exist"
+          }
+        },
+        "point_classes": {
+          "Budapest": [
+            0.05
+          ],
+          "Kaposvar": [
+            0.05
+          ]
+        },
+        "point_class_ranges": {
+          "Budapest": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "Kaposvar": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ]
+        },
+        "data_verified": true
+      },
+      {
+        "model": "median",
+        "variable": "aod",
+        "lead_hours": 24,
+        "unit": "dimensionless",
+        "height_m": null,
+        "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&date=20261218&view=light&layer=countries&step=24",
+        "displayed_variable": "Dust Optical Depth (550nm)",
+        "valid_utc": "2026-12-19T00:00:00+00:00",
+        "nominal_base_utc": "2026-12-18T00:00:00+00:00",
+        "valid_time": "verified_dashboard_label",
+        "displayed_validity": "Valid: 00h 19 Dec 2026 (H+24)",
+        "file_date": "20261218",
+        "layer_requests": [
+          {
+            "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/08_20261218_OD550_DUST.geojson",
+            "status": 200
+          }
+        ],
+        "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/08_20261218_OD550_DUST.geojson",
+        "http_status": 200,
+        "file_step_index": 8,
+        "feature_count": 9,
+        "nonmissing_feature_count": 7,
+        "class_values": [
+          0.05,
+          0.15000000000000002,
+          0.30000000000000004,
+          0.6000000000000001,
+          1.0,
+          1.4,
+          2.4000000000000004
+        ],
+        "regions": {
+          "Hungary vicinity": {
+            "bounds": [
+              16,
+              45.7,
+              23,
+              48.7
+            ],
+            "intersecting_class_values": [
+              0.05
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Carpathian Basin": {
+            "bounds": [
+              15,
+              44,
+              26,
+              50
+            ],
+            "intersecting_class_values": [
+              0.05
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Western Mediterranean": {
+            "bounds": [
+              -6,
+              35,
+              10,
+              44
+            ],
+            "intersecting_class_values": [
+              0.05
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Central Mediterranean": {
+            "bounds": [
+              10,
+              30,
+              20,
+              45
+            ],
+            "intersecting_class_values": [
+              0.05,
+              0.15000000000000002,
+              0.30000000000000004
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Eastern Mediterranean": {
+            "bounds": [
+              20,
+              30,
+              36,
+              42
+            ],
+            "intersecting_class_values": [
+              0.05
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "North Africa": {
+            "bounds": [
+              -15,
+              20,
+              35,
+              35
+            ],
+            "intersecting_class_values": [
+              0.05,
+              0.15000000000000002,
+              0.30000000000000004,
+              0.6000000000000001
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.8
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Central Europe": {
+            "bounds": [
+              8,
+              47,
+              25,
+              55
+            ],
+            "intersecting_class_values": [
+              0.05
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Western Europe": {
+            "bounds": [
+              -10,
+              43,
+              8,
+              55
+            ],
+            "intersecting_class_values": [
+              0.05
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              }
+            ],
+            "coverage": "intersections_exist"
+          }
+        },
+        "point_classes": {
+          "Budapest": [
+            0.05
+          ],
+          "Kaposvar": [
+            0.05
+          ]
+        },
+        "point_class_ranges": {
+          "Budapest": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "Kaposvar": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ]
+        },
+        "data_verified": true
+      },
+      {
+        "model": "median",
+        "variable": "aod",
+        "lead_hours": 48,
+        "unit": "dimensionless",
+        "height_m": null,
+        "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&date=20261218&view=light&layer=countries&step=48",
+        "displayed_variable": "Dust Optical Depth (550nm)",
+        "valid_utc": "2026-12-20T00:00:00+00:00",
+        "nominal_base_utc": "2026-12-18T00:00:00+00:00",
+        "valid_time": "verified_dashboard_label",
+        "displayed_validity": "Valid: 00h 20 Dec 2026 (H+48)",
+        "file_date": "20261218",
+        "layer_requests": [
+          {
+            "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/16_20261218_OD550_DUST.geojson",
+            "status": 200
+          }
+        ],
+        "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/16_20261218_OD550_DUST.geojson",
+        "http_status": 200,
+        "file_step_index": 16,
+        "feature_count": 9,
+        "nonmissing_feature_count": 5,
+        "class_values": [
+          0.05,
+          0.15000000000000002,
+          0.30000000000000004,
+          0.6000000000000001,
+          1.0
+        ],
+        "regions": {
+          "Hungary vicinity": {
+            "bounds": [
+              16,
+              45.7,
+              23,
+              48.7
+            ],
+            "intersecting_class_values": [
+              0.05
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Carpathian Basin": {
+            "bounds": [
+              15,
+              44,
+              26,
+              50
+            ],
+            "intersecting_class_values": [
+              0.05
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Western Mediterranean": {
+            "bounds": [
+              -6,
+              35,
+              10,
+              44
+            ],
+            "intersecting_class_values": [
+              0.05
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Central Mediterranean": {
+            "bounds": [
+              10,
+              30,
+              20,
+              45
+            ],
+            "intersecting_class_values": [
+              0.05,
+              0.15000000000000002,
+              0.30000000000000004
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Eastern Mediterranean": {
+            "bounds": [
+              20,
+              30,
+              36,
+              42
+            ],
+            "intersecting_class_values": [
+              0.05,
+              0.15000000000000002
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "North Africa": {
+            "bounds": [
+              -15,
+              20,
+              35,
+              35
+            ],
+            "intersecting_class_values": [
+              0.05,
+              0.15000000000000002,
+              0.30000000000000004,
+              0.6000000000000001
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.8
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Central Europe": {
+            "bounds": [
+              8,
+              47,
+              25,
+              55
+            ],
+            "intersecting_class_values": [
+              0.05
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Western Europe": {
+            "bounds": [
+              -10,
+              43,
+              8,
+              55
+            ],
+            "intersecting_class_values": [
+              0.05
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              }
+            ],
+            "coverage": "intersections_exist"
+          }
+        },
+        "point_classes": {
+          "Budapest": [
+            0.05
+          ],
+          "Kaposvar": [
+            0.05
+          ]
+        },
+        "point_class_ranges": {
+          "Budapest": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "Kaposvar": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ]
+        },
+        "data_verified": true
+      },
+      {
+        "model": "median",
+        "variable": "aod",
+        "lead_hours": 72,
+        "unit": "dimensionless",
+        "height_m": null,
+        "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&date=20261218&view=light&layer=countries&step=72",
+        "displayed_variable": "Dust Optical Depth (550nm)",
+        "valid_utc": "2026-12-21T00:00:00+00:00",
+        "nominal_base_utc": "2026-12-18T00:00:00+00:00",
+        "valid_time": "verified_dashboard_label",
+        "displayed_validity": "Valid: 00h 21 Dec 2026 (H+72)",
+        "file_date": "20261218",
+        "layer_requests": [
+          {
+            "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/24_20261218_OD550_DUST.geojson",
+            "status": 200
+          }
+        ],
+        "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/24_20261218_OD550_DUST.geojson",
+        "http_status": 200,
+        "file_step_index": 24,
+        "feature_count": 9,
+        "nonmissing_feature_count": 4,
+        "class_values": [
+          0.05,
+          0.15000000000000002,
+          0.30000000000000004,
+          0.6000000000000001
+        ],
+        "regions": {
+          "Hungary vicinity": {
+            "bounds": [
+              16,
+              45.7,
+              23,
+              48.7
+            ],
+            "intersecting_class_values": [
+              0.05
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Carpathian Basin": {
+            "bounds": [
+              15,
+              44,
+              26,
+              50
+            ],
+            "intersecting_class_values": [
+              0.05,
+              0.15000000000000002
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Western Mediterranean": {
+            "bounds": [
+              -6,
+              35,
+              10,
+              44
+            ],
+            "intersecting_class_values": [
+              0.05
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Central Mediterranean": {
+            "bounds": [
+              10,
+              30,
+              20,
+              45
+            ],
+            "intersecting_class_values": [
+              0.05,
+              0.15000000000000002,
+              0.30000000000000004
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Eastern Mediterranean": {
+            "bounds": [
+              20,
+              30,
+              36,
+              42
+            ],
+            "intersecting_class_values": [
+              0.05,
+              0.15000000000000002,
+              0.30000000000000004
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "North Africa": {
+            "bounds": [
+              -15,
+              20,
+              35,
+              35
+            ],
+            "intersecting_class_values": [
+              0.05,
+              0.15000000000000002,
+              0.30000000000000004,
+              0.6000000000000001
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.8
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Central Europe": {
+            "bounds": [
+              8,
+              47,
+              25,
+              55
+            ],
+            "intersecting_class_values": [
+              0.05
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              }
+            ],
+            "coverage": "intersections_exist"
+          },
+          "Western Europe": {
+            "bounds": [
+              -10,
+              43,
+              8,
+              55
+            ],
+            "intersecting_class_values": [
+              0.05
+            ],
+            "intersecting_class_ranges": [
+              {
+                "lower": 0,
+                "upper": 0.1
+              }
+            ],
+            "coverage": "intersections_exist"
+          }
+        },
+        "point_classes": {
+          "Budapest": [
+            0.05
+          ],
+          "Kaposvar": [
+            0.05
+          ]
+        },
+        "point_class_ranges": {
+          "Budapest": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ],
+          "Kaposvar": [
+            {
+              "lower": 0,
+              "upper": 0.1
+            }
+          ]
+        },
+        "data_verified": true
+      }
+    ],
+    "monarch_concentration": [],
+    "monarch_load": [],
+    "errors": [],
+    "method": "Public dashboard rendered labels paired with captured dashboard GeoJSON responses; no numerical model files or credentials.",
+    "height_reference": "Dashboard labels in meters; MSL/AGL not explicitly established in the inspected guide. Surface is distinct from elevated levels.",
+    "time_note": "Displayed H+xx is the dashboard forecast step. Nominal base is derived from the displayed valid time minus lead, not individual contributing model initialization. MULTI-MODEL is updated multiple times a day. MONARCH H+00 AOD/surface concentration may use the previous-day analysis per BDRC guide.",
+    "selected_date": "20261218",
+    "monarch_note": "MONARCH public point-profile charts are collected separately by bsc_profiles.py; map canvas is not a classified GeoJSON layer."
+  },
+  "bsc_profiles": {
+    "retrieved_utc": "2026-12-18T14:59:20.792557+00:00",
+    "provider": "WMO Barcelona Dust Regional Center and SDS-WAS NAMEE partners",
+    "model": "MONARCH",
+    "unit": "ug/m3",
+    "method": "Public dashboard point profile chart (visually rendered Plotly contour); only concentration classes exported.",
+    "points": {
+      "Budapest": {
+        "requested_lat": 47.5,
+        "requested_lon": 19.04,
+        "actual_lat": 47.61,
+        "actual_lon": 18.98,
+        "title": "Dust Conc. (µg/m³) vertical profile @ lat = 47.61º N and lon = 18.98º E",
+        "height_axis_title": "meters",
+        "surface_crosscheck": {
+          "valid_utc": "2026-12-19T00:00:00+00:00",
+          "agreement": true
+        },
+        "height_m": [
+          0.0,
+          250.0,
+          500.0,
+          750.0,
+          1000.0,
+          1500.0,
+          2000.0,
+          3000.0,
+          4000.0,
+          5000.0,
+          6000.0,
+          8000.0,
+          10000.0,
+          12000.0
+        ],
+        "valid_utc": [
+          "2026-12-18T03:00:00+00:00",
+          "2026-12-18T06:00:00+00:00",
+          "2026-12-18T09:00:00+00:00",
+          "2026-12-18T12:00:00+00:00",
+          "2026-12-18T15:00:00+00:00",
+          "2026-12-18T18:00:00+00:00",
+          "2026-12-18T21:00:00+00:00",
+          "2026-12-19T00:00:00+00:00",
+          "2026-12-19T03:00:00+00:00",
+          "2026-12-19T06:00:00+00:00",
+          "2026-12-19T09:00:00+00:00",
+          "2026-12-19T12:00:00+00:00",
+          "2026-12-19T15:00:00+00:00",
+          "2026-12-19T18:00:00+00:00",
+          "2026-12-19T21:00:00+00:00",
+          "2026-12-20T00:00:00+00:00",
+          "2026-12-20T03:00:00+00:00",
+          "2026-12-20T06:00:00+00:00",
+          "2026-12-20T09:00:00+00:00",
+          "2026-12-20T12:00:00+00:00",
+          "2026-12-20T15:00:00+00:00",
+          "2026-12-20T18:00:00+00:00",
+          "2026-12-20T21:00:00+00:00",
+          "2026-12-21T00:00:00+00:00"
+        ],
+        "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=concentration&model=monarch&date=20261218&view=light&layer=countries&step=24",
+        "data_verified": true,
+        "time_note": "Chart x-axis timestamps interpreted in UTC in accordance with the dashboard's explicit UTC popup and forecast step labels.",
+        "class_lower_ug_m3_by_height_time": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            20,
+            20
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            20,
+            20
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            5,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "Kaposvar": {
+        "requested_lat": 46.36,
+        "requested_lon": 17.79,
+        "actual_lat": 46.41,
+        "actual_lon": 17.75,
+        "title": "Dust Conc. (µg/m³) vertical profile @ lat = 46.41º N and lon = 17.75º E",
+        "height_axis_title": "meters",
+        "surface_crosscheck": {
+          "valid_utc": "2026-12-19T00:00:00+00:00",
+          "agreement": true
+        },
+        "height_m": [
+          0.0,
+          250.0,
+          500.0,
+          750.0,
+          1000.0,
+          1500.0,
+          2000.0,
+          3000.0,
+          4000.0,
+          5000.0,
+          6000.0,
+          8000.0,
+          10000.0,
+          12000.0
+        ],
+        "valid_utc": [
+          "2026-12-18T03:00:00+00:00",
+          "2026-12-18T06:00:00+00:00",
+          "2026-12-18T09:00:00+00:00",
+          "2026-12-18T12:00:00+00:00",
+          "2026-12-18T15:00:00+00:00",
+          "2026-12-18T18:00:00+00:00",
+          "2026-12-18T21:00:00+00:00",
+          "2026-12-19T00:00:00+00:00",
+          "2026-12-19T03:00:00+00:00",
+          "2026-12-19T06:00:00+00:00",
+          "2026-12-19T09:00:00+00:00",
+          "2026-12-19T12:00:00+00:00",
+          "2026-12-19T15:00:00+00:00",
+          "2026-12-19T18:00:00+00:00",
+          "2026-12-19T21:00:00+00:00",
+          "2026-12-20T00:00:00+00:00",
+          "2026-12-20T03:00:00+00:00",
+          "2026-12-20T06:00:00+00:00",
+          "2026-12-20T09:00:00+00:00",
+          "2026-12-20T12:00:00+00:00",
+          "2026-12-20T15:00:00+00:00",
+          "2026-12-20T18:00:00+00:00",
+          "2026-12-20T21:00:00+00:00",
+          "2026-12-21T00:00:00+00:00"
+        ],
+        "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=concentration&model=monarch&date=20261218&view=light&layer=countries&step=24",
+        "data_verified": true,
+        "time_note": "Chart x-axis timestamps interpreted in UTC in accordance with the dashboard's explicit UTC popup and forecast step labels.",
+        "class_lower_ug_m3_by_height_time": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "errors": [],
+    "class_encoding": {
+      "bounds_ug_m3": [
+        0,
+        5,
+        20,
+        50,
+        200,
+        500,
+        2000,
+        5000,
+        20000
+      ],
+      "note": "Matrix rows = height_m; columns = valid_utc. Each number is the class lower bound; upper bound is the next legend boundary, final class open-ended. Null is missing, not zero. Height reference MSL/AGL not confirmed; zero row is surface. Point forecast, not an areal or integrated mass estimate."
+    },
+    "documentation": "https://dust.aemet.es/products/user-guide"
   },
   "source_checks": [
     {
