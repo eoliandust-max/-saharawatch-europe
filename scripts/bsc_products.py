@@ -21,7 +21,7 @@ POINTS={"Budapest":(19.04,47.5),"Kaposvar":(17.79,46.36)}
 # Class ranges from the BDRC user guide and SDS-WAS published palette.
 DOD_BOUNDS=[0,.1,.2,.4,.8,1.2,1.6,3.2,6.4]
 CONC_BOUNDS=[0,5,20,50,200,500,2000,5000,20000]
-LEADS=[0,12,24,48,72]
+LEADS=[0,24,48,72]
 LEVELS=[0,1000,3000,4000,6000,8000,10000,12000]
 DEADLINE=time.monotonic()+360
 report={"retrieved_utc":dt.datetime.now(UTC).isoformat(),"provider":"WMO Barcelona Dust Regional Center and SDS-WAS NAMEE partners","documentation":GUIDE,"median_dod":[],"monarch_concentration":[],"monarch_load":[],"errors":[],"method":"Public dashboard rendered labels paired with captured dashboard GeoJSON responses; no numerical model files or credentials.","height_reference":"Dashboard labels in meters; MSL/AGL not explicitly established in the inspected guide. Surface is distinct from elevated levels.","time_note":"Displayed H+xx is the dashboard forecast step. Nominal base is derived from the displayed valid time minus lead, not individual contributing model initialization. MULTI-MODEL is updated multiple times a day. MONARCH H+00 AOD/surface concentration may use the previous-day analysis per BDRC guide."}
@@ -118,6 +118,10 @@ def collect(page,events,start,model,var,lead,level=None):
         if len(candidates)!=1:
             raise ValueError(f"Expected exactly one newly requested {model} GeoJSON layer; received {len(candidates)}")
         r=next(iter(candidates.values()));e["url"]=r.url;e["http_status"]=r.status
+        m=re.search(r"/(\d{2})_(\d{8})_OD550_DUST\.geojson$",urlparse(r.url).path)
+        if var=="aod" and model=="median":
+            if not m or int(m.group(1))*3 != lead or m.group(2)!=e["file_date"]: raise ValueError("GeoJSON filename inconsistent with displayed validity / expected three-hour index")
+            e["file_step_index"]=int(m.group(1))
         if r.status!=200: raise ValueError(f"Dashboard layer HTTP {r.status}")
         data=r.json()
         e.update(summarize_features(data,DOD_BOUNDS if var=="aod" else CONC_BOUNDS if var=="concentration" else None))
@@ -163,31 +167,7 @@ def run():
             except Exception as exc:
                 report["median_dod"].append({"lead_hours":lead,"data_verified":False,"error":str(exc)})
         report["selected_date"]=date
-        # Independent MONARCH vertical levels, not the multi-model surface product.
-        for lead in LEADS:
-            if time.monotonic()>DEADLINE: break
-            try:
-                start=navigate(page,events,"monarch","concentration",lead,date)
-                e=collect(page,events,start,"monarch","concentration",lead,0)
-                report["monarch_concentration"].append(e)
-                checkpoint()
-                print("BDRC MONARCH",lead,0,e.get("url"),e.get("data_verified"),e.get("error",""),flush=True)
-                # The guide states H+00 availability is surface-only; use H+12 onwards for heights.
-                if lead==0: continue
-                if not e.get("valid_utc"): continue
-                for level in LEVELS[1:]:
-                    if time.monotonic()>DEADLINE: break
-                    try:
-                        start=len(events)
-                        page.locator("#monarch-levels-slider-container").get_by_text(str(level),exact=True).click(timeout=15000)
-                        e=collect(page,events,start,"monarch","concentration",lead,level)
-                    except Exception as exc:
-                        e={"model":"monarch","variable":"concentration","lead_hours":lead,"height_m":level,"unit":"ug/m3","data_verified":False,"error":str(exc)}
-                    report["monarch_concentration"].append(e)
-                    checkpoint()
-                    print("BDRC MONARCH",lead,level,e.get("url"),e.get("data_verified"),e.get("error",""),flush=True)
-            except Exception as exc:
-                report["monarch_concentration"].append({"lead_hours":lead,"data_verified":False,"error":str(exc)})
+        report["monarch_note"]="MONARCH public point-profile charts are collected separately by bsc_profiles.py; map canvas is not a classified GeoJSON layer."
         if time.monotonic()>DEADLINE: report["errors"].append("BDRC collection reached time budget; remaining products are missing, not zero")
         browser.close()
 
