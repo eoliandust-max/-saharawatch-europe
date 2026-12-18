@@ -22,14 +22,18 @@ for offset in (0,1):
         break
     except Exception as e:
         report["dust"].append({"url":url,"error":str(e)})
-# Public model point forecasts, not observed synoptic charts.
-for name,lat,lon in [("Hungary",47.1,19.5),("Western Mediterranean",38,2),("Central Mediterranean",36,15),("Eastern Mediterranean",34,28),("North Africa",28,10),("Atlantic",45,-20),("Central Europe",50,15)]:
-    try:
-        params={"latitude":lat,"longitude":lon,"hourly":"pressure_msl,cloud_cover,temperature_2m,temperature_850hPa,geopotential_height_500hPa,wind_speed_300hPa,wind_direction_300hPa,wind_speed_850hPa,wind_direction_850hPa","forecast_days":4,"models":"ecmwf_ifs025","timezone":"GMT"}
-        r=s.get("https://api.open-meteo.com/v1/forecast",params=params,timeout=45);r.raise_for_status()
-        d=r.json(); h=d["hourly"]
-        rows=[{k:v[i] for k,v in h.items()} for i in range(0,len(h["time"]),6)]
-        report["weather"].append({"region":name,"source":r.url,"units":d.get("hourly_units"),"samples":rows})
-    except Exception as e: report["weather"].append({"region":name,"error":str(e)})
+from playwright.sync_api import sync_playwright
+with sync_playwright() as p:
+    browser=p.chromium.launch()
+    page=browser.new_page(viewport={"width":1600,"height":1200})
+    for name,url in [("HungaroMet","https://www.met.hu/idojaras/elorejelzes/"),("ECMWF","https://charts.ecmwf.int/"),("DWD","https://www.dwd.de/EN/weather/weather_climate_local/europe_forecast/europe_forecast_node.html"),("CAMS","https://atmosphere.copernicus.eu/charts/packages/cams/")]:
+        try:
+            response=page.goto(url,wait_until="domcontentloaded",timeout=45000)
+            page.wait_for_timeout(5000)
+            body=page.locator("body").inner_text(timeout=10000)
+            page.screenshot(path=str(out/f"{name}.png"),full_page=True)
+            report["weather"].append({"source":name,"url":page.url,"status":response.status,"visible_text":body[:16000],"chart_verified":False})
+        except Exception as e: report["weather"].append({"source":name,"error":str(e)})
+    browser.close()
 (out/"summary.json").write_text(json.dumps(report,indent=2,ensure_ascii=False))
 print(json.dumps(report,ensure_ascii=False))
