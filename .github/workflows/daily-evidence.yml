@@ -43,12 +43,26 @@ jobs:
           python scripts/publish_summary.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add latest/summary.json
-          if ! git diff --cached --quiet; then
+          cp latest/summary.json "$RUNNER_TEMP/evidence-candidate.json"
+          # The evidence is generated from this run; never merge two JSON reports.
+          # Rebase by regenerating only the latest file on the current upstream HEAD.
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            if python -c 'import json,sys,pathlib; p=pathlib.Path("latest/summary.json"); sys.exit(0 if p.exists() and json.loads(p.read_text()).get("published_utc","") >= json.loads(pathlib.Path(sys.argv[1]).read_text()).get("published_utc","") else 1)' "$RUNNER_TEMP/evidence-candidate.json"; then
+              echo "A newer evidence publication is already present; skipping stale candidate."
+              exit 0
+            fi
+            mkdir -p latest
+            cp "$RUNNER_TEMP/evidence-candidate.json" latest/summary.json
+            git add latest/summary.json
+            if git diff --cached --quiet; then exit 0; fi
             git commit -m "Update daily evidence [skip ci]"
-            git pull --rebase origin main
-            git push origin HEAD:main
-          fi
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 2
+          done
+          echo "Unable to publish evidence after three non-destructive retries."
+          exit 1
       - uses: actions/upload-artifact@v4
         if: always()
         with:
