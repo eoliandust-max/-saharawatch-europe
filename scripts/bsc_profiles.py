@@ -76,7 +76,7 @@ def collect_point(page,name,lat,lon):
         plots=page.locator(".js-plotly-plot").evaluate_all("""els=>els.map(el=>({
             title:el.layout?.title?.text||el._fullLayout?.title?.text,
             ytitle:el._fullLayout?.yaxis?.title?.text,
-            traces:(el.data||[]).map(t=>({type:t.type,x:t.x,y:t.y,z:t.z,contours:t.contours,name:t.name})),
+            traces:(el.data||[]).map(t=>({type:t.type,x:t.x,y:t.y,z:t.z,contours:t.contours,name:t.name,hovertemplate:t.hovertemplate,zmin:t.zmin,zmax:t.zmax,colorscale:t.colorscale,colorbar:t.colorbar,showscale:t.showscale})),
             annotations:el.layout?.annotations
         }))""")
         plot=next((p for p in plots if "vertical profile" in str(p.get("title","")).lower()),None)
@@ -90,6 +90,17 @@ def collect_point(page,name,lat,lon):
         dates=[parse_time(v) for v in xx.tolist()]
         heights=[float(v) for v in yy.tolist()]
         if any(not math.isfinite(h) for h in heights):raise ValueError("Invalid height axis")
+        # Cross-check chart units against the same point's displayed surface-concentration popup.
+        check=re.search(r"([0-9]+(?:\.[0-9]+)?)\s*µg/m³.*?DATE\s+(\d{1,2}\s+[A-Za-z]{3}\s+\d{4}\s+\d{2})UTC",popup,re.S)
+        if not check or 0 not in heights:raise ValueError("Surface popup units/time or chart zero-height row not verified")
+        popup_value=float(check.group(1))
+        popup_time=dt.datetime.strptime(check.group(2),"%d %b %Y %H").replace(tzinfo=UTC).isoformat()
+        if popup_time not in dates:raise ValueError("Surface popup time missing in profile")
+        surface_value=float(zz[heights.index(0),dates.index(popup_time)])
+        result["trace_metadata"]=[{k:t.get(k) for k in ("type","name","contours","hovertemplate","zmin","zmax","showscale")} for t in plot["traces"]]
+        result["surface_crosscheck"]={"valid_utc":popup_time,"popup_concentration_ug_m3":popup_value,"profile_concentration_ug_m3":surface_value,"agreement":bool(math.isfinite(surface_value) and abs(surface_value-popup_value)<=max(.015,.03*popup_value))}
+        print("PROFILE_CHECK",name,json.dumps({"crosscheck":result["surface_crosscheck"],"traces":result["trace_metadata"]}),flush=True)
+        if not result["surface_crosscheck"]["agreement"]:raise ValueError("Profile chart concentration does not agree with the displayed surface popup")
         result["height_m"]=heights
         result["valid_utc"]=dates
         result["height_time_classes"]=[[cls(v) for v in row] for row in zz]
