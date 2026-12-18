@@ -5,6 +5,7 @@ on:
     paths:
       - 'scripts/daily_report.py'
       - 'scripts/bsc_products.py'
+      - 'scripts/bsc_profiles.py'
       - 'scripts/gfs.py'
       - 'scripts/publish_summary.py'
       - '.github/workflows/daily-evidence.yml'
@@ -27,8 +28,14 @@ jobs:
       - run: pip install requests playwright shapely xarray cfgrib eccodes numpy matplotlib
       - run: python -m playwright install --with-deps chromium
       - run: python scripts/daily_report.py
-      - name: Collect BDRC time-verified dust and vertical MONARCH concentration
+      - name: Collect BDRC time-verified median DOD
+        timeout-minutes: 7
+        continue-on-error: true
         run: python scripts/bsc_products.py
+      - name: Collect MONARCH rendered time-height point profiles
+        timeout-minutes: 5
+        continue-on-error: true
+        run: python scripts/bsc_profiles.py
       - run: python scripts/gfs.py
       - name: Publish latest verified evidence
         if: always()
