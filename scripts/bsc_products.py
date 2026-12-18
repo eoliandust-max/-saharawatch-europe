@@ -4,6 +4,7 @@ No registered THREDDS access, guessed profile data, or model-file downloads.
 import datetime as dt
 import json
 import re
+import time
 from pathlib import Path
 from urllib.parse import urlencode, urlparse
 from playwright.sync_api import sync_playwright
@@ -21,7 +22,8 @@ POINTS={"Budapest":(19.04,47.5),"Kaposvar":(17.79,46.36)}
 DOD_BOUNDS=[0,.1,.2,.4,.8,1.2,1.6,3.2,6.4]
 CONC_BOUNDS=[0,5,20,50,200,500,2000,5000,20000]
 LEADS=[0,12,24,48,72]
-LEVELS=[0,500,1000,2000,3000,4000,5000,6000,8000,10000,12000]
+LEVELS=[0,1000,3000,4000,6000,8000,10000,12000]
+DEADLINE=time.monotonic()+360
 report={"retrieved_utc":dt.datetime.now(UTC).isoformat(),"provider":"WMO Barcelona Dust Regional Center and SDS-WAS NAMEE partners","documentation":GUIDE,"median_dod":[],"monarch_concentration":[],"monarch_load":[],"errors":[],"method":"Public dashboard rendered labels paired with captured dashboard GeoJSON responses; no numerical model files or credentials.","height_reference":"Dashboard labels in meters; MSL/AGL not explicitly established in the inspected guide. Surface is distinct from elevated levels.","time_note":"Displayed H+xx is the dashboard forecast step. Nominal base is derived from the displayed valid time minus lead, not individual contributing model initialization. MULTI-MODEL is updated multiple times a day. MONARCH H+00 AOD/surface concentration may use the previous-day analysis per BDRC guide."}
 
 def class_range(v,bounds):
@@ -58,9 +60,27 @@ def summarize_features(data,bounds):
         result["point_class_ranges"][name]=ranges(vals)
     return result
 
-def current_label(page):
-    return page.get_by_text(re.compile(r"^Valid:\s*\d{2}h\s+\d{1,2}\s+[A-Za-z]{3}\s+\d{4}\s+\(H\+\d+\)$")).first
-
+VALID_RE=re.compile(r"Valid:\s*\d{2}h\s+\d{1,2}\s+[A-Za-z]{3}\s+\d{4}\s+\(H\+\d+\)")
+def body_text(page):
+    return page.locator("body").inner_text(timeout=4000)
+def wait_label(page,lead,level=None,var=None,timeout=14):
+    until=min(DEADLINE,time.monotonic()+timeout)
+    latest=""
+    while time.monotonic()<until:
+        try:
+            latest=body_text(page)
+            labels=VALID_RE.findall(latest)
+            expected=rf"\(H\+{lead:02d}\)$"
+            for label in labels:
+                if not re.search(expected,label): continue
+                target="Surface" if level==0 else f"{level} meters"
+                if var=="concentration" and not re.search(r"Dust Conc\.[^\n]* at "+re.escape(target)+r"(?:\n|$)",latest): continue
+                if var=="aod" and "Dust Optical Depth (550nm)" not in latest: continue
+                return label
+        except Exception:
+            pass
+        page.wait_for_timeout(300)
+    raise RuntimeError(f"No matching displayed time/height label H+{lead:02d}, level={level}; visible excerpt={latest[-2000:]!r}")
 def parse_time(label,expected_lead):
     m=re.fullmatch(r"Valid:\s*(\d{2})h\s+(\d{1,2}\s+[A-Za-z]{3}\s+\d{4})\s+\(H\+(\d+)\)",label.strip())
     if not m: raise ValueError("Unexpected validity label: "+label)
@@ -82,18 +102,9 @@ def collect(page,events,start,model,var,lead,level=None):
     units={"aod":"dimensionless","concentration":"ug/m3","load":"g/m2"}
     e={"model":model,"variable":var,"lead_hours":lead,"unit":units[var],"height_m":level,"dashboard_url":page.url}
     try:
-        # Wait for the new label, not a lingering label from the previous callback.
-        page.get_by_text(re.compile(rf"^Valid:.*\(H\+{lead:02d}\)$")).first.wait_for(timeout=20000)
-        if var=="concentration":
-            target="Surface" if level==0 else f"{level} meters"
-            page.get_by_text(re.compile(r"^Dust Conc\..* at "+re.escape(target)+r"$")).first.wait_for(timeout=18000)
-            e["displayed_variable"]=page.get_by_text(re.compile(r"^Dust Conc\..* at "+re.escape(target)+r"$")).first.inner_text()
-        elif var=="aod":
-            page.get_by_text("Dust Optical Depth (550nm)",exact=True).first.wait_for(timeout=15000)
-            e["displayed_variable"]="Dust Optical Depth (550nm)"
-        elif var=="load":
-            e["displayed_variable"]="Load"
-        e.update(parse_time(current_label(page).inner_text(),lead))
+        label=wait_label(page,lead,level,var)
+        e["displayed_variable"]=("Dust Conc. (µg/m³) at "+("Surface" if level==0 else f"{level} meters")) if var=="concentration" else "Dust Optical Depth (550nm)" if var=="aod" else var
+        e.update(parse_time(label,lead))
         e["file_date"]=dt.datetime.fromisoformat(e["nominal_base_utc"]).strftime("%Y%m%d")
         # A Dash callback may display its label before the public layer request completes.
         for _ in range(12):
@@ -101,11 +112,7 @@ def collect(page,events,start,model,var,lead,level=None):
             page.wait_for_timeout(500)
         page.wait_for_timeout(600)
         # Recheck labels after the network settles.
-        e.update(parse_time(current_label(page).inner_text(),lead))
-        if var=="concentration":
-            target="Surface" if level==0 else f"{level} meters"
-            if not page.get_by_text(re.compile(r"^Dust Conc\..* at "+re.escape(target)+r"$")).first.is_visible():
-                raise ValueError("Height label changed before capture")
+        e.update(parse_time(wait_label(page,lead,level,var,timeout=5),lead))
         candidates={r.url:r for r in events[start:] if is_model_geojson(r,model)}
         e["layer_requests"]=[{"url":u,"status":r.status} for u,r in candidates.items()]
         if len(candidates)!=1:
@@ -120,9 +127,20 @@ def collect(page,events,start,model,var,lead,level=None):
         e["data_verified"]=False;e["error"]=str(exc)
     return e
 
+def checkpoint():
+    (OUT/"bsc-products.json").write_text(json.dumps(report,indent=2,ensure_ascii=False))
+
 def navigate(page,events,model,var,lead,date=None):
+    if time.monotonic()>DEADLINE: raise TimeoutError("BDRC collection time budget exhausted")
+    # The site may ignore a step query on direct load. Use the actual time slider.
     start=len(events)
-    page.goto(url_for(model,var,lead,date),wait_until="domcontentloaded",timeout=60000)
+    page.goto(url_for(model,var,0,date),wait_until="domcontentloaded",timeout=35000)
+    wait_label(page,0,0 if var=="concentration" else None,var,timeout=16)
+    if lead:
+        page.wait_for_timeout(600)
+        start=len(events)
+        page.locator(".rc-slider-mark-text").get_by_text(str(lead),exact=True).click(timeout=10000)
+        wait_label(page,lead,0 if var=="concentration" else None,var,timeout=14)
     return start
 
 def run():
@@ -133,11 +151,13 @@ def run():
         page.on("response",lambda r: events.append(r) if ".geojson" in urlparse(r.url).path.lower() else None)
         date=None
         for lead in LEADS:
+            if time.monotonic()>DEADLINE: break
             try:
                 # Click the visible time marks after default map, keeping actual selected date.
                 start=navigate(page,events,"median","aod",lead,date)
                 e=collect(page,events,start,"median","aod",lead)
                 report["median_dod"].append(e)
+                checkpoint()
                 if date is None and e.get("nominal_base_utc"): date=e["file_date"]
                 print("BDRC median",lead,e.get("displayed_validity"),e.get("url"),e.get("data_verified"),e.get("error",""),flush=True)
             except Exception as exc:
@@ -145,13 +165,18 @@ def run():
         report["selected_date"]=date
         # Independent MONARCH vertical levels, not the multi-model surface product.
         for lead in LEADS:
+            if time.monotonic()>DEADLINE: break
             try:
                 start=navigate(page,events,"monarch","concentration",lead,date)
                 e=collect(page,events,start,"monarch","concentration",lead,0)
                 report["monarch_concentration"].append(e)
+                checkpoint()
                 print("BDRC MONARCH",lead,0,e.get("url"),e.get("data_verified"),e.get("error",""),flush=True)
-                # The guide states H+00 is surface-only; attempt elevated levels but never treat missing as zero.
+                # The guide states H+00 availability is surface-only; use H+12 onwards for heights.
+                if lead==0: continue
+                if not e.get("valid_utc"): continue
                 for level in LEVELS[1:]:
+                    if time.monotonic()>DEADLINE: break
                     try:
                         start=len(events)
                         page.locator("#monarch-levels-slider-container").get_by_text(str(level),exact=True).click(timeout=15000)
@@ -159,9 +184,11 @@ def run():
                     except Exception as exc:
                         e={"model":"monarch","variable":"concentration","lead_hours":lead,"height_m":level,"unit":"ug/m3","data_verified":False,"error":str(exc)}
                     report["monarch_concentration"].append(e)
+                    checkpoint()
                     print("BDRC MONARCH",lead,level,e.get("url"),e.get("data_verified"),e.get("error",""),flush=True)
             except Exception as exc:
                 report["monarch_concentration"].append({"lead_hours":lead,"data_verified":False,"error":str(exc)})
+        if time.monotonic()>DEADLINE: report["errors"].append("BDRC collection reached time budget; remaining products are missing, not zero")
         browser.close()
 
 try:
@@ -169,5 +196,5 @@ try:
 except Exception as exc:
     report["errors"].append(str(exc))
 finally:
-    (OUT/"bsc-products.json").write_text(json.dumps(report,indent=2,ensure_ascii=False))
+    checkpoint()
     print("BSC_RESULT "+json.dumps({"selected_date":report.get("selected_date"),"median":[[e.get("lead_hours"),e.get("valid_utc"),e.get("data_verified")] for e in report["median_dod"]],"vertical":[[e.get("lead_hours"),e.get("height_m"),e.get("data_verified")] for e in report["monarch_concentration"]], "errors":report["errors"]}),flush=True)
