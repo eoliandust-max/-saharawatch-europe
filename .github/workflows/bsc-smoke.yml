@@ -1,0 +1,30 @@
+name: BDRC smoke test
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/bsc-smoke.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright shapely
+      - run: python -m playwright install chromium
+      - name: Validate selected BDRC layers through public dashboard
+        run: |
+          sed -i 's/^LEADS=.*/LEADS=[24]/; s/^LEVELS=.*/LEVELS=[0,4000,8000]/' scripts/bsc_products.py
+          python scripts/bsc_products.py
+          python - <<'PY'
+          import json
+          b=json.load(open("daily-evidence/bsc-products.json"))
+          print("SMOKE_EVIDENCE",json.dumps(b,ensure_ascii=False))
+          assert any(x.get("data_verified") for x in b["median_dod"]), "No verified DOD payload"
+          assert any(x.get("data_verified") and x.get("height_m",0)>0 for x in b["monarch_concentration"]), "No verified elevated concentration payload"
+          PY
