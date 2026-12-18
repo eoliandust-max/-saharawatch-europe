@@ -19,15 +19,14 @@ jobs:
       - run: python -m playwright install chromium
       - name: Validate selected BDRC layers through public dashboard
         run: |
-          sed -i 's/^LEADS=.*/LEADS=[0,24]/; s/^LEVELS=.*/LEVELS=[0,4000,8000]/' scripts/bsc_products.py
           python scripts/bsc_products.py
           python scripts/bsc_profiles.py
           python - <<'PY'
           import json
           b=json.load(open("daily-evidence/bsc-products.json"))
-          print("SMOKE_EVIDENCE",json.dumps(b,ensure_ascii=False))
-          assert any(x.get("data_verified") for x in b["median_dod"]), "No verified DOD payload"
+          print("SMOKE_EVIDENCE",json.dumps([{k:x.get(k) for k in ("lead_hours","valid_utc","file_step_index","url","data_verified","error")} for x in b["median_dod"]]))
+          assert {x["lead_hours"] for x in b["median_dod"] if x.get("data_verified")}=={0,24,48,72}, "Not all four median DOD times verified"
           p=json.load(open("daily-evidence/bsc-profiles.json"))
-          print("PROFILES_EVIDENCE",json.dumps(p,ensure_ascii=False))
-          assert any(x.get("data_verified") for x in p["points"].values()), "No verified profile payload"
+          print("PROFILES_EVIDENCE",json.dumps({k:{a:v.get(a) for a in ("data_verified","error","actual_lat","actual_lon","surface_crosscheck")} for k,v in p["points"].items()}))
+          assert len(p["points"])==2 and all(x.get("data_verified") and x.get("surface_crosscheck",{}).get("agreement") for x in p["points"].values()), "Point profiles not fully cross-verified"
           PY
