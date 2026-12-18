@@ -5,11 +5,15 @@ on:
     paths:
       - 'scripts/daily_report.py'
       - 'scripts/gfs.py'
+      - 'scripts/publish_summary.py'
       - '.github/workflows/daily-evidence.yml'
   schedule:
     - cron: '15 4 * * *'
 permissions:
-  contents: read
+  contents: write
+concurrency:
+  group: daily-evidence
+  cancel-in-progress: true
 jobs:
   collect:
     runs-on: ubuntu-latest
@@ -23,6 +27,18 @@ jobs:
       - run: python -m playwright install --with-deps chromium
       - run: python scripts/daily_report.py
       - run: python scripts/gfs.py
+      - name: Publish latest verified evidence
+        if: always()
+        run: |
+          python scripts/publish_summary.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add latest/summary.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update daily evidence [skip ci]"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
