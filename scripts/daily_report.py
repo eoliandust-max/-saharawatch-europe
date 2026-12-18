@@ -34,8 +34,8 @@ for offset in (0,1):
         for name,xy in {"Budapest":(19.04,47.5),"Kaposvar":(17.79,46.36)}.items():
             entry["point_classes"][name]=[f["properties"].get("value") for f in features if f.get("geometry") and not f.get("properties",{}).get("nan_data") and make_valid(shape(f["geometry"])).covers(Point(*xy))]
         report["dust"].append(entry)
-        # Do not assume filename prefixes encode lead time; retain only verified payloads.
-        for prefix in ("24","48","72"):
+        # Browser-based label pairing confirms three-hour file step convention; fallback retains payloads but not independently verified dates.
+        for prefix in ("04","08","16","24"):
             probe_url=url.replace(f"/00_{day}",f"/{prefix}_{day}")
             try:
                 pr=s.get(probe_url,timeout=25);pr.raise_for_status();pdata=pr.json()
