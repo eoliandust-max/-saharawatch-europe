@@ -15,16 +15,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install playwright shapely
+      - run: pip install playwright shapely numpy
       - run: python -m playwright install chromium
       - name: Validate selected BDRC layers through public dashboard
         run: |
           sed -i 's/^LEADS=.*/LEADS=[0,24]/; s/^LEVELS=.*/LEVELS=[0,4000,8000]/' scripts/bsc_products.py
           python scripts/bsc_products.py
+          python scripts/bsc_profiles.py
           python - <<'PY'
           import json
           b=json.load(open("daily-evidence/bsc-products.json"))
           print("SMOKE_EVIDENCE",json.dumps(b,ensure_ascii=False))
           assert any(x.get("data_verified") for x in b["median_dod"]), "No verified DOD payload"
-          assert any(x.get("data_verified") and x.get("height_m",0)>0 for x in b["monarch_concentration"]), "No verified elevated concentration payload"
+          p=json.load(open("daily-evidence/bsc-profiles.json"))
+          print("PROFILES_EVIDENCE",json.dumps(p,ensure_ascii=False))
+          assert any(x.get("data_verified") for x in p["points"].values()), "No verified profile payload"
           PY
