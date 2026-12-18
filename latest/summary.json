@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "workflow_run_id": 50313594984,
-  "published_utc": "2026-12-18T14:18:48.508284+00:00",
+  "workflow_run_id": "50315374639",
+  "published_utc": "2026-12-18T14:29:52.251577+00:00",
   "dust": [
     {
       "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/00_20261218_OD550_DUST.geojson",
@@ -25,7 +25,7 @@
           "nan_data": false
         },
         {
-          "value": 1,
+          "value": 1.0,
           "nan_data": false
         },
         {
@@ -149,14 +149,131 @@
           0.05
         ]
       }
+    },
+    {
+      "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/24_20261218_OD550_DUST.geojson",
+      "file_date": "20261218",
+      "filename_prefix": "24",
+      "valid_time": "unverified",
+      "feature_count": 9,
+      "regions": {
+        "Hungary vicinity": {
+          "bounds": [
+            16,
+            45.7,
+            23,
+            48.7
+          ],
+          "intersecting_class_values": [
+            0.05
+          ]
+        },
+        "Carpathian Basin": {
+          "bounds": [
+            15,
+            44,
+            26,
+            50
+          ],
+          "intersecting_class_values": [
+            0.05,
+            0.15000000000000002
+          ]
+        },
+        "Western Mediterranean": {
+          "bounds": [
+            -6,
+            35,
+            10,
+            44
+          ],
+          "intersecting_class_values": [
+            0.05
+          ]
+        },
+        "Central Mediterranean": {
+          "bounds": [
+            10,
+            30,
+            20,
+            45
+          ],
+          "intersecting_class_values": [
+            0.05,
+            0.15000000000000002,
+            0.30000000000000004
+          ]
+        },
+        "Eastern Mediterranean": {
+          "bounds": [
+            20,
+            30,
+            36,
+            42
+          ],
+          "intersecting_class_values": [
+            0.05,
+            0.15000000000000002,
+            0.30000000000000004
+          ]
+        },
+        "North Africa": {
+          "bounds": [
+            -15,
+            20,
+            35,
+            35
+          ],
+          "intersecting_class_values": [
+            0.05,
+            0.15000000000000002,
+            0.30000000000000004,
+            0.6000000000000001
+          ]
+        },
+        "Central Europe": {
+          "bounds": [
+            8,
+            47,
+            25,
+            55
+          ],
+          "intersecting_class_values": [
+            0.05
+          ]
+        },
+        "Western Europe": {
+          "bounds": [
+            -10,
+            43,
+            8,
+            55
+          ],
+          "intersecting_class_values": [
+            0.05
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/48_20261218_OD550_DUST.geojson",
+      "filename_prefix": "48",
+      "error": "404 Client Error: NOT FOUND for url: https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/48_20261218_OD550_DUST.geojson"
+    },
+    {
+      "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/72_20261218_OD550_DUST.geojson",
+      "filename_prefix": "72",
+      "error": "404 Client Error: NOT FOUND for url: https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261218/72_20261218_OD550_DUST.geojson"
     }
   ],
+  "dust_collection_error": null,
   "source_checks": [
     {
       "source": "HungaroMet",
-      "url": "https://www.met.hu/idojaras/elorejelzes/orszagos_elorejelzes/",
-      "status": 404,
-      "chart_verified": false
+      "url": "https://mobil.met.hu/",
+      "status": 200,
+      "chart_verified": false,
+      "visible_text_unverified_time": "HungaroMet Magyar Meteorológiai Szolgáltató Nonprofit Zrt.\n\nAktuális időjárás\nBudapest\nerősen felhős\n\t\n9°C\n\t\nDebrecen\nfátyolfelhős\n\t\n8°C\n\t\nGyőr\n-\n\t\n14°C\n\t\nMiskolc\nborult, párás\n\t\n6°C\n\t\nPécs\nerősen fátyolfelhős\n\t\n11°C\n\t\nSzeged\nerősen fátyolfelhős\n\t\n7°C\n\t\nTovábbi települések\nOrszágos előrejelzés\n2026.12.18.\n\t\n-2, 6°C\n\t\n\n\nPéntek\n\t\n3, 15°C\n2026.12.19.\n\t\n-2, 9°C\n\t\n\n\nSzombat\n\t\n4, 17°C\n2026.12.20.\n\t\n-1, 10°C\n\t\n\n\nVasárnap\n\t\n4, 20°C\n2026.12.21.\n\t\n2, 10°C\n\t\n\n\nHétfő\n\t\n6, 18°C\n2026.12.22.\n\t\n1, 8°C\n\t\n\n\nKedd\n\t\n3, 11°C\n2026.12.23.\n\t\n-2, 4°C\n\t\n\n\nSzerda\n\t\n3, 10°C\n2026.12.24.\n\t\n-3, 4°C\n\t\n\n\nCsütörtök\n\t\n1, 7°C\n2026.12.25.\n\t\n-2, +4°C\n\t\n\n\nPéntek\n\t\n1, 6°C\nRiasztás\n    \nFigyelmeztető előrejelzés\nFigyelmeztetés péntekre\nFigyelmeztetés szombatra\nFigyelmeztetés vasárnapra\nFigyelmeztetés hétfőre\nLinkek\nRadar\nMűhold\nÉgképek\nNapijelentés\nMET-ÉSZ adatok\nMET-ÉSZ bejelentkezés\nOrvosmeteorológia\nTavi viharjelzés\nVízhőmérsékletek\nBalatoni időjárás\nTisza-tavi időjárás\nVelencei-tavi időjárás\nUV sugárzás\nHójelentés\nRSS csatornák\nElérhetőségek\nTeljes oldal\n\nCopyright © 2026\nHungaroMet Magyar Meteorológiai Szolgáltató Nonprofit Zrt.\nAll Rights Reserved.\n\nAdatvédelmi tájékoztató\nA jobb felhasználói élmény érdekében weboldalunkon sütiket használunk.\nElfogadomAdatvédelmi nyilatkozat\nx"
     },
     {
       "source": "ECMWF",
@@ -178,7 +295,7 @@
     }
   ],
   "gfs": {
-    "retrieved_utc": "2026-12-18T14:18:48.508284+00:00",
+    "retrieved_utc": "2026-12-18T14:28:54.934216+00:00",
     "source": "NOAA GFS 0.25 degree",
     "forecasts": [
       {
@@ -186,7 +303,7 @@
         "valid_utc": "2026-12-18T06:00:00+00:00",
         "fields": {
           "solar": {
-            "error": ""
+            "error": "StopIteration()"
           },
           "MSLP": {
             "unit": "hPa",
@@ -199,7 +316,7 @@
               "max": {
                 "value": 1044.1,
                 "lat": 40.25,
-                "lon": 40
+                "lon": 40.0
               }
             },
             "grid_samples": {
@@ -234,7 +351,40 @@
               "65,30": 1007.3,
               "65,40": 1002.8
             },
-            "Budapest": 1018.65
+            "Budapest": 1018.65,
+            "Kaposvar": 1018.24,
+            "regions": {
+              "Hungary_box": {
+                "min": 1013.59,
+                "max": 1023.03,
+                "median": 1019.36
+              },
+              "Carpathian_Basin": {
+                "min": 1012.43,
+                "max": 1025.0,
+                "median": 1019.83
+              },
+              "Western_Mediterranean": {
+                "min": 1002.8,
+                "max": 1022.22,
+                "median": 1013.7
+              },
+              "Central_Mediterranean": {
+                "min": 1011.62,
+                "max": 1027.61,
+                "median": 1022.65
+              },
+              "Eastern_Mediterranean": {
+                "min": 1022.54,
+                "max": 1037.91,
+                "median": 1025.48
+              },
+              "North_Africa": {
+                "min": 1015.54,
+                "max": 1028.99,
+                "median": 1021.79
+              }
+            }
           },
           "T850": {
             "unit": "C",
@@ -246,7 +396,7 @@
               },
               "max": {
                 "value": 23.69,
-                "lat": 17,
+                "lat": 17.0,
                 "lon": 49.25
               }
             },
@@ -262,7 +412,7 @@
               "40,10": 5.5,
               "40,20": 5.42,
               "40,30": 4.61,
-              "40,40": -13,
+              "40,40": -13.0,
               "47,-20": 9.35,
               "47,0": 1.25,
               "47,10": 0.16,
@@ -274,7 +424,7 @@
               "55,10": 1.37,
               "55,20": -0.55,
               "55,30": 0.03,
-              "55,40": -4,
+              "55,40": -4.0,
               "65,-20": -8.68,
               "65,0": -0.07,
               "65,10": -1.96,
@@ -282,7 +432,40 @@
               "65,30": -8.22,
               "65,40": -13.43
             },
-            "Budapest": 3.71
+            "Budapest": 3.71,
+            "Kaposvar": 3.55,
+            "regions": {
+              "Hungary_box": {
+                "min": 0.78,
+                "max": 8.36,
+                "median": 4.05
+              },
+              "Carpathian_Basin": {
+                "min": -0.4,
+                "max": 9.45,
+                "median": 4.13
+              },
+              "Western_Mediterranean": {
+                "min": -2.53,
+                "max": 8.44,
+                "median": 4.18
+              },
+              "Central_Mediterranean": {
+                "min": -0.51,
+                "max": 9.25,
+                "median": 4.71
+              },
+              "Eastern_Mediterranean": {
+                "min": -12.86,
+                "max": 11.26,
+                "median": 8.11
+              },
+              "North_Africa": {
+                "min": 0.33,
+                "max": 17.55,
+                "median": 8.22
+              }
+            }
           },
           "Z500": {
             "unit": "m",
@@ -290,11 +473,11 @@
               "min": {
                 "value": 5025.63,
                 "lat": 55.25,
-                "lon": -32
+                "lon": -32.0
               },
               "max": {
                 "value": 5925.89,
-                "lat": 15,
+                "lat": 15.0,
                 "lon": 46.75
               }
             },
@@ -330,18 +513,51 @@
               "65,30": 5294.41,
               "65,40": 5153.17
             },
-            "Budapest": 5635.25
+            "Budapest": 5635.25,
+            "Kaposvar": 5636.83,
+            "regions": {
+              "Hungary_box": {
+                "min": 5593.05,
+                "max": 5694.57,
+                "median": 5644.4
+              },
+              "Carpathian_Basin": {
+                "min": 5572.59,
+                "max": 5717.43,
+                "median": 5651.43
+              },
+              "Western_Mediterranean": {
+                "min": 5423.79,
+                "max": 5707.79,
+                "median": 5585.21
+              },
+              "Central_Mediterranean": {
+                "min": 5536.93,
+                "max": 5816.31,
+                "median": 5713.13
+              },
+              "Eastern_Mediterranean": {
+                "min": 5586.77,
+                "max": 5820.65,
+                "median": 5744.59
+              },
+              "North_Africa": {
+                "min": 5635.43,
+                "max": 5890.69,
+                "median": 5788.69
+              }
+            }
           },
           "RH700": {
             "unit": "%",
             "extrema": {
               "min": {
-                "value": 0,
+                "value": 0.0,
                 "lat": 23.25,
                 "lon": -28.75
               },
               "max": {
-                "value": 100,
+                "value": 100.0,
                 "lat": 21.75,
                 "lon": 45.75
               }
@@ -356,17 +572,17 @@
               "40,-20": 1.7,
               "40,0": 51.5,
               "40,10": 60.9,
-              "40,20": 17,
+              "40,20": 17.0,
               "40,30": 60.1,
               "40,40": 58.4,
               "47,-20": 63.7,
               "47,0": 96.3,
-              "47,10": 61,
-              "47,20": 45,
+              "47,10": 61.0,
+              "47,20": 45.0,
               "47,30": 53.9,
               "47,40": 22.7,
               "55,-20": 97.7,
-              "55,0": 96,
+              "55,0": 96.0,
               "55,10": 61.1,
               "55,20": 11.5,
               "55,30": 83.6,
@@ -378,7 +594,40 @@
               "65,30": 68.2,
               "65,40": 40.4
             },
-            "Budapest": 50.1
+            "Budapest": 50.1,
+            "Kaposvar": 34.1,
+            "regions": {
+              "Hungary_box": {
+                "min": 28.7,
+                "max": 80.4,
+                "median": 50.5
+              },
+              "Carpathian_Basin": {
+                "min": 10.1,
+                "max": 94.8,
+                "median": 47.3
+              },
+              "Western_Mediterranean": {
+                "min": 6.9,
+                "max": 100.0,
+                "median": 65.5
+              },
+              "Central_Mediterranean": {
+                "min": 1.7,
+                "max": 100.0,
+                "median": 16.9
+              },
+              "Eastern_Mediterranean": {
+                "min": 2.4,
+                "max": 83.5,
+                "median": 32.1
+              },
+              "North_Africa": {
+                "min": 0.2,
+                "max": 100.0,
+                "median": 27.4
+              }
+            }
           },
           "omega700": {
             "unit": "Pa/s",
@@ -386,7 +635,7 @@
               "min": {
                 "value": -9.25,
                 "lat": 44.25,
-                "lon": 10
+                "lon": 10.0
               },
               "max": {
                 "value": 3.89,
@@ -399,7 +648,7 @@
               "30,0": 0.15,
               "30,10": 0.09,
               "30,20": -0.05,
-              "30,30": 0,
+              "30,30": 0.0,
               "30,40": -0.12,
               "40,-20": 0.12,
               "40,0": -1.21,
@@ -420,13 +669,46 @@
               "55,30": -0.03,
               "55,40": -0.13,
               "65,-20": -0.08,
-              "65,0": -1,
+              "65,0": -1.0,
               "65,10": -0.04,
               "65,20": 0.03,
               "65,30": -0.01,
               "65,40": -0.09
             },
-            "Budapest": -0.09
+            "Budapest": -0.09,
+            "Kaposvar": -0.16,
+            "regions": {
+              "Hungary_box": {
+                "min": -0.41,
+                "max": 1.67,
+                "median": -0.01
+              },
+              "Carpathian_Basin": {
+                "min": -1.93,
+                "max": 1.91,
+                "median": -0.01
+              },
+              "Western_Mediterranean": {
+                "min": -3.45,
+                "max": 3.89,
+                "median": 0.0
+              },
+              "Central_Mediterranean": {
+                "min": -9.25,
+                "max": 2.58,
+                "median": -0.03
+              },
+              "Eastern_Mediterranean": {
+                "min": -1.89,
+                "max": 2.3,
+                "median": 0.09
+              },
+              "North_Africa": {
+                "min": -1.42,
+                "max": 1.48,
+                "median": 0.05
+              }
+            }
           },
           "RH250": {
             "unit": "%",
@@ -437,15 +719,15 @@
                 "lon": -30.5
               },
               "max": {
-                "value": 100,
-                "lat": 15,
+                "value": 100.0,
+                "lat": 15.0,
                 "lon": -13.75
               }
             },
             "grid_samples": {
               "30,-20": 40.8,
               "30,0": 66.1,
-              "30,10": 100,
+              "30,10": 100.0,
               "30,20": 68.1,
               "30,30": 19.8,
               "30,40": 14.1,
@@ -455,26 +737,59 @@
               "40,20": 87.3,
               "40,30": 16.2,
               "40,40": 10.7,
-              "47,-20": 100,
+              "47,-20": 100.0,
               "47,0": 21.6,
               "47,10": 34.5,
               "47,20": 96.5,
               "47,30": 73.1,
               "47,40": 90.6,
-              "55,-20": 100,
+              "55,-20": 100.0,
               "55,0": 36.7,
               "55,10": 99.7,
               "55,20": 89.9,
               "55,30": 66.5,
-              "55,40": 100,
+              "55,40": 100.0,
               "65,-20": 23.6,
               "65,0": 97.6,
-              "65,10": 100,
+              "65,10": 100.0,
               "65,20": 86.5,
               "65,30": 52.5,
               "65,40": 14.4
             },
-            "Budapest": 89.2
+            "Budapest": 89.2,
+            "Kaposvar": 100.0,
+            "regions": {
+              "Hungary_box": {
+                "min": 61.7,
+                "max": 100.0,
+                "median": 96.6
+              },
+              "Carpathian_Basin": {
+                "min": 61.7,
+                "max": 100.0,
+                "median": 95.6
+              },
+              "Western_Mediterranean": {
+                "min": 1.5,
+                "max": 100.0,
+                "median": 70.4
+              },
+              "Central_Mediterranean": {
+                "min": 20.0,
+                "max": 100.0,
+                "median": 96.3
+              },
+              "Eastern_Mediterranean": {
+                "min": 11.8,
+                "max": 100.0,
+                "median": 44.1
+              },
+              "North_Africa": {
+                "min": 1.9,
+                "max": 100.0,
+                "median": 64.8
+              }
+            }
           },
           "RH200": {
             "unit": "%",
@@ -485,25 +800,25 @@
                 "lon": -1.75
               },
               "max": {
-                "value": 100,
-                "lat": 15,
+                "value": 100.0,
+                "lat": 15.0,
                 "lon": -3.75
               }
             },
             "grid_samples": {
-              "30,-20": 66,
+              "30,-20": 66.0,
               "30,0": 35.2,
               "30,10": 92.6,
-              "30,20": 96,
+              "30,20": 96.0,
               "30,30": 24.5,
               "30,40": 21.6,
-              "40,-20": 100,
+              "40,-20": 100.0,
               "40,0": 9.4,
               "40,10": 92.5,
-              "40,20": 100,
+              "40,20": 100.0,
               "40,30": 38.7,
               "40,40": 5.1,
-              "47,-20": 100,
+              "47,-20": 100.0,
               "47,0": 5.7,
               "47,10": 14.7,
               "47,20": 97.6,
@@ -522,7 +837,40 @@
               "65,30": 14.1,
               "65,40": 4.8
             },
-            "Budapest": 95.8
+            "Budapest": 95.8,
+            "Kaposvar": 92.7,
+            "regions": {
+              "Hungary_box": {
+                "min": 79.3,
+                "max": 100.0,
+                "median": 95.2
+              },
+              "Carpathian_Basin": {
+                "min": 59.4,
+                "max": 100.0,
+                "median": 94.3
+              },
+              "Western_Mediterranean": {
+                "min": 0.6,
+                "max": 100.0,
+                "median": 25.2
+              },
+              "Central_Mediterranean": {
+                "min": 23.2,
+                "max": 100.0,
+                "median": 93.3
+              },
+              "Eastern_Mediterranean": {
+                "min": 8.3,
+                "max": 100.0,
+                "median": 50.2
+              },
+              "North_Africa": {
+                "min": 9.4,
+                "max": 100.0,
+                "median": 60.3
+              }
+            }
           },
           "T2m": {
             "unit": "C",
@@ -530,12 +878,12 @@
               "min": {
                 "value": -43.17,
                 "lat": 71.25,
-                "lon": -35
+                "lon": -35.0
               },
               "max": {
                 "value": 28.24,
                 "lat": 15.25,
-                "lon": 43
+                "lon": 43.0
               }
             },
             "grid_samples": {
@@ -570,20 +918,53 @@
               "65,30": -3.91,
               "65,40": -7.84
             },
-            "Budapest": 3.88
+            "Budapest": 3.88,
+            "Kaposvar": 5.67,
+            "regions": {
+              "Hungary_box": {
+                "min": -0.21,
+                "max": 10.19,
+                "median": 4.44
+              },
+              "Carpathian_Basin": {
+                "min": -2.54,
+                "max": 14.96,
+                "median": 2.62
+              },
+              "Western_Mediterranean": {
+                "min": -5.99,
+                "max": 17.53,
+                "median": 10.87
+              },
+              "Central_Mediterranean": {
+                "min": -1.99,
+                "max": 17.81,
+                "median": 15.01
+              },
+              "Eastern_Mediterranean": {
+                "min": -13.63,
+                "max": 18.09,
+                "median": 10.93
+              },
+              "North_Africa": {
+                "min": -0.75,
+                "max": 20.35,
+                "median": 11.05
+              }
+            }
           },
           "high_cloud": {
             "unit": "%",
             "extrema": {
               "min": {
-                "value": 0,
-                "lat": 15,
+                "value": 0.0,
+                "lat": 15.0,
                 "lon": 1.75
               },
               "max": {
-                "value": 100,
-                "lat": 15,
-                "lon": -21
+                "value": 100.0,
+                "lat": 15.0,
+                "lon": -21.0
               }
             },
             "grid_samples": {
@@ -591,34 +972,391 @@
               "30,0": 25.8,
               "30,10": 99.6,
               "30,20": 44.6,
-              "30,30": 0,
-              "30,40": 0,
-              "40,-20": 100,
-              "40,0": 0,
-              "40,10": 100,
-              "40,20": 100,
-              "40,30": 0,
-              "40,40": 0,
-              "47,-20": 100,
-              "47,0": 100,
-              "47,10": 100,
+              "30,30": 0.0,
+              "30,40": 0.0,
+              "40,-20": 100.0,
+              "40,0": 0.0,
+              "40,10": 100.0,
+              "40,20": 100.0,
+              "40,30": 0.0,
+              "40,40": 0.0,
+              "47,-20": 100.0,
+              "47,0": 100.0,
+              "47,10": 100.0,
               "47,20": 47.2,
-              "47,30": 42,
-              "47,40": 5,
-              "55,-20": 100,
+              "47,30": 42.0,
+              "47,40": 5.0,
+              "55,-20": 100.0,
               "55,0": 99.5,
-              "55,10": 100,
+              "55,10": 100.0,
               "55,20": 88.9,
               "55,30": 6.2,
-              "55,40": 100,
+              "55,40": 100.0,
               "65,-20": 8.5,
-              "65,0": 100,
-              "65,10": 100,
-              "65,20": 5,
-              "65,30": 0,
-              "65,40": 0
+              "65,0": 100.0,
+              "65,10": 100.0,
+              "65,20": 5.0,
+              "65,30": 0.0,
+              "65,40": 0.0
             },
-            "Budapest": 89.5
+            "Budapest": 89.5,
+            "Kaposvar": 100.0,
+            "regions": {
+              "Hungary_box": {
+                "min": 11.6,
+                "max": 100.0,
+                "median": 100.0
+              },
+              "Carpathian_Basin": {
+                "min": 5.0,
+                "max": 100.0,
+                "median": 100.0
+              },
+              "Western_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 98.6
+              },
+              "Central_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 100.0
+              },
+              "Eastern_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0
+              },
+              "North_Africa": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 7.6
+              }
+            }
+          },
+          "T250": {
+            "unit": "C",
+            "extrema": {
+              "min": {
+                "value": -66.86,
+                "lat": 65.75,
+                "lon": 14.5
+              },
+              "max": {
+                "value": -39.1,
+                "lat": 52.75,
+                "lon": -30.5
+              }
+            },
+            "grid_samples": {
+              "30,-20": -47.86,
+              "30,0": -52.36,
+              "30,10": -47.43,
+              "30,20": -48.97,
+              "30,30": -50.13,
+              "30,40": -50.61,
+              "40,-20": -47.61,
+              "40,0": -52.19,
+              "40,10": -55.87,
+              "40,20": -53.49,
+              "40,30": -54.06,
+              "40,40": -50.7,
+              "47,-20": -47.9,
+              "47,0": -53.83,
+              "47,10": -58.26,
+              "47,20": -56.03,
+              "47,30": -57.24,
+              "47,40": -58.35,
+              "55,-20": -53.81,
+              "55,0": -56.5,
+              "55,10": -60.37,
+              "55,20": -59.25,
+              "55,30": -58.5,
+              "55,40": -58.58,
+              "65,-20": -54.85,
+              "65,0": -64.94,
+              "65,10": -65.72,
+              "65,20": -65.07,
+              "65,30": -59.91,
+              "65,40": -53.46
+            },
+            "Budapest": -56.25,
+            "Kaposvar": -56.69,
+            "regions": {
+              "Hungary_box": {
+                "min": -59.15,
+                "max": -55.64,
+                "median": -56.64
+              },
+              "Carpathian_Basin": {
+                "min": -59.59,
+                "max": -55.6,
+                "median": -57.28
+              },
+              "Western_Mediterranean": {
+                "min": -57.45,
+                "max": -49.99,
+                "median": -54.95
+              },
+              "Central_Mediterranean": {
+                "min": -58.86,
+                "max": -47.23,
+                "median": -52.92
+              },
+              "Eastern_Mediterranean": {
+                "min": -58.02,
+                "max": -48.97,
+                "median": -53.03
+              },
+              "North_Africa": {
+                "min": -55.1,
+                "max": -42.62,
+                "median": -48.55
+              }
+            }
+          },
+          "T200": {
+            "unit": "C",
+            "extrema": {
+              "min": {
+                "value": -69.8,
+                "lat": 55.0,
+                "lon": 14.75
+              },
+              "max": {
+                "value": -44.06,
+                "lat": 54.25,
+                "lon": -31.75
+              }
+            },
+            "grid_samples": {
+              "30,-20": -59.95,
+              "30,0": -60.93,
+              "30,10": -58.02,
+              "30,20": -59.35,
+              "30,30": -58.37,
+              "30,40": -57.65,
+              "40,-20": -59.19,
+              "40,0": -57.52,
+              "40,10": -65.2,
+              "40,20": -64.4,
+              "40,30": -63.16,
+              "40,40": -51.96,
+              "47,-20": -59.54,
+              "47,0": -54.08,
+              "47,10": -60.07,
+              "47,20": -67.09,
+              "47,30": -66.99,
+              "47,40": -68.01,
+              "55,-20": -57.61,
+              "55,0": -57.6,
+              "55,10": -66.41,
+              "55,20": -66.75,
+              "55,30": -66.73,
+              "55,40": -67.22,
+              "65,-20": -55.49,
+              "65,0": -62.67,
+              "65,10": -65.38,
+              "65,20": -64.19,
+              "65,30": -60.68,
+              "65,40": -54.28
+            },
+            "Budapest": -67.52,
+            "Kaposvar": -66.04,
+            "regions": {
+              "Hungary_box": {
+                "min": -68.16,
+                "max": -63.42,
+                "median": -66.54
+              },
+              "Carpathian_Basin": {
+                "min": -68.65,
+                "max": -62.52,
+                "median": -66.21
+              },
+              "Western_Mediterranean": {
+                "min": -66.61,
+                "max": -53.79,
+                "median": -59.47
+              },
+              "Central_Mediterranean": {
+                "min": -66.78,
+                "max": -57.77,
+                "median": -62.77
+              },
+              "Eastern_Mediterranean": {
+                "min": -65.63,
+                "max": -53.96,
+                "median": -61.98
+              },
+              "North_Africa": {
+                "min": -65.59,
+                "max": -53.88,
+                "median": -57.91
+              }
+            }
+          },
+          "Z300": {
+            "unit": "m",
+            "extrema": {
+              "min": {
+                "value": 8472.86,
+                "lat": 75.0,
+                "lon": -17.5
+              },
+              "max": {
+                "value": 9761.74,
+                "lat": 15.0,
+                "lon": 50.0
+              }
+            },
+            "grid_samples": {
+              "30,-20": 9579.74,
+              "30,0": 9365.78,
+              "30,10": 9470.54,
+              "30,20": 9537.38,
+              "30,30": 9444.18,
+              "30,40": 9335.02,
+              "40,-20": 9515.42,
+              "40,0": 9104.18,
+              "40,10": 9234.22,
+              "40,20": 9337.18,
+              "40,30": 9292.38,
+              "40,40": 8995.74,
+              "47,-20": 9330.02,
+              "47,0": 8931.54,
+              "47,10": 9065.06,
+              "47,20": 9225.46,
+              "47,30": 9274.98,
+              "47,40": 9185.06,
+              "55,-20": 8924.5,
+              "55,0": 8823.94,
+              "55,10": 8995.26,
+              "55,20": 9055.42,
+              "55,30": 9062.62,
+              "55,40": 9065.86,
+              "65,-20": 8532.82,
+              "65,0": 8716.58,
+              "65,10": 8794.3,
+              "65,20": 8799.1,
+              "65,30": 8718.74,
+              "65,40": 8582.5
+            },
+            "Budapest": 9207.54,
+            "Kaposvar": 9212.7,
+            "regions": {
+              "Hungary_box": {
+                "min": 9164.9,
+                "max": 9279.3,
+                "median": 9218.84
+              },
+              "Carpathian_Basin": {
+                "min": 9135.54,
+                "max": 9312.3,
+                "median": 9228.34
+              },
+              "Western_Mediterranean": {
+                "min": 8973.58,
+                "max": 9347.94,
+                "median": 9172.58
+              },
+              "Central_Mediterranean": {
+                "min": 9060.78,
+                "max": 9537.78,
+                "median": 9338.26
+              },
+              "Eastern_Mediterranean": {
+                "min": 9133.54,
+                "max": 9537.38,
+                "median": 9360.42
+              },
+              "North_Africa": {
+                "min": 9229.02,
+                "max": 9682.06,
+                "median": 9490.54
+              }
+            }
+          },
+          "surface_pressure": {
+            "unit": "hPa",
+            "extrema": {
+              "min": {
+                "value": 660.32,
+                "lat": 73.0,
+                "lon": -35.0
+              },
+              "max": {
+                "value": 1068.03,
+                "lat": 31.5,
+                "lon": 35.5
+              }
+            },
+            "grid_samples": {
+              "30,-20": 1024.02,
+              "30,0": 966.43,
+              "30,10": 979.2,
+              "30,20": 1026.29,
+              "30,30": 1006.98,
+              "30,40": 944.18,
+              "40,-20": 1017.62,
+              "40,0": 999.47,
+              "40,10": 1016.02,
+              "40,20": 974.99,
+              "40,30": 925.73,
+              "40,40": 804.0,
+              "47,-20": 1001.66,
+              "47,0": 991.07,
+              "47,10": 797.28,
+              "47,20": 1008.1,
+              "47,30": 1011.04,
+              "47,40": 1025.78,
+              "55,-20": 983.41,
+              "55,0": 990.06,
+              "55,10": 1006.86,
+              "55,20": 1014.48,
+              "55,30": 997.38,
+              "55,40": 1002.56,
+              "65,-20": 905.07,
+              "65,0": 983.76,
+              "65,10": 997.82,
+              "65,20": 973.38,
+              "65,30": 982.16,
+              "65,40": 1002.58
+            },
+            "Budapest": 995.46,
+            "Kaposvar": 996.19,
+            "regions": {
+              "Hungary_box": {
+                "min": 886.58,
+                "max": 1010.74,
+                "median": 998.85
+              },
+              "Carpathian_Basin": {
+                "min": 842.4,
+                "max": 1017.38,
+                "median": 981.57
+              },
+              "Western_Mediterranean": {
+                "min": 789.58,
+                "max": 1018.14,
+                "median": 998.08
+              },
+              "Central_Mediterranean": {
+                "min": 845.01,
+                "max": 1027.33,
+                "median": 1019.18
+              },
+              "Eastern_Mediterranean": {
+                "min": 757.01,
+                "max": 1068.03,
+                "median": 1021.49
+              },
+              "North_Africa": {
+                "min": 740.19,
+                "max": 1037.82,
+                "median": 980.11
+              }
+            }
           },
           "wind850": {
             "unit": "m/s",
@@ -626,12 +1364,12 @@
               "min": {
                 "value": 0.01,
                 "lat": 22.5,
-                "lon": 14
+                "lon": 14.0
               },
               "max": {
                 "value": 46.93,
                 "lat": 52.5,
-                "lon": -35
+                "lon": -35.0
               }
             },
             "grid_samples": {
@@ -666,14 +1404,47 @@
               "65,30": 8.05,
               "65,40": 10.55
             },
-            "Budapest": 15.53
+            "Budapest": 15.53,
+            "Kaposvar": 14.6,
+            "regions": {
+              "Hungary_box": {
+                "min": 3.12,
+                "max": 21.86,
+                "median": 12.37
+              },
+              "Carpathian_Basin": {
+                "min": 0.31,
+                "max": 23.57,
+                "median": 8.21
+              },
+              "Western_Mediterranean": {
+                "min": 0.36,
+                "max": 26.34,
+                "median": 13.79
+              },
+              "Central_Mediterranean": {
+                "min": 1.19,
+                "max": 23.92,
+                "median": 6.89
+              },
+              "Eastern_Mediterranean": {
+                "min": 0.02,
+                "max": 15.5,
+                "median": 4.06
+              },
+              "North_Africa": {
+                "min": 0.01,
+                "max": 14.02,
+                "median": 5.07
+              }
+            }
           },
           "u850": {
             "unit": "m/s",
             "extrema": {
               "min": {
                 "value": -22.62,
-                "lat": 57,
+                "lat": 57.0,
                 "lon": -30.75
               },
               "max": {
@@ -714,7 +1485,40 @@
               "65,30": 5.02,
               "65,40": 5.01
             },
-            "Budapest": 9.6
+            "Budapest": 9.6,
+            "Kaposvar": 9.68,
+            "regions": {
+              "Hungary_box": {
+                "min": -0.34,
+                "max": 17.7,
+                "median": 8.04
+              },
+              "Carpathian_Basin": {
+                "min": -5.09,
+                "max": 18.06,
+                "median": 4.09
+              },
+              "Western_Mediterranean": {
+                "min": -12.65,
+                "max": 24.12,
+                "median": 11.99
+              },
+              "Central_Mediterranean": {
+                "min": -10.81,
+                "max": 16.49,
+                "median": 3.52
+              },
+              "Eastern_Mediterranean": {
+                "min": -4.52,
+                "max": 10.9,
+                "median": 1.54
+              },
+              "North_Africa": {
+                "min": -10.43,
+                "max": 13.86,
+                "median": 0.36
+              }
+            }
           },
           "v850": {
             "unit": "m/s",
@@ -722,11 +1526,11 @@
               "min": {
                 "value": -28.46,
                 "lat": 55.5,
-                "lon": -35
+                "lon": -35.0
               },
               "max": {
                 "value": 32.13,
-                "lat": 62,
+                "lat": 62.0,
                 "lon": 4.5
               }
             },
@@ -752,7 +1556,7 @@
               "55,-20": 8.98,
               "55,0": 19.98,
               "55,10": 10.82,
-              "55,20": 0,
+              "55,20": 0.0,
               "55,30": -1.25,
               "55,40": 0.42,
               "65,-20": -2.21,
@@ -762,7 +1566,283 @@
               "65,30": -6.29,
               "65,40": -9.29
             },
-            "Budapest": 12.2
+            "Budapest": 12.2,
+            "Kaposvar": 10.92,
+            "regions": {
+              "Hungary_box": {
+                "min": 2.21,
+                "max": 17.89,
+                "median": 7.86
+              },
+              "Carpathian_Basin": {
+                "min": -1.03,
+                "max": 18.62,
+                "median": 6.51
+              },
+              "Western_Mediterranean": {
+                "min": -6.94,
+                "max": 18.2,
+                "median": 4.27
+              },
+              "Central_Mediterranean": {
+                "min": -2.16,
+                "max": 23.66,
+                "median": 5.52
+              },
+              "Eastern_Mediterranean": {
+                "min": -15.5,
+                "max": 7.98,
+                "median": -0.98
+              },
+              "North_Africa": {
+                "min": -12.37,
+                "max": 11.95,
+                "median": 0.32
+              }
+            }
+          },
+          "wind700": {
+            "unit": "m/s",
+            "extrema": {
+              "min": {
+                "value": 0.03,
+                "lat": 35.25,
+                "lon": 42.25
+              },
+              "max": {
+                "value": 53.18,
+                "lat": 48.5,
+                "lon": -30.75
+              }
+            },
+            "grid_samples": {
+              "30,-20": 11.64,
+              "30,0": 5.95,
+              "30,10": 6.89,
+              "30,20": 10.05,
+              "30,30": 10.48,
+              "30,40": 19.64,
+              "40,-20": 20.74,
+              "40,0": 10.78,
+              "40,10": 18.24,
+              "40,20": 9.53,
+              "40,30": 10.06,
+              "40,40": 6.3,
+              "47,-20": 22.5,
+              "47,0": 13.41,
+              "47,10": 6.76,
+              "47,20": 14.7,
+              "47,30": 3.8,
+              "47,40": 2.06,
+              "55,-20": 14.32,
+              "55,0": 18.54,
+              "55,10": 12.05,
+              "55,20": 11.84,
+              "55,30": 19.85,
+              "55,40": 17.39,
+              "65,-20": 3.34,
+              "65,0": 18.22,
+              "65,10": 14.23,
+              "65,20": 9.97,
+              "65,30": 16.23,
+              "65,40": 13.49
+            },
+            "Budapest": 13.7,
+            "Kaposvar": 15.79,
+            "regions": {
+              "Hungary_box": {
+                "min": 11.04,
+                "max": 20.5,
+                "median": 14.3
+              },
+              "Carpathian_Basin": {
+                "min": 1.43,
+                "max": 23.04,
+                "median": 12.54
+              },
+              "Western_Mediterranean": {
+                "min": 2.34,
+                "max": 30.75,
+                "median": 16.03
+              },
+              "Central_Mediterranean": {
+                "min": 4.46,
+                "max": 23.27,
+                "median": 10.45
+              },
+              "Eastern_Mediterranean": {
+                "min": 0.13,
+                "max": 24.5,
+                "median": 9.78
+              },
+              "North_Africa": {
+                "min": 0.13,
+                "max": 17.99,
+                "median": 7.87
+              }
+            }
+          },
+          "u700": {
+            "unit": "m/s",
+            "extrema": {
+              "min": {
+                "value": -14.89,
+                "lat": 59.75,
+                "lon": -34.5
+              },
+              "max": {
+                "value": 52.88,
+                "lat": 48.5,
+                "lon": -30.75
+              }
+            },
+            "grid_samples": {
+              "30,-20": -0.97,
+              "30,0": 5.0,
+              "30,10": 5.4,
+              "30,20": 1.13,
+              "30,30": 4.18,
+              "30,40": 15.36,
+              "40,-20": 13.26,
+              "40,0": 10.7,
+              "40,10": 13.31,
+              "40,20": 5.7,
+              "40,30": 1.42,
+              "40,40": -6.22,
+              "47,-20": 21.7,
+              "47,0": 5.95,
+              "47,10": -2.03,
+              "47,20": 10.06,
+              "47,30": 3.71,
+              "47,40": -1.35,
+              "55,-20": 11.39,
+              "55,0": 3.37,
+              "55,10": 7.28,
+              "55,20": 11.81,
+              "55,30": 19.8,
+              "55,40": 17.08,
+              "65,-20": -3.29,
+              "65,0": 4.65,
+              "65,10": 11.59,
+              "65,20": 9.18,
+              "65,30": 9.72,
+              "65,40": 7.13
+            },
+            "Budapest": 9.16,
+            "Kaposvar": 9.5,
+            "regions": {
+              "Hungary_box": {
+                "min": 3.7,
+                "max": 13.96,
+                "median": 9.7
+              },
+              "Carpathian_Basin": {
+                "min": -1.69,
+                "max": 18.84,
+                "median": 9.3
+              },
+              "Western_Mediterranean": {
+                "min": -5.43,
+                "max": 30.16,
+                "median": 14.54
+              },
+              "Central_Mediterranean": {
+                "min": 0.84,
+                "max": 13.91,
+                "median": 5.91
+              },
+              "Eastern_Mediterranean": {
+                "min": -7.06,
+                "max": 10.22,
+                "median": 3.02
+              },
+              "North_Africa": {
+                "min": -8.66,
+                "max": 17.93,
+                "median": 4.77
+              }
+            }
+          },
+          "v700": {
+            "unit": "m/s",
+            "extrema": {
+              "min": {
+                "value": -24.53,
+                "lat": 55.5,
+                "lon": -35.0
+              },
+              "max": {
+                "value": 27.88,
+                "lat": 47.25,
+                "lon": 4.75
+              }
+            },
+            "grid_samples": {
+              "30,-20": -11.6,
+              "30,0": 3.23,
+              "30,10": 4.28,
+              "30,20": 9.99,
+              "30,30": -9.61,
+              "30,40": -12.24,
+              "40,-20": -15.95,
+              "40,0": -1.29,
+              "40,10": 12.48,
+              "40,20": 7.64,
+              "40,30": -9.96,
+              "40,40": -1.02,
+              "47,-20": -5.93,
+              "47,0": 12.02,
+              "47,10": 6.45,
+              "47,20": 10.72,
+              "47,30": -0.81,
+              "47,40": -1.55,
+              "55,-20": 8.68,
+              "55,0": 18.23,
+              "55,10": 9.61,
+              "55,20": 0.84,
+              "55,30": 1.36,
+              "55,40": -3.28,
+              "65,-20": -0.54,
+              "65,0": 17.62,
+              "65,10": 8.26,
+              "65,20": 3.9,
+              "65,30": -13.0,
+              "65,40": -11.45
+            },
+            "Budapest": 10.19,
+            "Kaposvar": 12.62,
+            "regions": {
+              "Hungary_box": {
+                "min": 4.75,
+                "max": 16.68,
+                "median": 10.41
+              },
+              "Carpathian_Basin": {
+                "min": -2.99,
+                "max": 16.75,
+                "median": 8.14
+              },
+              "Western_Mediterranean": {
+                "min": -13.19,
+                "max": 15.69,
+                "median": 3.16
+              },
+              "Central_Mediterranean": {
+                "min": 1.33,
+                "max": 22.36,
+                "median": 8.29
+              },
+              "Eastern_Mediterranean": {
+                "min": -24.44,
+                "max": 12.07,
+                "median": -8.39
+              },
+              "North_Africa": {
+                "min": -15.64,
+                "max": 12.27,
+                "median": 1.02
+              }
+            }
           },
           "wind300": {
             "unit": "m/s",
@@ -770,12 +1850,12 @@
               "min": {
                 "value": 0.1,
                 "lat": 72.5,
-                "lon": -9
+                "lon": -9.0
               },
               "max": {
                 "value": 94.89,
                 "lat": 48.75,
-                "lon": -32
+                "lon": -32.0
               }
             },
             "grid_samples": {
@@ -810,7 +1890,40 @@
               "65,30": 10.49,
               "65,40": 22.61
             },
-            "Budapest": 15.85
+            "Budapest": 15.85,
+            "Kaposvar": 17.61,
+            "regions": {
+              "Hungary_box": {
+                "min": 14.99,
+                "max": 24.61,
+                "median": 18.59
+              },
+              "Carpathian_Basin": {
+                "min": 6.29,
+                "max": 25.09,
+                "median": 17.82
+              },
+              "Western_Mediterranean": {
+                "min": 10.81,
+                "max": 52.76,
+                "median": 30.15
+              },
+              "Central_Mediterranean": {
+                "min": 14.45,
+                "max": 42.29,
+                "median": 27.33
+              },
+              "Eastern_Mediterranean": {
+                "min": 7.08,
+                "max": 43.37,
+                "median": 26.45
+              },
+              "North_Africa": {
+                "min": 7.05,
+                "max": 50.5,
+                "median": 29.23
+              }
+            }
           },
           "u300": {
             "unit": "m/s",
@@ -823,7 +1936,7 @@
               "max": {
                 "value": 93.91,
                 "lat": 48.75,
-                "lon": -32
+                "lon": -32.0
               }
             },
             "grid_samples": {
@@ -858,7 +1971,40 @@
               "65,30": 4.01,
               "65,40": 4.31
             },
-            "Budapest": 13.11
+            "Budapest": 13.11,
+            "Kaposvar": 11.31,
+            "regions": {
+              "Hungary_box": {
+                "min": 8.21,
+                "max": 18.11,
+                "median": 12.61
+              },
+              "Carpathian_Basin": {
+                "min": 6.11,
+                "max": 21.71,
+                "median": 12.21
+              },
+              "Western_Mediterranean": {
+                "min": -8.89,
+                "max": 36.51,
+                "median": 23.51
+              },
+              "Central_Mediterranean": {
+                "min": 7.71,
+                "max": 37.71,
+                "median": 23.81
+              },
+              "Eastern_Mediterranean": {
+                "min": -15.49,
+                "max": 34.61,
+                "median": 20.71
+              },
+              "North_Africa": {
+                "min": -15.59,
+                "max": 40.41,
+                "median": 25.01
+              }
+            }
           },
           "v300": {
             "unit": "m/s",
@@ -877,9 +2023,9 @@
             "grid_samples": {
               "30,-20": -21.5,
               "30,0": 9.2,
-              "30,10": 12,
+              "30,10": 12.0,
               "30,20": 2.9,
-              "30,30": -22,
+              "30,30": -22.0,
               "30,40": -1.4,
               "40,-20": -20.3,
               "40,0": -3.4,
@@ -888,7 +2034,7 @@
               "40,30": -14.7,
               "40,40": -11.2,
               "47,-20": -24.9,
-              "47,0": 11,
+              "47,0": 11.0,
               "47,10": 25.6,
               "47,20": 14.4,
               "47,30": -2.1,
@@ -898,25 +2044,469 @@
               "55,10": 17.6,
               "55,20": 2.2,
               "55,30": 3.2,
-              "55,40": 1,
+              "55,40": 1.0,
               "65,-20": 4.7,
-              "65,0": 21,
+              "65,0": 21.0,
               "65,10": 5.4,
               "65,20": -12.7,
               "65,30": -9.7,
               "65,40": -22.2
             },
-            "Budapest": 8.9
+            "Budapest": 8.9,
+            "Kaposvar": 13.5,
+            "regions": {
+              "Hungary_box": {
+                "min": 8.5,
+                "max": 19.4,
+                "median": 13.55
+              },
+              "Carpathian_Basin": {
+                "min": 1.5,
+                "max": 20.8,
+                "median": 12.4
+              },
+              "Western_Mediterranean": {
+                "min": -47.3,
+                "max": 23.6,
+                "median": 10.1
+              },
+              "Central_Mediterranean": {
+                "min": 0.4,
+                "max": 31.3,
+                "median": 12.6
+              },
+              "Eastern_Mediterranean": {
+                "min": -40.69,
+                "max": 11.9,
+                "median": -14.9
+              },
+              "North_Africa": {
+                "min": -49.69,
+                "max": 25.6,
+                "median": 2.8
+              }
+            }
+          },
+          "T850_advection": {
+            "unit": "K/day",
+            "extrema": {
+              "min": {
+                "value": -453.94,
+                "lat": 73.25,
+                "lon": -26.75
+              },
+              "max": {
+                "value": 213.61,
+                "lat": 51.0,
+                "lon": -21.25
+              }
+            },
+            "grid_samples": {
+              "30,-20": -0.32,
+              "30,0": 0.39,
+              "30,10": 4.56,
+              "30,20": 0.09,
+              "30,30": -20.1,
+              "30,40": -2.83,
+              "40,-20": 6.3,
+              "40,0": -42.98,
+              "40,10": -28.09,
+              "40,20": 0.58,
+              "40,30": 0.19,
+              "40,40": null,
+              "47,-20": 14.9,
+              "47,0": -19.99,
+              "47,10": null,
+              "47,20": 8.56,
+              "47,30": 2.04,
+              "47,40": -1.22,
+              "55,-20": -9.7,
+              "55,0": 0.27,
+              "55,10": -0.75,
+              "55,20": 0.32,
+              "55,30": -11.13,
+              "55,40": 1.9,
+              "65,-20": -52.81,
+              "65,0": 1.57,
+              "65,10": 22.8,
+              "65,20": 0.55,
+              "65,30": 6.33,
+              "65,40": -28.43
+            },
+            "Budapest": 15.51,
+            "Kaposvar": -6.58,
+            "regions": {
+              "Hungary_box": {
+                "min": -124.16,
+                "max": 109.36,
+                "median": 7.05
+              },
+              "Carpathian_Basin": {
+                "min": -124.16,
+                "max": 109.36,
+                "median": 1.75
+              },
+              "Western_Mediterranean": {
+                "min": -176.46,
+                "max": 90.96,
+                "median": 0.11
+              },
+              "Central_Mediterranean": {
+                "min": -59.6,
+                "max": 55.66,
+                "median": 1.68
+              },
+              "Eastern_Mediterranean": {
+                "min": -225.96,
+                "max": 57.3,
+                "median": 0.12
+              },
+              "North_Africa": {
+                "min": -119.98,
+                "max": 31.97,
+                "median": 0.31
+              }
+            }
+          },
+          "T850_gradient": {
+            "unit": "K/100km",
+            "extrema": {
+              "min": {
+                "value": 0.0,
+                "lat": 15.5,
+                "lon": 0.0
+              },
+              "max": {
+                "value": 79.76,
+                "lat": 73.25,
+                "lon": -26.75
+              }
+            },
+            "grid_samples": {
+              "30,-20": 1.11,
+              "30,0": 0.85,
+              "30,10": 2.38,
+              "30,20": 0.84,
+              "30,30": 2.81,
+              "30,40": 0.54,
+              "40,-20": 0.88,
+              "40,0": 6.22,
+              "40,10": 3.22,
+              "40,20": 2.38,
+              "40,30": 2.7,
+              "40,40": 14.6,
+              "47,-20": 2.39,
+              "47,0": 1.82,
+              "47,10": 0.15,
+              "47,20": 1.77,
+              "47,30": 0.99,
+              "47,40": 0.83,
+              "55,-20": 1.5,
+              "55,0": 0.83,
+              "55,10": 0.1,
+              "55,20": 1.93,
+              "55,30": 1.96,
+              "55,40": 1.47,
+              "65,-20": 5.87,
+              "65,0": 0.56,
+              "65,10": 2.65,
+              "65,20": 0.43,
+              "65,30": 0.98,
+              "65,40": 3.89
+            },
+            "Budapest": 2.98,
+            "Kaposvar": 1.11,
+            "regions": {
+              "Hungary_box": {
+                "min": 0.18,
+                "max": 8.75,
+                "median": 2.17
+              },
+              "Carpathian_Basin": {
+                "min": 0.09,
+                "max": 18.61,
+                "median": 2.03
+              },
+              "Western_Mediterranean": {
+                "min": 0.02,
+                "max": 14.71,
+                "median": 1.5
+              },
+              "Central_Mediterranean": {
+                "min": 0.02,
+                "max": 15.0,
+                "median": 1.28
+              },
+              "Eastern_Mediterranean": {
+                "min": 0.03,
+                "max": 25.54,
+                "median": 1.15
+              },
+              "North_Africa": {
+                "min": 0.02,
+                "max": 20.18,
+                "median": 0.94
+              }
+            }
+          },
+          "moist_ascent_proxy": {
+            "unit": "% indicator (0 or 100)",
+            "extrema": {
+              "min": {
+                "value": 0.0,
+                "lat": 15.0,
+                "lon": -35.0
+              },
+              "max": {
+                "value": 100.0,
+                "lat": 21.25,
+                "lon": 45.25
+              }
+            },
+            "grid_samples": {
+              "30,-20": 0.0,
+              "30,0": 0.0,
+              "30,10": 0.0,
+              "30,20": 0.0,
+              "30,30": 0.0,
+              "30,40": 0.0,
+              "40,-20": 0.0,
+              "40,0": 0.0,
+              "40,10": 0.0,
+              "40,20": 0.0,
+              "40,30": 0.0,
+              "40,40": 0.0,
+              "47,-20": 0.0,
+              "47,0": 100.0,
+              "47,10": 0.0,
+              "47,20": 0.0,
+              "47,30": 0.0,
+              "47,40": 0.0,
+              "55,-20": 100.0,
+              "55,0": 100.0,
+              "55,10": 0.0,
+              "55,20": 0.0,
+              "55,30": 0.0,
+              "55,40": 0.0,
+              "65,-20": 0.0,
+              "65,0": 100.0,
+              "65,10": 0.0,
+              "65,20": 0.0,
+              "65,30": 0.0,
+              "65,40": 0.0
+            },
+            "Budapest": 0.0,
+            "Kaposvar": 0.0,
+            "regions": {
+              "Hungary_box": {
+                "min": 0.0,
+                "max": 0.0,
+                "median": 0.0,
+                "grid_fraction_percent": 0.0
+              },
+              "Carpathian_Basin": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0,
+                "grid_fraction_percent": 0.2
+              },
+              "Western_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0,
+                "grid_fraction_percent": 6.4
+              },
+              "Central_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0,
+                "grid_fraction_percent": 5.0
+              },
+              "Eastern_Mediterranean": {
+                "min": 0.0,
+                "max": 0.0,
+                "median": 0.0,
+                "grid_fraction_percent": 0.0
+              },
+              "North_Africa": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0,
+                "grid_fraction_percent": 0.0
+              }
+            }
+          },
+          "RHi250": {
+            "unit": "% w.r.t. ice (derived)",
+            "extrema": {
+              "min": {
+                "value": 0.96,
+                "lat": 53.0,
+                "lon": -31.0
+              },
+              "max": {
+                "value": 100.03,
+                "lat": 52.5,
+                "lon": -21.5
+              }
+            },
+            "grid_samples": {
+              "30,-20": 40.51,
+              "30,0": 65.54,
+              "30,10": 99.5,
+              "30,20": 67.73,
+              "30,30": 19.64,
+              "30,40": 14.06,
+              "40,-20": 77.48,
+              "40,0": 3.55,
+              "40,10": 94.13,
+              "40,20": 86.68,
+              "40,30": 16.02,
+              "40,40": 10.66,
+              "47,-20": 99.52,
+              "47,0": 21.46,
+              "47,10": 34.05,
+              "47,20": 95.61,
+              "47,30": 72.46,
+              "47,40": 89.58,
+              "55,-20": 99.17,
+              "55,0": 36.46,
+              "55,10": 98.58,
+              "55,20": 88.92,
+              "55,30": 65.84,
+              "55,40": 98.98,
+              "65,-20": 23.4,
+              "65,0": 96.16,
+              "65,10": 98.48,
+              "65,20": 85.37,
+              "65,30": 51.93,
+              "65,40": 14.28
+            },
+            "Budapest": 88.34,
+            "Kaposvar": 98.99,
+            "regions": {
+              "Hungary_box": {
+                "min": 61.13,
+                "max": 99.19,
+                "median": 95.72
+              },
+              "Carpathian_Basin": {
+                "min": 61.13,
+                "max": 99.25,
+                "median": 94.65
+              },
+              "Western_Mediterranean": {
+                "min": 1.47,
+                "max": 99.36,
+                "median": 69.8
+              },
+              "Central_Mediterranean": {
+                "min": 19.82,
+                "max": 99.56,
+                "median": 95.49
+              },
+              "Eastern_Mediterranean": {
+                "min": 11.72,
+                "max": 99.49,
+                "median": 43.83
+              },
+              "North_Africa": {
+                "min": 1.95,
+                "max": 99.73,
+                "median": 64.47
+              }
+            }
+          },
+          "RHi200": {
+            "unit": "% w.r.t. ice (derived)",
+            "extrema": {
+              "min": {
+                "value": 0.56,
+                "lat": 39.5,
+                "lon": -0.75
+              },
+              "max": {
+                "value": 99.3,
+                "lat": 19.5,
+                "lon": 47.5
+              }
+            },
+            "grid_samples": {
+              "30,-20": 65.29,
+              "30,0": 34.72,
+              "30,10": 91.7,
+              "30,20": 95.0,
+              "30,30": 24.27,
+              "30,40": 21.37,
+              "40,-20": 98.97,
+              "40,0": 9.27,
+              "40,10": 91.17,
+              "40,20": 98.64,
+              "40,30": 38.21,
+              "40,40": 5.09,
+              "47,-20": 98.97,
+              "47,0": 5.67,
+              "47,10": 14.55,
+              "47,20": 96.07,
+              "47,30": 70.29,
+              "47,40": 87.4,
+              "55,-20": 37.11,
+              "55,0": 12.79,
+              "55,10": 85.03,
+              "55,20": 75.12,
+              "55,30": 81.91,
+              "55,40": 92.93,
+              "65,-20": 9.26,
+              "65,0": 33.76,
+              "65,10": 52.33,
+              "65,20": 34.55,
+              "65,30": 13.92,
+              "65,40": 4.75
+            },
+            "Budapest": 94.15,
+            "Kaposvar": 91.32,
+            "regions": {
+              "Hungary_box": {
+                "min": 78.25,
+                "max": 98.61,
+                "median": 93.76
+              },
+              "Carpathian_Basin": {
+                "min": 58.62,
+                "max": 98.68,
+                "median": 92.85
+              },
+              "Western_Mediterranean": {
+                "min": 0.56,
+                "max": 98.68,
+                "median": 24.97
+              },
+              "Central_Mediterranean": {
+                "min": 22.9,
+                "max": 99.06,
+                "median": 92.0
+              },
+              "Eastern_Mediterranean": {
+                "min": 8.26,
+                "max": 98.89,
+                "median": 49.64
+              },
+              "North_Africa": {
+                "min": 9.3,
+                "max": 99.28,
+                "median": 59.64
+              }
+            }
           }
         },
-        "url": "https://nomads.ncep.noaa.gov/cgi-bin/filter_gfs_0p25.pl?dir=%2Fgfs.20261218%2F06%2Fatmos&file=gfs.t06z.pgrb2.0p25.f000&subregion=&leftlon=-35&rightlon=50&toplat=75&bottomlat=15&var_PRMSL=on&var_TMP=on&var_UGRD=on&var_VGRD=on&var_HGT=on&var_RH=on&var_VVEL=on&var_HCDC=on&var_TCDC=on&var_DSWRF=on&lev_mean_sea_level=on&lev_2_m_above_ground=on&lev_850_mb=on&lev_700_mb=on&lev_500_mb=on&lev_300_mb=on&lev_250_mb=on&lev_200_mb=on&lev_surface=on&lev_high_cloud_layer=on&lev_entire_atmosphere=on"
+        "url": "https://nomads.ncep.noaa.gov/cgi-bin/filter_gfs_0p25.pl?dir=%2Fgfs.20261218%2F06%2Fatmos&file=gfs.t06z.pgrb2.0p25.f000&subregion=&leftlon=-35&rightlon=50&toplat=75&bottomlat=15&var_PRMSL=on&var_TMP=on&var_UGRD=on&var_VGRD=on&var_HGT=on&var_RH=on&var_VVEL=on&var_HCDC=on&var_TCDC=on&var_DSWRF=on&var_SPFH=on&var_PRES=on&var_APCP=on&lev_mean_sea_level=on&lev_2_m_above_ground=on&lev_850_mb=on&lev_700_mb=on&lev_500_mb=on&lev_300_mb=on&lev_250_mb=on&lev_200_mb=on&lev_surface=on&lev_high_cloud_layer=on&lev_entire_atmosphere=on&lev_entire_atmosphere_%28considered_as_a_single_layer%29=on"
       },
       {
         "lead_hours": 24,
         "valid_utc": "2026-12-19T06:00:00+00:00",
         "fields": {
           "solar": {
-            "error": ""
+            "error": "StopIteration()"
           },
           "MSLP": {
             "unit": "hPa",
@@ -932,7 +2522,40 @@
                 "lon": 40.25
               }
             },
-            "Budapest": 1009.38
+            "Budapest": 1009.38,
+            "Kaposvar": 1009.7,
+            "regions": {
+              "Hungary_box": {
+                "min": 1003.45,
+                "max": 1017.61,
+                "median": 1011.12
+              },
+              "Carpathian_Basin": {
+                "min": 1002.62,
+                "max": 1019.97,
+                "median": 1012.12
+              },
+              "Western_Mediterranean": {
+                "min": 996.21,
+                "max": 1021.01,
+                "median": 1009.78
+              },
+              "Central_Mediterranean": {
+                "min": 1004.24,
+                "max": 1026.48,
+                "median": 1018.7
+              },
+              "Eastern_Mediterranean": {
+                "min": 1019.09,
+                "max": 1039.14,
+                "median": 1027.02
+              },
+              "North_Africa": {
+                "min": 1016.88,
+                "max": 1029.26,
+                "median": 1022.17
+              }
+            }
           },
           "T850": {
             "unit": "C",
@@ -940,15 +2563,48 @@
               "min": {
                 "value": -34.57,
                 "lat": 73.75,
-                "lon": -35
+                "lon": -35.0
               },
               "max": {
                 "value": 21.41,
-                "lat": 15,
+                "lat": 15.0,
                 "lon": 44.25
               }
             },
-            "Budapest": 3.65
+            "Budapest": 3.65,
+            "Kaposvar": 3.98,
+            "regions": {
+              "Hungary_box": {
+                "min": 1.4,
+                "max": 5.56,
+                "median": 3.79
+              },
+              "Carpathian_Basin": {
+                "min": -1.24,
+                "max": 8.54,
+                "median": 3.96
+              },
+              "Western_Mediterranean": {
+                "min": 0.58,
+                "max": 10.98,
+                "median": 6.45
+              },
+              "Central_Mediterranean": {
+                "min": 1.5,
+                "max": 10.94,
+                "median": 6.05
+              },
+              "Eastern_Mediterranean": {
+                "min": -10.35,
+                "max": 10.84,
+                "median": 6.41
+              },
+              "North_Africa": {
+                "min": 1.94,
+                "max": 18.46,
+                "median": 10.21
+              }
+            }
           },
           "Z500": {
             "unit": "m",
@@ -960,11 +2616,44 @@
               },
               "max": {
                 "value": 5926.82,
-                "lat": 15,
+                "lat": 15.0,
                 "lon": 49.75
               }
             },
-            "Budapest": 5528.48
+            "Budapest": 5528.48,
+            "Kaposvar": 5540.24,
+            "regions": {
+              "Hungary_box": {
+                "min": 5482.62,
+                "max": 5605.5,
+                "median": 5541.77
+              },
+              "Carpathian_Basin": {
+                "min": 5450.44,
+                "max": 5650.9,
+                "median": 5554.96
+              },
+              "Western_Mediterranean": {
+                "min": 5381.9,
+                "max": 5764.42,
+                "median": 5628.52
+              },
+              "Central_Mediterranean": {
+                "min": 5467.36,
+                "max": 5803.22,
+                "median": 5672.22
+              },
+              "Eastern_Mediterranean": {
+                "min": 5624.82,
+                "max": 5819.16,
+                "median": 5750.16
+              },
+              "North_Africa": {
+                "min": 5705.54,
+                "max": 5909.66,
+                "median": 5813.78
+              }
+            }
           },
           "RH700": {
             "unit": "%",
@@ -972,15 +2661,48 @@
               "min": {
                 "value": 0.2,
                 "lat": 17.5,
-                "lon": 34
+                "lon": 34.0
               },
               "max": {
-                "value": 100,
+                "value": 100.0,
                 "lat": 21.5,
                 "lon": 47.5
               }
             },
-            "Budapest": 67.7
+            "Budapest": 67.7,
+            "Kaposvar": 76.0,
+            "regions": {
+              "Hungary_box": {
+                "min": 33.3,
+                "max": 100.0,
+                "median": 77.25
+              },
+              "Carpathian_Basin": {
+                "min": 9.2,
+                "max": 100.0,
+                "median": 64.1
+              },
+              "Western_Mediterranean": {
+                "min": 3.3,
+                "max": 100.0,
+                "median": 87.1
+              },
+              "Central_Mediterranean": {
+                "min": 8.5,
+                "max": 100.0,
+                "median": 36.9
+              },
+              "Eastern_Mediterranean": {
+                "min": 1.9,
+                "max": 100.0,
+                "median": 15.6
+              },
+              "North_Africa": {
+                "min": 0.7,
+                "max": 100.0,
+                "median": 23.2
+              }
+            }
           },
           "omega700": {
             "unit": "Pa/s",
@@ -996,23 +2718,89 @@
                 "lon": -7.75
               }
             },
-            "Budapest": -0.28
+            "Budapest": -0.28,
+            "Kaposvar": 0.74,
+            "regions": {
+              "Hungary_box": {
+                "min": -1.48,
+                "max": 1.82,
+                "median": 0.05
+              },
+              "Carpathian_Basin": {
+                "min": -2.73,
+                "max": 4.8,
+                "median": 0.03
+              },
+              "Western_Mediterranean": {
+                "min": -6.2,
+                "max": 5.91,
+                "median": 0.03
+              },
+              "Central_Mediterranean": {
+                "min": -4.96,
+                "max": 6.36,
+                "median": -0.04
+              },
+              "Eastern_Mediterranean": {
+                "min": -2.25,
+                "max": 1.75,
+                "median": 0.0
+              },
+              "North_Africa": {
+                "min": -2.44,
+                "max": 4.05,
+                "median": 0.05
+              }
+            }
           },
           "RH250": {
             "unit": "%",
             "extrema": {
               "min": {
                 "value": 1.4,
-                "lat": 49,
+                "lat": 49.0,
                 "lon": -8.75
               },
               "max": {
-                "value": 100,
-                "lat": 15,
-                "lon": -11
+                "value": 100.0,
+                "lat": 15.0,
+                "lon": -11.0
               }
             },
-            "Budapest": 47.7
+            "Budapest": 47.7,
+            "Kaposvar": 67.6,
+            "regions": {
+              "Hungary_box": {
+                "min": 11.5,
+                "max": 100.0,
+                "median": 88.95
+              },
+              "Carpathian_Basin": {
+                "min": 5.3,
+                "max": 100.0,
+                "median": 90.0
+              },
+              "Western_Mediterranean": {
+                "min": 12.2,
+                "max": 100.0,
+                "median": 39.0
+              },
+              "Central_Mediterranean": {
+                "min": 5.3,
+                "max": 100.0,
+                "median": 57.4
+              },
+              "Eastern_Mediterranean": {
+                "min": 26.0,
+                "max": 100.0,
+                "median": 86.0
+              },
+              "North_Africa": {
+                "min": 6.6,
+                "max": 100.0,
+                "median": 53.6
+              }
+            }
           },
           "RH200": {
             "unit": "%",
@@ -1023,12 +2811,45 @@
                 "lon": -7.75
               },
               "max": {
-                "value": 100,
-                "lat": 15,
+                "value": 100.0,
+                "lat": 15.0,
                 "lon": -12.25
               }
             },
-            "Budapest": 17.2
+            "Budapest": 17.2,
+            "Kaposvar": 18.6,
+            "regions": {
+              "Hungary_box": {
+                "min": 9.9,
+                "max": 100.0,
+                "median": 23.5
+              },
+              "Carpathian_Basin": {
+                "min": 8.9,
+                "max": 100.0,
+                "median": 35.7
+              },
+              "Western_Mediterranean": {
+                "min": 14.6,
+                "max": 100.0,
+                "median": 38.0
+              },
+              "Central_Mediterranean": {
+                "min": 7.3,
+                "max": 100.0,
+                "median": 35.1
+              },
+              "Eastern_Mediterranean": {
+                "min": 38.9,
+                "max": 100.0,
+                "median": 83.2
+              },
+              "North_Africa": {
+                "min": 7.6,
+                "max": 100.0,
+                "median": 63.0
+              }
+            }
           },
           "T2m": {
             "unit": "C",
@@ -1036,38 +2857,300 @@
               "min": {
                 "value": -46.34,
                 "lat": 73.5,
-                "lon": -35
+                "lon": -35.0
               },
               "max": {
                 "value": 27.33,
-                "lat": 15,
-                "lon": 43
+                "lat": 15.0,
+                "lon": 43.0
               }
             },
-            "Budapest": 8.3
+            "Budapest": 8.3,
+            "Kaposvar": 7.69,
+            "regions": {
+              "Hungary_box": {
+                "min": -0.6,
+                "max": 11.05,
+                "median": 6.42
+              },
+              "Carpathian_Basin": {
+                "min": -4.02,
+                "max": 15.47,
+                "median": 4.13
+              },
+              "Western_Mediterranean": {
+                "min": -0.82,
+                "max": 18.05,
+                "median": 13.03
+              },
+              "Central_Mediterranean": {
+                "min": 1.38,
+                "max": 18.57,
+                "median": 15.3
+              },
+              "Eastern_Mediterranean": {
+                "min": -11.21,
+                "max": 17.78,
+                "median": 11.84
+              },
+              "North_Africa": {
+                "min": -0.24,
+                "max": 21.52,
+                "median": 11.92
+              }
+            }
           },
           "high_cloud": {
             "unit": "%",
             "extrema": {
               "min": {
-                "value": 0,
-                "lat": 15,
+                "value": 0.0,
+                "lat": 15.0,
                 "lon": -24.75
               },
               "max": {
-                "value": 100,
-                "lat": 15,
-                "lon": -13
+                "value": 100.0,
+                "lat": 15.0,
+                "lon": -13.0
               }
             },
-            "Budapest": 65.6
+            "Budapest": 65.6,
+            "Kaposvar": 22.6,
+            "regions": {
+              "Hungary_box": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 100.0
+              },
+              "Carpathian_Basin": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 100.0
+              },
+              "Western_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0
+              },
+              "Central_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 95.4
+              },
+              "Eastern_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 99.7
+              },
+              "North_Africa": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 30.9
+              }
+            }
+          },
+          "T250": {
+            "unit": "C",
+            "extrema": {
+              "min": {
+                "value": -68.77,
+                "lat": 73.25,
+                "lon": 42.5
+              },
+              "max": {
+                "value": -40.44,
+                "lat": 15.25,
+                "lon": 36.25
+              }
+            },
+            "Budapest": -56.06,
+            "Kaposvar": -57.21,
+            "regions": {
+              "Hungary_box": {
+                "min": -58.2,
+                "max": -53.33,
+                "median": -56.93
+              },
+              "Carpathian_Basin": {
+                "min": -58.97,
+                "max": -51.48,
+                "median": -56.59
+              },
+              "Western_Mediterranean": {
+                "min": -53.11,
+                "max": -48.15,
+                "median": -49.89
+              },
+              "Central_Mediterranean": {
+                "min": -58.41,
+                "max": -46.09,
+                "median": -52.32
+              },
+              "Eastern_Mediterranean": {
+                "min": -57.58,
+                "max": -45.78,
+                "median": -52.58
+              },
+              "North_Africa": {
+                "min": -53.5,
+                "max": -41.56,
+                "median": -47.0
+              }
+            }
+          },
+          "T200": {
+            "unit": "C",
+            "extrema": {
+              "min": {
+                "value": -71.4,
+                "lat": 70.25,
+                "lon": 32.0
+              },
+              "max": {
+                "value": -44.49,
+                "lat": 49.75,
+                "lon": -12.25
+              }
+            },
+            "Budapest": -58.33,
+            "Kaposvar": -58.57,
+            "regions": {
+              "Hungary_box": {
+                "min": -68.58,
+                "max": -55.88,
+                "median": -60.4
+              },
+              "Carpathian_Basin": {
+                "min": -69.33,
+                "max": -55.47,
+                "median": -62.47
+              },
+              "Western_Mediterranean": {
+                "min": -62.69,
+                "max": -54.99,
+                "median": -60.18
+              },
+              "Central_Mediterranean": {
+                "min": -66.41,
+                "max": -54.62,
+                "median": -59.0
+              },
+              "Eastern_Mediterranean": {
+                "min": -66.39,
+                "max": -57.27,
+                "median": -61.47
+              },
+              "North_Africa": {
+                "min": -62.9,
+                "max": -52.92,
+                "median": -57.77
+              }
+            }
+          },
+          "Z300": {
+            "unit": "m",
+            "extrema": {
+              "min": {
+                "value": 8491.31,
+                "lat": 72.0,
+                "lon": -18.75
+              },
+              "max": {
+                "value": 9752.07,
+                "lat": 15.0,
+                "lon": 49.75
+              }
+            },
+            "Budapest": 9059.95,
+            "Kaposvar": 9071.55,
+            "regions": {
+              "Hungary_box": {
+                "min": 8997.95,
+                "max": 9191.51,
+                "median": 9087.25
+              },
+              "Carpathian_Basin": {
+                "min": 8960.87,
+                "max": 9248.55,
+                "median": 9110.67
+              },
+              "Western_Mediterranean": {
+                "min": 8980.67,
+                "max": 9469.59,
+                "median": 9298.23
+              },
+              "Central_Mediterranean": {
+                "min": 9036.91,
+                "max": 9542.07,
+                "median": 9281.31
+              },
+              "Eastern_Mediterranean": {
+                "min": 9215.63,
+                "max": 9552.31,
+                "median": 9385.39
+              },
+              "North_Africa": {
+                "min": 9325.27,
+                "max": 9699.67,
+                "median": 9528.07
+              }
+            }
+          },
+          "surface_pressure": {
+            "unit": "hPa",
+            "extrema": {
+              "min": {
+                "value": 663.02,
+                "lat": 73.0,
+                "lon": -35.0
+              },
+              "max": {
+                "value": 1072.84,
+                "lat": 31.5,
+                "lon": 35.5
+              }
+            },
+            "Budapest": 986.76,
+            "Kaposvar": 987.98,
+            "regions": {
+              "Hungary_box": {
+                "min": 881.95,
+                "max": 1005.05,
+                "median": 990.55
+              },
+              "Carpathian_Basin": {
+                "min": 837.64,
+                "max": 1012.35,
+                "median": 974.06
+              },
+              "Western_Mediterranean": {
+                "min": 788.49,
+                "max": 1017.4,
+                "median": 994.81
+              },
+              "Central_Mediterranean": {
+                "min": 840.71,
+                "max": 1026.22,
+                "median": 1014.65
+              },
+              "Eastern_Mediterranean": {
+                "min": 762.27,
+                "max": 1072.84,
+                "median": 1020.54
+              },
+              "North_Africa": {
+                "min": 743.95,
+                "max": 1037.77,
+                "median": 980.99
+              }
+            }
           },
           "wind850": {
             "unit": "m/s",
             "extrema": {
               "min": {
                 "value": 0.01,
-                "lat": 44,
+                "lat": 44.0,
                 "lon": 46.75
               },
               "max": {
@@ -1076,7 +3159,40 @@
                 "lon": -13.25
               }
             },
-            "Budapest": 18.77
+            "Budapest": 18.77,
+            "Kaposvar": 17.2,
+            "regions": {
+              "Hungary_box": {
+                "min": 2.51,
+                "max": 26.93,
+                "median": 16.5
+              },
+              "Carpathian_Basin": {
+                "min": 0.18,
+                "max": 30.72,
+                "median": 13.88
+              },
+              "Western_Mediterranean": {
+                "min": 0.4,
+                "max": 34.0,
+                "median": 15.46
+              },
+              "Central_Mediterranean": {
+                "min": 2.2,
+                "max": 24.38,
+                "median": 8.4
+              },
+              "Eastern_Mediterranean": {
+                "min": 0.12,
+                "max": 21.37,
+                "median": 4.61
+              },
+              "North_Africa": {
+                "min": 0.05,
+                "max": 18.77,
+                "median": 4.66
+              }
+            }
           },
           "u850": {
             "unit": "m/s",
@@ -1089,17 +3205,50 @@
               "max": {
                 "value": 43.88,
                 "lat": 47.75,
-                "lon": -13
+                "lon": -13.0
               }
             },
-            "Budapest": 12.34
+            "Budapest": 12.34,
+            "Kaposvar": 12.24,
+            "regions": {
+              "Hungary_box": {
+                "min": -0.04,
+                "max": 18.04,
+                "median": 10.5
+              },
+              "Carpathian_Basin": {
+                "min": -3.66,
+                "max": 18.91,
+                "median": 8.29
+              },
+              "Western_Mediterranean": {
+                "min": -6.17,
+                "max": 33.36,
+                "median": 14.91
+              },
+              "Central_Mediterranean": {
+                "min": -3.66,
+                "max": 18.96,
+                "median": 6.3
+              },
+              "Eastern_Mediterranean": {
+                "min": -6.08,
+                "max": 15.39,
+                "median": 1.93
+              },
+              "North_Africa": {
+                "min": -11.25,
+                "max": 18.75,
+                "median": -0.29
+              }
+            }
           },
           "v850": {
             "unit": "m/s",
             "extrema": {
               "min": {
                 "value": -39.23,
-                "lat": 53,
+                "lat": 53.0,
                 "lon": -17.25
               },
               "max": {
@@ -1108,23 +3257,236 @@
                 "lon": 2.5
               }
             },
-            "Budapest": 14.14
+            "Budapest": 14.14,
+            "Kaposvar": 12.09,
+            "regions": {
+              "Hungary_box": {
+                "min": 1.86,
+                "max": 20.0,
+                "median": 11.93
+              },
+              "Carpathian_Basin": {
+                "min": -3.16,
+                "max": 25.49,
+                "median": 10.55
+              },
+              "Western_Mediterranean": {
+                "min": -5.55,
+                "max": 15.0,
+                "median": 2.87
+              },
+              "Central_Mediterranean": {
+                "min": -1.95,
+                "max": 22.9,
+                "median": 4.76
+              },
+              "Eastern_Mediterranean": {
+                "min": -5.26,
+                "max": 19.79,
+                "median": 3.07
+              },
+              "North_Africa": {
+                "min": -9.92,
+                "max": 11.79,
+                "median": -0.06
+              }
+            }
+          },
+          "wind700": {
+            "unit": "m/s",
+            "extrema": {
+              "min": {
+                "value": 0.02,
+                "lat": 22.5,
+                "lon": 24.5
+              },
+              "max": {
+                "value": 47.59,
+                "lat": 45.5,
+                "lon": -22.5
+              }
+            },
+            "Budapest": 14.01,
+            "Kaposvar": 18.33,
+            "regions": {
+              "Hungary_box": {
+                "min": 6.96,
+                "max": 22.2,
+                "median": 16.8
+              },
+              "Carpathian_Basin": {
+                "min": 2.88,
+                "max": 27.18,
+                "median": 15.08
+              },
+              "Western_Mediterranean": {
+                "min": 4.16,
+                "max": 36.68,
+                "median": 17.86
+              },
+              "Central_Mediterranean": {
+                "min": 7.07,
+                "max": 28.52,
+                "median": 11.43
+              },
+              "Eastern_Mediterranean": {
+                "min": 1.96,
+                "max": 18.86,
+                "median": 8.07
+              },
+              "North_Africa": {
+                "min": 0.02,
+                "max": 25.58,
+                "median": 7.3
+              }
+            }
+          },
+          "u700": {
+            "unit": "m/s",
+            "extrema": {
+              "min": {
+                "value": -17.55,
+                "lat": 56.25,
+                "lon": -8.5
+              },
+              "max": {
+                "value": 41.45,
+                "lat": 43.0,
+                "lon": -15.0
+              }
+            },
+            "Budapest": 9.38,
+            "Kaposvar": 12.55,
+            "regions": {
+              "Hungary_box": {
+                "min": 3.48,
+                "max": 17.0,
+                "median": 11.6
+              },
+              "Carpathian_Basin": {
+                "min": 0.87,
+                "max": 20.35,
+                "median": 10.89
+              },
+              "Western_Mediterranean": {
+                "min": 1.78,
+                "max": 35.87,
+                "median": 17.57
+              },
+              "Central_Mediterranean": {
+                "min": 4.71,
+                "max": 22.07,
+                "median": 10.33
+              },
+              "Eastern_Mediterranean": {
+                "min": -1.53,
+                "max": 14.55,
+                "median": 6.36
+              },
+              "North_Africa": {
+                "min": -6.78,
+                "max": 24.75,
+                "median": 3.97
+              }
+            }
+          },
+          "v700": {
+            "unit": "m/s",
+            "extrema": {
+              "min": {
+                "value": -39.15,
+                "lat": 46.25,
+                "lon": -23.25
+              },
+              "max": {
+                "value": 26.2,
+                "lat": 48.25,
+                "lon": 7.75
+              }
+            },
+            "Budapest": 10.4,
+            "Kaposvar": 13.35,
+            "regions": {
+              "Hungary_box": {
+                "min": 4.5,
+                "max": 17.52,
+                "median": 12.05
+              },
+              "Carpathian_Basin": {
+                "min": 0.5,
+                "max": 21.76,
+                "median": 9.02
+              },
+              "Western_Mediterranean": {
+                "min": -8.27,
+                "max": 15.67,
+                "median": 0.19
+              },
+              "Central_Mediterranean": {
+                "min": 0.01,
+                "max": 21.76,
+                "median": 3.85
+              },
+              "Eastern_Mediterranean": {
+                "min": -9.66,
+                "max": 15.04,
+                "median": 2.66
+              },
+              "North_Africa": {
+                "min": -11.49,
+                "max": 16.32,
+                "median": -1.51
+              }
+            }
           },
           "wind300": {
             "unit": "m/s",
             "extrema": {
               "min": {
                 "value": 0.01,
-                "lat": 19,
+                "lat": 19.0,
                 "lon": -27.75
               },
               "max": {
                 "value": 77.25,
-                "lat": 48,
-                "lon": -23
+                "lat": 48.0,
+                "lon": -23.0
               }
             },
-            "Budapest": 36.11
+            "Budapest": 36.11,
+            "Kaposvar": 22.22,
+            "regions": {
+              "Hungary_box": {
+                "min": 17.97,
+                "max": 37.66,
+                "median": 29.26
+              },
+              "Carpathian_Basin": {
+                "min": 11.61,
+                "max": 37.66,
+                "median": 25.06
+              },
+              "Western_Mediterranean": {
+                "min": 9.58,
+                "max": 69.69,
+                "median": 31.7
+              },
+              "Central_Mediterranean": {
+                "min": 9.77,
+                "max": 45.96,
+                "median": 30.39
+              },
+              "Eastern_Mediterranean": {
+                "min": 8.84,
+                "max": 44.69,
+                "median": 25.23
+              },
+              "North_Africa": {
+                "min": 1.26,
+                "max": 49.1,
+                "median": 28.38
+              }
+            }
           },
           "u300": {
             "unit": "m/s",
@@ -1136,37 +3498,354 @@
               },
               "max": {
                 "value": 73.89,
-                "lat": 43,
+                "lat": 43.0,
                 "lon": -11.5
               }
             },
-            "Budapest": 20.09
+            "Budapest": 20.09,
+            "Kaposvar": 13.69,
+            "regions": {
+              "Hungary_box": {
+                "min": 10.69,
+                "max": 22.09,
+                "median": 17.09
+              },
+              "Carpathian_Basin": {
+                "min": 7.09,
+                "max": 24.99,
+                "median": 15.59
+              },
+              "Western_Mediterranean": {
+                "min": 2.09,
+                "max": 69.69,
+                "median": 27.99
+              },
+              "Central_Mediterranean": {
+                "min": 8.69,
+                "max": 45.19,
+                "median": 25.59
+              },
+              "Eastern_Mediterranean": {
+                "min": 8.59,
+                "max": 44.69,
+                "median": 22.99
+              },
+              "North_Africa": {
+                "min": -28.91,
+                "max": 45.19,
+                "median": 24.69
+              }
+            }
           },
           "v300": {
             "unit": "m/s",
             "extrema": {
               "min": {
                 "value": -66.5,
-                "lat": 50,
-                "lon": -24
+                "lat": 50.0,
+                "lon": -24.0
               },
               "max": {
                 "value": 38.7,
-                "lat": 29,
+                "lat": 29.0,
                 "lon": 4.75
               }
             },
-            "Budapest": 30
+            "Budapest": 30.0,
+            "Kaposvar": 17.5,
+            "regions": {
+              "Hungary_box": {
+                "min": 11.8,
+                "max": 31.4,
+                "median": 23.9
+              },
+              "Carpathian_Basin": {
+                "min": 7.1,
+                "max": 31.4,
+                "median": 19.4
+              },
+              "Western_Mediterranean": {
+                "min": -24.0,
+                "max": 4.3,
+                "median": -14.0
+              },
+              "Central_Mediterranean": {
+                "min": -22.8,
+                "max": 31.1,
+                "median": 8.8
+              },
+              "Eastern_Mediterranean": {
+                "min": -21.1,
+                "max": 16.4,
+                "median": -0.8
+              },
+              "North_Africa": {
+                "min": -41.6,
+                "max": 38.7,
+                "median": -1.8
+              }
+            }
+          },
+          "T850_advection": {
+            "unit": "K/day",
+            "extrema": {
+              "min": {
+                "value": -445.46,
+                "lat": 73.25,
+                "lon": -26.75
+              },
+              "max": {
+                "value": 182.4,
+                "lat": 74.25,
+                "lon": 37.25
+              }
+            },
+            "Budapest": 7.15,
+            "Kaposvar": 3.19,
+            "regions": {
+              "Hungary_box": {
+                "min": -80.44,
+                "max": 72.95,
+                "median": 4.39
+              },
+              "Carpathian_Basin": {
+                "min": -201.7,
+                "max": 72.95,
+                "median": -0.22
+              },
+              "Western_Mediterranean": {
+                "min": -205.66,
+                "max": 99.9,
+                "median": 1.47
+              },
+              "Central_Mediterranean": {
+                "min": -62.9,
+                "max": 56.25,
+                "median": 2.6
+              },
+              "Eastern_Mediterranean": {
+                "min": -164.0,
+                "max": 59.87,
+                "median": -0.08
+              },
+              "North_Africa": {
+                "min": -128.16,
+                "max": 73.69,
+                "median": 0.11
+              }
+            }
+          },
+          "T850_gradient": {
+            "unit": "K/100km",
+            "extrema": {
+              "min": {
+                "value": 0.0,
+                "lat": 20.25,
+                "lon": 12.25
+              },
+              "max": {
+                "value": 71.87,
+                "lat": 73.25,
+                "lon": -26.75
+              }
+            },
+            "Budapest": 0.71,
+            "Kaposvar": 1.2,
+            "regions": {
+              "Hungary_box": {
+                "min": 0.13,
+                "max": 8.72,
+                "median": 1.53
+              },
+              "Carpathian_Basin": {
+                "min": 0.02,
+                "max": 17.0,
+                "median": 1.53
+              },
+              "Western_Mediterranean": {
+                "min": 0.05,
+                "max": 15.73,
+                "median": 1.44
+              },
+              "Central_Mediterranean": {
+                "min": 0.02,
+                "max": 9.98,
+                "median": 1.06
+              },
+              "Eastern_Mediterranean": {
+                "min": 0.02,
+                "max": 24.24,
+                "median": 1.22
+              },
+              "North_Africa": {
+                "min": 0.0,
+                "max": 15.62,
+                "median": 0.84
+              }
+            }
+          },
+          "moist_ascent_proxy": {
+            "unit": "% indicator (0 or 100)",
+            "extrema": {
+              "min": {
+                "value": 0.0,
+                "lat": 15.0,
+                "lon": -35.0
+              },
+              "max": {
+                "value": 100.0,
+                "lat": 20.0,
+                "lon": 46.5
+              }
+            },
+            "Budapest": 0.0,
+            "Kaposvar": 0.0,
+            "regions": {
+              "Hungary_box": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0,
+                "grid_fraction_percent": 15.8
+              },
+              "Carpathian_Basin": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0,
+                "grid_fraction_percent": 9.0
+              },
+              "Western_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0,
+                "grid_fraction_percent": 1.7
+              },
+              "Central_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0,
+                "grid_fraction_percent": 11.5
+              },
+              "Eastern_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0,
+                "grid_fraction_percent": 0.3
+              },
+              "North_Africa": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0,
+                "grid_fraction_percent": 0.3
+              }
+            }
+          },
+          "RHi250": {
+            "unit": "% w.r.t. ice (derived)",
+            "extrema": {
+              "min": {
+                "value": 1.41,
+                "lat": 49.25,
+                "lon": -8.75
+              },
+              "max": {
+                "value": 99.73,
+                "lat": 24.5,
+                "lon": 11.0
+              }
+            },
+            "Budapest": 47.23,
+            "Kaposvar": 66.9,
+            "regions": {
+              "Hungary_box": {
+                "min": 11.41,
+                "max": 99.2,
+                "median": 88.15
+              },
+              "Carpathian_Basin": {
+                "min": 5.27,
+                "max": 99.26,
+                "median": 89.11
+              },
+              "Western_Mediterranean": {
+                "min": 12.09,
+                "max": 99.37,
+                "median": 38.82
+              },
+              "Central_Mediterranean": {
+                "min": 5.27,
+                "max": 99.59,
+                "median": 56.87
+              },
+              "Eastern_Mediterranean": {
+                "min": 25.83,
+                "max": 99.58,
+                "median": 85.5
+              },
+              "North_Africa": {
+                "min": 6.54,
+                "max": 99.73,
+                "median": 53.34
+              }
+            }
+          },
+          "RHi200": {
+            "unit": "% w.r.t. ice (derived)",
+            "extrema": {
+              "min": {
+                "value": 0.94,
+                "lat": 48.5,
+                "lon": -7.75
+              },
+              "max": {
+                "value": 99.3,
+                "lat": 26.0,
+                "lon": 19.5
+              }
+            },
+            "Budapest": 17.02,
+            "Kaposvar": 18.43,
+            "regions": {
+              "Hungary_box": {
+                "min": 9.78,
+                "max": 98.39,
+                "median": 23.26
+              },
+              "Carpathian_Basin": {
+                "min": 8.91,
+                "max": 98.42,
+                "median": 35.1
+              },
+              "Western_Mediterranean": {
+                "min": 14.48,
+                "max": 98.8,
+                "median": 37.6
+              },
+              "Central_Mediterranean": {
+                "min": 7.21,
+                "max": 99.04,
+                "median": 34.73
+              },
+              "Eastern_Mediterranean": {
+                "min": 38.48,
+                "max": 99.12,
+                "median": 82.18
+              },
+              "North_Africa": {
+                "min": 7.59,
+                "max": 99.3,
+                "median": 62.41
+              }
+            }
           }
         },
-        "url": "https://nomads.ncep.noaa.gov/cgi-bin/filter_gfs_0p25.pl?dir=%2Fgfs.20261218%2F06%2Fatmos&file=gfs.t06z.pgrb2.0p25.f024&subregion=&leftlon=-35&rightlon=50&toplat=75&bottomlat=15&var_PRMSL=on&var_TMP=on&var_UGRD=on&var_VGRD=on&var_HGT=on&var_RH=on&var_VVEL=on&var_HCDC=on&var_TCDC=on&var_DSWRF=on&lev_mean_sea_level=on&lev_2_m_above_ground=on&lev_850_mb=on&lev_700_mb=on&lev_500_mb=on&lev_300_mb=on&lev_250_mb=on&lev_200_mb=on&lev_surface=on&lev_high_cloud_layer=on&lev_entire_atmosphere=on"
+        "url": "https://nomads.ncep.noaa.gov/cgi-bin/filter_gfs_0p25.pl?dir=%2Fgfs.20261218%2F06%2Fatmos&file=gfs.t06z.pgrb2.0p25.f024&subregion=&leftlon=-35&rightlon=50&toplat=75&bottomlat=15&var_PRMSL=on&var_TMP=on&var_UGRD=on&var_VGRD=on&var_HGT=on&var_RH=on&var_VVEL=on&var_HCDC=on&var_TCDC=on&var_DSWRF=on&var_SPFH=on&var_PRES=on&var_APCP=on&lev_mean_sea_level=on&lev_2_m_above_ground=on&lev_850_mb=on&lev_700_mb=on&lev_500_mb=on&lev_300_mb=on&lev_250_mb=on&lev_200_mb=on&lev_surface=on&lev_high_cloud_layer=on&lev_entire_atmosphere=on&lev_entire_atmosphere_%28considered_as_a_single_layer%29=on"
       },
       {
         "lead_hours": 48,
         "valid_utc": "2026-12-20T06:00:00+00:00",
         "fields": {
           "solar": {
-            "error": ""
+            "error": "StopIteration()"
           },
           "MSLP": {
             "unit": "hPa",
@@ -1182,7 +3861,40 @@
                 "lon": 40.25
               }
             },
-            "Budapest": 1005.4
+            "Budapest": 1005.4,
+            "Kaposvar": 1004.21,
+            "regions": {
+              "Hungary_box": {
+                "min": 997.81,
+                "max": 1013.95,
+                "median": 1006.73
+              },
+              "Carpathian_Basin": {
+                "min": 997.49,
+                "max": 1017.61,
+                "median": 1008.0
+              },
+              "Western_Mediterranean": {
+                "min": 995.23,
+                "max": 1023.98,
+                "median": 1006.51
+              },
+              "Central_Mediterranean": {
+                "min": 998.0,
+                "max": 1023.83,
+                "median": 1014.46
+              },
+              "Eastern_Mediterranean": {
+                "min": 1017.11,
+                "max": 1033.52,
+                "median": 1025.66
+              },
+              "North_Africa": {
+                "min": 1011.37,
+                "max": 1029.96,
+                "median": 1021.13
+              }
+            }
           },
           "T850": {
             "unit": "C",
@@ -1190,7 +3902,7 @@
               "min": {
                 "value": -37.94,
                 "lat": 74.75,
-                "lon": -35
+                "lon": -35.0
               },
               "max": {
                 "value": 22.76,
@@ -1198,7 +3910,40 @@
                 "lon": 38.75
               }
             },
-            "Budapest": 5.48
+            "Budapest": 5.48,
+            "Kaposvar": 6.77,
+            "regions": {
+              "Hungary_box": {
+                "min": 2.85,
+                "max": 8.13,
+                "median": 6.1
+              },
+              "Carpathian_Basin": {
+                "min": 1.02,
+                "max": 9.66,
+                "median": 5.36
+              },
+              "Western_Mediterranean": {
+                "min": -2.24,
+                "max": 12.25,
+                "median": 1.59
+              },
+              "Central_Mediterranean": {
+                "min": 2.7,
+                "max": 12.87,
+                "median": 8.51
+              },
+              "Eastern_Mediterranean": {
+                "min": -3.26,
+                "max": 11.03,
+                "median": 6.01
+              },
+              "North_Africa": {
+                "min": 0.05,
+                "max": 19.99,
+                "median": 12.12
+              }
+            }
           },
           "Z500": {
             "unit": "m",
@@ -1206,7 +3951,7 @@
               "min": {
                 "value": 5119.17,
                 "lat": 70.75,
-                "lon": -35
+                "lon": -35.0
               },
               "max": {
                 "value": 5918.37,
@@ -1214,23 +3959,89 @@
                 "lon": 24.5
               }
             },
-            "Budapest": 5538.33
+            "Budapest": 5538.33,
+            "Kaposvar": 5548.27,
+            "regions": {
+              "Hungary_box": {
+                "min": 5488.43,
+                "max": 5591.29,
+                "median": 5546.15
+              },
+              "Carpathian_Basin": {
+                "min": 5452.23,
+                "max": 5630.73,
+                "median": 5551.05
+              },
+              "Western_Mediterranean": {
+                "min": 5330.93,
+                "max": 5667.07,
+                "median": 5477.35
+              },
+              "Central_Mediterranean": {
+                "min": 5438.31,
+                "max": 5814.85,
+                "median": 5661.29
+              },
+              "Eastern_Mediterranean": {
+                "min": 5637.51,
+                "max": 5823.23,
+                "median": 5735.03
+              },
+              "North_Africa": {
+                "min": 5539.15,
+                "max": 5914.67,
+                "median": 5831.77
+              }
+            }
           },
           "RH700": {
             "unit": "%",
             "extrema": {
               "min": {
                 "value": 0.5,
-                "lat": 18,
+                "lat": 18.0,
                 "lon": 35.5
               },
               "max": {
-                "value": 100,
-                "lat": 27,
+                "value": 100.0,
+                "lat": 27.0,
                 "lon": 10.5
               }
             },
-            "Budapest": 61.8
+            "Budapest": 61.8,
+            "Kaposvar": 74.1,
+            "regions": {
+              "Hungary_box": {
+                "min": 41.9,
+                "max": 100.0,
+                "median": 86.7
+              },
+              "Carpathian_Basin": {
+                "min": 31.2,
+                "max": 100.0,
+                "median": 78.6
+              },
+              "Western_Mediterranean": {
+                "min": 21.4,
+                "max": 100.0,
+                "median": 70.8
+              },
+              "Central_Mediterranean": {
+                "min": 15.1,
+                "max": 100.0,
+                "median": 62.4
+              },
+              "Eastern_Mediterranean": {
+                "min": 4.0,
+                "max": 90.6,
+                "median": 26.1
+              },
+              "North_Africa": {
+                "min": 0.8,
+                "max": 100.0,
+                "median": 21.3
+              }
+            }
           },
           "omega700": {
             "unit": "Pa/s",
@@ -1238,31 +4049,97 @@
               "min": {
                 "value": -11.75,
                 "lat": 40.25,
-                "lon": 0
+                "lon": 0.0
               },
               "max": {
                 "value": 12.45,
                 "lat": 40.5,
-                "lon": 0
+                "lon": 0.0
               }
             },
-            "Budapest": 0.15
+            "Budapest": 0.15,
+            "Kaposvar": -0.07,
+            "regions": {
+              "Hungary_box": {
+                "min": -2.38,
+                "max": 2.99,
+                "median": -0.21
+              },
+              "Carpathian_Basin": {
+                "min": -2.38,
+                "max": 5.22,
+                "median": -0.04
+              },
+              "Western_Mediterranean": {
+                "min": -11.75,
+                "max": 12.45,
+                "median": -0.06
+              },
+              "Central_Mediterranean": {
+                "min": -5.22,
+                "max": 5.53,
+                "median": -0.09
+              },
+              "Eastern_Mediterranean": {
+                "min": -1.27,
+                "max": 2.19,
+                "median": 0.03
+              },
+              "North_Africa": {
+                "min": -4.93,
+                "max": 6.3,
+                "median": 0.04
+              }
+            }
           },
           "RH250": {
             "unit": "%",
             "extrema": {
               "min": {
                 "value": 2.5,
-                "lat": 37,
+                "lat": 37.0,
                 "lon": -1.5
               },
               "max": {
-                "value": 100,
-                "lat": 15,
-                "lon": -32
+                "value": 100.0,
+                "lat": 15.0,
+                "lon": -32.0
               }
             },
-            "Budapest": 91.4
+            "Budapest": 91.4,
+            "Kaposvar": 100.0,
+            "regions": {
+              "Hungary_box": {
+                "min": 36.4,
+                "max": 100.0,
+                "median": 100.0
+              },
+              "Carpathian_Basin": {
+                "min": 23.2,
+                "max": 100.0,
+                "median": 99.9
+              },
+              "Western_Mediterranean": {
+                "min": 2.5,
+                "max": 100.0,
+                "median": 12.3
+              },
+              "Central_Mediterranean": {
+                "min": 9.3,
+                "max": 100.0,
+                "median": 85.0
+              },
+              "Eastern_Mediterranean": {
+                "min": 9.7,
+                "max": 100.0,
+                "median": 39.7
+              },
+              "North_Africa": {
+                "min": 2.8,
+                "max": 100.0,
+                "median": 43.1
+              }
+            }
           },
           "RH200": {
             "unit": "%",
@@ -1270,15 +4147,48 @@
               "min": {
                 "value": 1.6,
                 "lat": 41.25,
-                "lon": 1
+                "lon": 1.0
               },
               "max": {
-                "value": 100,
-                "lat": 15,
-                "lon": -31
+                "value": 100.0,
+                "lat": 15.0,
+                "lon": -31.0
               }
             },
-            "Budapest": 44.5
+            "Budapest": 44.5,
+            "Kaposvar": 71.7,
+            "regions": {
+              "Hungary_box": {
+                "min": 35.6,
+                "max": 100.0,
+                "median": 67.15
+              },
+              "Carpathian_Basin": {
+                "min": 29.0,
+                "max": 100.0,
+                "median": 62.3
+              },
+              "Western_Mediterranean": {
+                "min": 1.6,
+                "max": 77.4,
+                "median": 4.9
+              },
+              "Central_Mediterranean": {
+                "min": 8.1,
+                "max": 100.0,
+                "median": 47.2
+              },
+              "Eastern_Mediterranean": {
+                "min": 15.4,
+                "max": 100.0,
+                "median": 37.7
+              },
+              "North_Africa": {
+                "min": 7.0,
+                "max": 100.0,
+                "median": 46.3
+              }
+            }
           },
           "T2m": {
             "unit": "C",
@@ -1286,31 +4196,293 @@
               "min": {
                 "value": -48.17,
                 "lat": 74.75,
-                "lon": -35
+                "lon": -35.0
               },
               "max": {
                 "value": 29.13,
                 "lat": 16.5,
-                "lon": 43
+                "lon": 43.0
               }
             },
-            "Budapest": 9.43
+            "Budapest": 9.43,
+            "Kaposvar": 10.03,
+            "regions": {
+              "Hungary_box": {
+                "min": 2.03,
+                "max": 13.93,
+                "median": 9.43
+              },
+              "Carpathian_Basin": {
+                "min": -2.37,
+                "max": 16.13,
+                "median": 6.13
+              },
+              "Western_Mediterranean": {
+                "min": -6.27,
+                "max": 18.13,
+                "median": 11.83
+              },
+              "Central_Mediterranean": {
+                "min": 1.93,
+                "max": 19.23,
+                "median": 16.23
+              },
+              "Eastern_Mediterranean": {
+                "min": -4.97,
+                "max": 17.83,
+                "median": 12.23
+              },
+              "North_Africa": {
+                "min": -1.07,
+                "max": 22.53,
+                "median": 13.63
+              }
+            }
           },
           "high_cloud": {
             "unit": "%",
             "extrema": {
               "min": {
-                "value": 0,
-                "lat": 15,
+                "value": 0.0,
+                "lat": 15.0,
                 "lon": -15.5
               },
               "max": {
-                "value": 100,
-                "lat": 15,
+                "value": 100.0,
+                "lat": 15.0,
                 "lon": -31.25
               }
             },
-            "Budapest": 99.3
+            "Budapest": 99.3,
+            "Kaposvar": 100.0,
+            "regions": {
+              "Hungary_box": {
+                "min": 7.3,
+                "max": 100.0,
+                "median": 100.0
+              },
+              "Carpathian_Basin": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 100.0
+              },
+              "Western_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0
+              },
+              "Central_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 83.1
+              },
+              "Eastern_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.8
+              },
+              "North_Africa": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 5.0
+              }
+            }
+          },
+          "T250": {
+            "unit": "C",
+            "extrema": {
+              "min": {
+                "value": -66.79,
+                "lat": 70.5,
+                "lon": 45.75
+              },
+              "max": {
+                "value": -39.69,
+                "lat": 15.0,
+                "lon": 39.0
+              }
+            },
+            "Budapest": -53.89,
+            "Kaposvar": -53.33,
+            "regions": {
+              "Hungary_box": {
+                "min": -55.06,
+                "max": -52.76,
+                "median": -53.89
+              },
+              "Carpathian_Basin": {
+                "min": -55.73,
+                "max": -51.87,
+                "median": -53.81
+              },
+              "Western_Mediterranean": {
+                "min": -56.35,
+                "max": -44.62,
+                "median": -50.88
+              },
+              "Central_Mediterranean": {
+                "min": -54.89,
+                "max": -47.19,
+                "median": -51.19
+              },
+              "Eastern_Mediterranean": {
+                "min": -57.04,
+                "max": -44.81,
+                "median": -50.71
+              },
+              "North_Africa": {
+                "min": -56.21,
+                "max": -41.58,
+                "median": -47.86
+              }
+            }
+          },
+          "T200": {
+            "unit": "C",
+            "extrema": {
+              "min": {
+                "value": -72.25,
+                "lat": 60.5,
+                "lon": 42.5
+              },
+              "max": {
+                "value": -46.94,
+                "lat": 41.25,
+                "lon": 1.0
+              }
+            },
+            "Budapest": -62.1,
+            "Kaposvar": -62.4,
+            "regions": {
+              "Hungary_box": {
+                "min": -63.97,
+                "max": -61.19,
+                "median": -62.87
+              },
+              "Carpathian_Basin": {
+                "min": -64.98,
+                "max": -59.69,
+                "median": -62.89
+              },
+              "Western_Mediterranean": {
+                "min": -62.21,
+                "max": -46.94,
+                "median": -52.86
+              },
+              "Central_Mediterranean": {
+                "min": -65.01,
+                "max": -55.72,
+                "median": -60.94
+              },
+              "Eastern_Mediterranean": {
+                "min": -64.67,
+                "max": -55.42,
+                "median": -59.3
+              },
+              "North_Africa": {
+                "min": -65.81,
+                "max": -53.16,
+                "median": -58.2
+              }
+            }
+          },
+          "Z300": {
+            "unit": "m",
+            "extrema": {
+              "min": {
+                "value": 8471.21,
+                "lat": 72.5,
+                "lon": -35.0
+              },
+              "max": {
+                "value": 9740.37,
+                "lat": 15.0,
+                "lon": 25.25
+              }
+            },
+            "Budapest": 9142.29,
+            "Kaposvar": 9156.57,
+            "regions": {
+              "Hungary_box": {
+                "min": 9045.61,
+                "max": 9223.85,
+                "median": 9154.73
+              },
+              "Carpathian_Basin": {
+                "min": 8991.45,
+                "max": 9262.41,
+                "median": 9159.25
+              },
+              "Western_Mediterranean": {
+                "min": 8806.69,
+                "max": 9314.17,
+                "median": 8996.13
+              },
+              "Central_Mediterranean": {
+                "min": 8980.89,
+                "max": 9508.21,
+                "median": 9315.41
+              },
+              "Eastern_Mediterranean": {
+                "min": 9232.41,
+                "max": 9542.21,
+                "median": 9380.65
+              },
+              "North_Africa": {
+                "min": 9124.33,
+                "max": 9710.57,
+                "median": 9546.85
+              }
+            }
+          },
+          "surface_pressure": {
+            "unit": "hPa",
+            "extrema": {
+              "min": {
+                "value": 661.31,
+                "lat": 73.0,
+                "lon": -35.0
+              },
+              "max": {
+                "value": 1071.06,
+                "lat": 31.5,
+                "lon": 35.5
+              }
+            },
+            "Budapest": 982.96,
+            "Kaposvar": 982.8,
+            "regions": {
+              "Hungary_box": {
+                "min": 879.78,
+                "max": 1000.59,
+                "median": 985.84
+              },
+              "Carpathian_Basin": {
+                "min": 836.77,
+                "max": 1010.58,
+                "median": 970.75
+              },
+              "Western_Mediterranean": {
+                "min": 782.94,
+                "max": 1022.21,
+                "median": 991.47
+              },
+              "Central_Mediterranean": {
+                "min": 839.52,
+                "max": 1023.41,
+                "median": 1008.64
+              },
+              "Eastern_Mediterranean": {
+                "min": 761.84,
+                "max": 1071.06,
+                "median": 1019.28
+              },
+              "North_Africa": {
+                "min": 744.64,
+                "max": 1035.95,
+                "median": 980.43
+              }
+            }
           },
           "wind850": {
             "unit": "m/s",
@@ -1323,10 +4495,43 @@
               "max": {
                 "value": 35.65,
                 "lat": 40.5,
-                "lon": 0
+                "lon": 0.0
               }
             },
-            "Budapest": 16.95
+            "Budapest": 16.95,
+            "Kaposvar": 20.43,
+            "regions": {
+              "Hungary_box": {
+                "min": 8.59,
+                "max": 28.5,
+                "median": 18.0
+              },
+              "Carpathian_Basin": {
+                "min": 0.8,
+                "max": 28.5,
+                "median": 15.88
+              },
+              "Western_Mediterranean": {
+                "min": 0.19,
+                "max": 35.65,
+                "median": 16.8
+              },
+              "Central_Mediterranean": {
+                "min": 2.87,
+                "max": 29.16,
+                "median": 12.36
+              },
+              "Eastern_Mediterranean": {
+                "min": 0.02,
+                "max": 20.88,
+                "median": 3.91
+              },
+              "North_Africa": {
+                "min": 0.04,
+                "max": 30.79,
+                "median": 5.02
+              }
+            }
           },
           "u850": {
             "unit": "m/s",
@@ -1342,7 +4547,40 @@
                 "lon": 0.25
               }
             },
-            "Budapest": 9.76
+            "Budapest": 9.76,
+            "Kaposvar": 13.19,
+            "regions": {
+              "Hungary_box": {
+                "min": 4.1,
+                "max": 19.11,
+                "median": 10.46
+              },
+              "Carpathian_Basin": {
+                "min": -4.34,
+                "max": 19.11,
+                "median": 8.67
+              },
+              "Western_Mediterranean": {
+                "min": -2.81,
+                "max": 31.73,
+                "median": 15.47
+              },
+              "Central_Mediterranean": {
+                "min": -3.53,
+                "max": 22.87,
+                "median": 6.98
+              },
+              "Eastern_Mediterranean": {
+                "min": -4.04,
+                "max": 17.72,
+                "median": 2.09
+              },
+              "North_Africa": {
+                "min": -12.19,
+                "max": 29.95,
+                "median": 0.47
+              }
+            }
           },
           "v850": {
             "unit": "m/s",
@@ -1354,17 +4592,197 @@
               },
               "max": {
                 "value": 26.38,
-                "lat": 49,
+                "lat": 49.0,
                 "lon": 17.75
               }
             },
-            "Budapest": 13.86
+            "Budapest": 13.86,
+            "Kaposvar": 15.6,
+            "regions": {
+              "Hungary_box": {
+                "min": 6.98,
+                "max": 25.56,
+                "median": 14.03
+              },
+              "Carpathian_Basin": {
+                "min": -0.63,
+                "max": 26.38,
+                "median": 12.98
+              },
+              "Western_Mediterranean": {
+                "min": -22.79,
+                "max": 16.93,
+                "median": -1.91
+              },
+              "Central_Mediterranean": {
+                "min": 1.11,
+                "max": 25.57,
+                "median": 8.03
+              },
+              "Eastern_Mediterranean": {
+                "min": -4.7,
+                "max": 14.97,
+                "median": 2.96
+              },
+              "North_Africa": {
+                "min": -17.11,
+                "max": 10.36,
+                "median": -0.57
+              }
+            }
+          },
+          "wind700": {
+            "unit": "m/s",
+            "extrema": {
+              "min": {
+                "value": 0.01,
+                "lat": 15.5,
+                "lon": 45.25
+              },
+              "max": {
+                "value": 36.88,
+                "lat": 50.0,
+                "lon": -32.0
+              }
+            },
+            "Budapest": 19.65,
+            "Kaposvar": 16.12,
+            "regions": {
+              "Hungary_box": {
+                "min": 11.34,
+                "max": 28.31,
+                "median": 17.23
+              },
+              "Carpathian_Basin": {
+                "min": 6.9,
+                "max": 29.84,
+                "median": 16.5
+              },
+              "Western_Mediterranean": {
+                "min": 4.53,
+                "max": 36.54,
+                "median": 20.87
+              },
+              "Central_Mediterranean": {
+                "min": 4.53,
+                "max": 29.82,
+                "median": 14.58
+              },
+              "Eastern_Mediterranean": {
+                "min": 0.27,
+                "max": 19.3,
+                "median": 7.21
+              },
+              "North_Africa": {
+                "min": 0.57,
+                "max": 36.44,
+                "median": 7.93
+              }
+            }
+          },
+          "u700": {
+            "unit": "m/s",
+            "extrema": {
+              "min": {
+                "value": -14.65,
+                "lat": 25.5,
+                "lon": -18.5
+              },
+              "max": {
+                "value": 36.37,
+                "lat": 34.5,
+                "lon": -2.25
+              }
+            },
+            "Budapest": 14.08,
+            "Kaposvar": 12.36,
+            "regions": {
+              "Hungary_box": {
+                "min": 7.91,
+                "max": 19.03,
+                "median": 13.08
+              },
+              "Carpathian_Basin": {
+                "min": 3.39,
+                "max": 22.11,
+                "median": 13.58
+              },
+              "Western_Mediterranean": {
+                "min": 1.07,
+                "max": 36.24,
+                "median": 16.48
+              },
+              "Central_Mediterranean": {
+                "min": 1.07,
+                "max": 20.67,
+                "median": 10.78
+              },
+              "Eastern_Mediterranean": {
+                "min": 0.26,
+                "max": 17.13,
+                "median": 6.85
+              },
+              "North_Africa": {
+                "min": -12.53,
+                "max": 36.37,
+                "median": 5.59
+              }
+            }
+          },
+          "v700": {
+            "unit": "m/s",
+            "extrema": {
+              "min": {
+                "value": -29.26,
+                "lat": 49.5,
+                "lon": -10.0
+              },
+              "max": {
+                "value": 24.94,
+                "lat": 43.75,
+                "lon": 18.25
+              }
+            },
+            "Budapest": 13.71,
+            "Kaposvar": 10.35,
+            "regions": {
+              "Hungary_box": {
+                "min": 4.22,
+                "max": 20.97,
+                "median": 11.85
+              },
+              "Carpathian_Basin": {
+                "min": -0.0,
+                "max": 24.9,
+                "median": 8.88
+              },
+              "Western_Mediterranean": {
+                "min": -26.3,
+                "max": 24.04,
+                "median": -4.31
+              },
+              "Central_Mediterranean": {
+                "min": -1.42,
+                "max": 24.94,
+                "median": 8.93
+              },
+              "Eastern_Mediterranean": {
+                "min": -3.26,
+                "max": 12.94,
+                "median": 1.55
+              },
+              "North_Africa": {
+                "min": -23.24,
+                "max": 15.9,
+                "median": -1.57
+              }
+            }
           },
           "wind300": {
             "unit": "m/s",
             "extrema": {
               "min": {
-                "value": 0,
+                "value": 0.0,
                 "lat": 17.5,
                 "lon": -24.25
               },
@@ -1374,7 +4792,40 @@
                 "lon": -7.75
               }
             },
-            "Budapest": 33.5
+            "Budapest": 33.5,
+            "Kaposvar": 35.11,
+            "regions": {
+              "Hungary_box": {
+                "min": 21.14,
+                "max": 43.4,
+                "median": 30.93
+              },
+              "Carpathian_Basin": {
+                "min": 20.53,
+                "max": 48.71,
+                "median": 27.85
+              },
+              "Western_Mediterranean": {
+                "min": 14.04,
+                "max": 68.94,
+                "median": 36.62
+              },
+              "Central_Mediterranean": {
+                "min": 3.94,
+                "max": 53.15,
+                "median": 31.94
+              },
+              "Eastern_Mediterranean": {
+                "min": 8.01,
+                "max": 50.71,
+                "median": 22.04
+              },
+              "North_Africa": {
+                "min": 0.1,
+                "max": 59.78,
+                "median": 28.42
+              }
+            }
           },
           "u300": {
             "unit": "m/s",
@@ -1387,16 +4838,49 @@
               "max": {
                 "value": 54.8,
                 "lat": 35.25,
-                "lon": 0
+                "lon": 0.0
               }
             },
-            "Budapest": 31.5
+            "Budapest": 31.5,
+            "Kaposvar": 31.6,
+            "regions": {
+              "Hungary_box": {
+                "min": 21.1,
+                "max": 35.6,
+                "median": 28.4
+              },
+              "Carpathian_Basin": {
+                "min": 18.7,
+                "max": 36.6,
+                "median": 26.4
+              },
+              "Western_Mediterranean": {
+                "min": 3.6,
+                "max": 54.8,
+                "median": 22.0
+              },
+              "Central_Mediterranean": {
+                "min": -3.0,
+                "max": 41.1,
+                "median": 23.8
+              },
+              "Eastern_Mediterranean": {
+                "min": 1.1,
+                "max": 47.4,
+                "median": 18.0
+              },
+              "North_Africa": {
+                "min": -13.5,
+                "max": 53.8,
+                "median": 26.4
+              }
+            }
           },
           "v300": {
             "unit": "m/s",
             "extrema": {
               "min": {
-                "value": -67,
+                "value": -67.0,
                 "lat": 42.25,
                 "lon": -7.75
               },
@@ -1406,17 +4890,301 @@
                 "lon": 9.75
               }
             },
-            "Budapest": 11.4
+            "Budapest": 11.4,
+            "Kaposvar": 15.3,
+            "regions": {
+              "Hungary_box": {
+                "min": -1.6,
+                "max": 26.9,
+                "median": 9.85
+              },
+              "Carpathian_Basin": {
+                "min": -15.9,
+                "max": 32.6,
+                "median": 6.9
+              },
+              "Western_Mediterranean": {
+                "min": -66.7,
+                "max": 49.2,
+                "median": 3.1
+              },
+              "Central_Mediterranean": {
+                "min": -13.8,
+                "max": 46.2,
+                "median": 16.9
+              },
+              "Eastern_Mediterranean": {
+                "min": -24.8,
+                "max": 16.6,
+                "median": -8.1
+              },
+              "North_Africa": {
+                "min": -38.2,
+                "max": 37.0,
+                "median": -3.1
+              }
+            }
+          },
+          "T850_advection": {
+            "unit": "K/day",
+            "extrema": {
+              "min": {
+                "value": -452.22,
+                "lat": 40.25,
+                "lon": -0.25
+              },
+              "max": {
+                "value": 304.82,
+                "lat": 67.75,
+                "lon": 40.5
+              }
+            },
+            "Budapest": 8.08,
+            "Kaposvar": -14.68,
+            "regions": {
+              "Hungary_box": {
+                "min": -76.22,
+                "max": 88.37,
+                "median": 9.26
+              },
+              "Carpathian_Basin": {
+                "min": -103.06,
+                "max": 134.19,
+                "median": 3.22
+              },
+              "Western_Mediterranean": {
+                "min": -452.22,
+                "max": 282.14,
+                "median": -4.15
+              },
+              "Central_Mediterranean": {
+                "min": -158.73,
+                "max": 96.24,
+                "median": 3.35
+              },
+              "Eastern_Mediterranean": {
+                "min": -94.47,
+                "max": 44.63,
+                "median": 0.55
+              },
+              "North_Africa": {
+                "min": -215.64,
+                "max": 137.39,
+                "median": -0.06
+              }
+            }
+          },
+          "T850_gradient": {
+            "unit": "K/100km",
+            "extrema": {
+              "min": {
+                "value": 0.0,
+                "lat": 23.75,
+                "lon": 16.25
+              },
+              "max": {
+                "value": 49.7,
+                "lat": 73.25,
+                "lon": -26.75
+              }
+            },
+            "Budapest": 0.93,
+            "Kaposvar": 0.85,
+            "regions": {
+              "Hungary_box": {
+                "min": 0.09,
+                "max": 5.43,
+                "median": 1.56
+              },
+              "Carpathian_Basin": {
+                "min": 0.06,
+                "max": 12.58,
+                "median": 1.81
+              },
+              "Western_Mediterranean": {
+                "min": 0.0,
+                "max": 15.65,
+                "median": 1.75
+              },
+              "Central_Mediterranean": {
+                "min": 0.02,
+                "max": 11.83,
+                "median": 1.1
+              },
+              "Eastern_Mediterranean": {
+                "min": 0.04,
+                "max": 14.57,
+                "median": 1.13
+              },
+              "North_Africa": {
+                "min": 0.0,
+                "max": 16.01,
+                "median": 0.95
+              }
+            }
+          },
+          "moist_ascent_proxy": {
+            "unit": "% indicator (0 or 100)",
+            "extrema": {
+              "min": {
+                "value": 0.0,
+                "lat": 15.0,
+                "lon": -35.0
+              },
+              "max": {
+                "value": 100.0,
+                "lat": 26.5,
+                "lon": 10.0
+              }
+            },
+            "Budapest": 0.0,
+            "Kaposvar": 0.0,
+            "regions": {
+              "Hungary_box": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0,
+                "grid_fraction_percent": 33.9
+              },
+              "Carpathian_Basin": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0,
+                "grid_fraction_percent": 16.4
+              },
+              "Western_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0,
+                "grid_fraction_percent": 9.9
+              },
+              "Central_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0,
+                "grid_fraction_percent": 19.7
+              },
+              "Eastern_Mediterranean": {
+                "min": 0.0,
+                "max": 0.0,
+                "median": 0.0,
+                "grid_fraction_percent": 0.0
+              },
+              "North_Africa": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0,
+                "grid_fraction_percent": 0.7
+              }
+            }
+          },
+          "RHi250": {
+            "unit": "% w.r.t. ice (derived)",
+            "extrema": {
+              "min": {
+                "value": 2.51,
+                "lat": 37.0,
+                "lon": -1.5
+              },
+              "max": {
+                "value": 99.77,
+                "lat": 20.25,
+                "lon": 14.5
+              }
+            },
+            "Budapest": 90.69,
+            "Kaposvar": 99.28,
+            "regions": {
+              "Hungary_box": {
+                "min": 36.09,
+                "max": 99.39,
+                "median": 99.23
+              },
+              "Carpathian_Basin": {
+                "min": 23.04,
+                "max": 99.41,
+                "median": 99.12
+              },
+              "Western_Mediterranean": {
+                "min": 2.51,
+                "max": 99.45,
+                "median": 12.17
+              },
+              "Central_Mediterranean": {
+                "min": 9.2,
+                "max": 99.52,
+                "median": 84.48
+              },
+              "Eastern_Mediterranean": {
+                "min": 9.67,
+                "max": 99.57,
+                "median": 39.43
+              },
+              "North_Africa": {
+                "min": 2.8,
+                "max": 99.77,
+                "median": 42.85
+              }
+            }
+          },
+          "RHi200": {
+            "unit": "% w.r.t. ice (derived)",
+            "extrema": {
+              "min": {
+                "value": 1.59,
+                "lat": 45.5,
+                "lon": 2.5
+              },
+              "max": {
+                "value": 99.45,
+                "lat": 15.0,
+                "lon": -23.5
+              }
+            },
+            "Budapest": 43.94,
+            "Kaposvar": 70.84,
+            "regions": {
+              "Hungary_box": {
+                "min": 35.19,
+                "max": 98.72,
+                "median": 66.25
+              },
+              "Carpathian_Basin": {
+                "min": 28.76,
+                "max": 98.72,
+                "median": 61.52
+              },
+              "Western_Mediterranean": {
+                "min": 1.6,
+                "max": 76.4,
+                "median": 4.81
+              },
+              "Central_Mediterranean": {
+                "min": 8.04,
+                "max": 98.92,
+                "median": 46.66
+              },
+              "Eastern_Mediterranean": {
+                "min": 15.22,
+                "max": 99.03,
+                "median": 37.35
+              },
+              "North_Africa": {
+                "min": 6.93,
+                "max": 99.42,
+                "median": 45.77
+              }
+            }
           }
         },
-        "url": "https://nomads.ncep.noaa.gov/cgi-bin/filter_gfs_0p25.pl?dir=%2Fgfs.20261218%2F06%2Fatmos&file=gfs.t06z.pgrb2.0p25.f048&subregion=&leftlon=-35&rightlon=50&toplat=75&bottomlat=15&var_PRMSL=on&var_TMP=on&var_UGRD=on&var_VGRD=on&var_HGT=on&var_RH=on&var_VVEL=on&var_HCDC=on&var_TCDC=on&var_DSWRF=on&lev_mean_sea_level=on&lev_2_m_above_ground=on&lev_850_mb=on&lev_700_mb=on&lev_500_mb=on&lev_300_mb=on&lev_250_mb=on&lev_200_mb=on&lev_surface=on&lev_high_cloud_layer=on&lev_entire_atmosphere=on"
+        "url": "https://nomads.ncep.noaa.gov/cgi-bin/filter_gfs_0p25.pl?dir=%2Fgfs.20261218%2F06%2Fatmos&file=gfs.t06z.pgrb2.0p25.f048&subregion=&leftlon=-35&rightlon=50&toplat=75&bottomlat=15&var_PRMSL=on&var_TMP=on&var_UGRD=on&var_VGRD=on&var_HGT=on&var_RH=on&var_VVEL=on&var_HCDC=on&var_TCDC=on&var_DSWRF=on&var_SPFH=on&var_PRES=on&var_APCP=on&lev_mean_sea_level=on&lev_2_m_above_ground=on&lev_850_mb=on&lev_700_mb=on&lev_500_mb=on&lev_300_mb=on&lev_250_mb=on&lev_200_mb=on&lev_surface=on&lev_high_cloud_layer=on&lev_entire_atmosphere=on&lev_entire_atmosphere_%28considered_as_a_single_layer%29=on"
       },
       {
         "lead_hours": 72,
         "valid_utc": "2026-12-21T06:00:00+00:00",
         "fields": {
           "solar": {
-            "error": ""
+            "error": "StopIteration()"
           },
           "MSLP": {
             "unit": "hPa",
@@ -1428,11 +5196,44 @@
               },
               "max": {
                 "value": 1047.18,
-                "lat": 40,
-                "lon": 42
+                "lat": 40.0,
+                "lon": 42.0
               }
             },
-            "Budapest": 1005.19
+            "Budapest": 1005.19,
+            "Kaposvar": 1004.44,
+            "regions": {
+              "Hungary_box": {
+                "min": 1002.57,
+                "max": 1013.0,
+                "median": 1005.94
+              },
+              "Carpathian_Basin": {
+                "min": 1001.27,
+                "max": 1016.18,
+                "median": 1007.7
+              },
+              "Western_Mediterranean": {
+                "min": 1001.48,
+                "max": 1027.7,
+                "median": 1015.28
+              },
+              "Central_Mediterranean": {
+                "min": 999.35,
+                "max": 1019.85,
+                "median": 1010.41
+              },
+              "Eastern_Mediterranean": {
+                "min": 1011.63,
+                "max": 1033.89,
+                "median": 1022.97
+              },
+              "North_Africa": {
+                "min": 1012.41,
+                "max": 1030.24,
+                "median": 1020.68
+              }
+            }
           },
           "T850": {
             "unit": "C",
@@ -1444,11 +5245,44 @@
               },
               "max": {
                 "value": 22.12,
-                "lat": 15,
+                "lat": 15.0,
                 "lon": 38.5
               }
             },
-            "Budapest": 4.75
+            "Budapest": 4.75,
+            "Kaposvar": 4.27,
+            "regions": {
+              "Hungary_box": {
+                "min": 1.47,
+                "max": 7.21,
+                "median": 4.65
+              },
+              "Carpathian_Basin": {
+                "min": -1.24,
+                "max": 8.84,
+                "median": 4.89
+              },
+              "Western_Mediterranean": {
+                "min": -4.09,
+                "max": 7.34,
+                "median": 0.81
+              },
+              "Central_Mediterranean": {
+                "min": 0.63,
+                "max": 13.92,
+                "median": 4.37
+              },
+              "Eastern_Mediterranean": {
+                "min": -5.36,
+                "max": 13.13,
+                "median": 7.26
+              },
+              "North_Africa": {
+                "min": -0.68,
+                "max": 19.29,
+                "median": 13.12
+              }
+            }
           },
           "Z500": {
             "unit": "m",
@@ -1456,7 +5290,7 @@
               "min": {
                 "value": 5062.65,
                 "lat": 60.75,
-                "lon": -21
+                "lon": -21.0
               },
               "max": {
                 "value": 5913.77,
@@ -1464,7 +5298,40 @@
                 "lon": 32.25
               }
             },
-            "Budapest": 5517.03
+            "Budapest": 5517.03,
+            "Kaposvar": 5503.49,
+            "regions": {
+              "Hungary_box": {
+                "min": 5454.05,
+                "max": 5577.95,
+                "median": 5526.71
+              },
+              "Carpathian_Basin": {
+                "min": 5423.47,
+                "max": 5628.99,
+                "median": 5541.81
+              },
+              "Western_Mediterranean": {
+                "min": 5392.11,
+                "max": 5757.45,
+                "median": 5534.09
+              },
+              "Central_Mediterranean": {
+                "min": 5404.43,
+                "max": 5770.17,
+                "median": 5536.57
+              },
+              "Eastern_Mediterranean": {
+                "min": 5556.33,
+                "max": 5815.01,
+                "median": 5731.83
+              },
+              "North_Africa": {
+                "min": 5531.15,
+                "max": 5909.99,
+                "median": 5831.11
+              }
+            }
           },
           "RH700": {
             "unit": "%",
@@ -1475,12 +5342,45 @@
                 "lon": 49.75
               },
               "max": {
-                "value": 100,
+                "value": 100.0,
                 "lat": 32.75,
-                "lon": 19
+                "lon": 19.0
               }
             },
-            "Budapest": 93.8
+            "Budapest": 93.8,
+            "Kaposvar": 98.7,
+            "regions": {
+              "Hungary_box": {
+                "min": 34.0,
+                "max": 100.0,
+                "median": 95.5
+              },
+              "Carpathian_Basin": {
+                "min": 24.3,
+                "max": 100.0,
+                "median": 85.2
+              },
+              "Western_Mediterranean": {
+                "min": 3.3,
+                "max": 100.0,
+                "median": 61.6
+              },
+              "Central_Mediterranean": {
+                "min": 8.0,
+                "max": 100.0,
+                "median": 77.5
+              },
+              "Eastern_Mediterranean": {
+                "min": 10.7,
+                "max": 99.5,
+                "median": 30.8
+              },
+              "North_Africa": {
+                "min": 0.7,
+                "max": 100.0,
+                "median": 18.8
+              }
+            }
           },
           "omega700": {
             "unit": "Pa/s",
@@ -1496,23 +5396,89 @@
                 "lon": -0.25
               }
             },
-            "Budapest": -0.06
+            "Budapest": -0.06,
+            "Kaposvar": -2.45,
+            "regions": {
+              "Hungary_box": {
+                "min": -2.52,
+                "max": 2.27,
+                "median": -0.07
+              },
+              "Carpathian_Basin": {
+                "min": -5.25,
+                "max": 3.75,
+                "median": -0.02
+              },
+              "Western_Mediterranean": {
+                "min": -10.79,
+                "max": 8.5,
+                "median": 0.02
+              },
+              "Central_Mediterranean": {
+                "min": -18.02,
+                "max": 5.37,
+                "median": -0.12
+              },
+              "Eastern_Mediterranean": {
+                "min": -2.58,
+                "max": 2.29,
+                "median": 0.05
+              },
+              "North_Africa": {
+                "min": -4.15,
+                "max": 4.62,
+                "median": 0.05
+              }
+            }
           },
           "RH250": {
             "unit": "%",
             "extrema": {
               "min": {
-                "value": 2,
+                "value": 2.0,
                 "lat": 57.5,
-                "lon": -20
+                "lon": -20.0
               },
               "max": {
-                "value": 100,
-                "lat": 15,
-                "lon": -23
+                "value": 100.0,
+                "lat": 15.0,
+                "lon": -23.0
               }
             },
-            "Budapest": 100
+            "Budapest": 100.0,
+            "Kaposvar": 100.0,
+            "regions": {
+              "Hungary_box": {
+                "min": 24.7,
+                "max": 100.0,
+                "median": 96.85
+              },
+              "Carpathian_Basin": {
+                "min": 23.6,
+                "max": 100.0,
+                "median": 90.3
+              },
+              "Western_Mediterranean": {
+                "min": 4.7,
+                "max": 100.0,
+                "median": 54.5
+              },
+              "Central_Mediterranean": {
+                "min": 5.8,
+                "max": 100.0,
+                "median": 23.1
+              },
+              "Eastern_Mediterranean": {
+                "min": 10.3,
+                "max": 100.0,
+                "median": 47.5
+              },
+              "North_Africa": {
+                "min": 5.7,
+                "max": 100.0,
+                "median": 38.6
+              }
+            }
           },
           "RH200": {
             "unit": "%",
@@ -1520,15 +5486,48 @@
               "min": {
                 "value": 1.4,
                 "lat": 59.75,
-                "lon": -21
+                "lon": -21.0
               },
               "max": {
-                "value": 100,
-                "lat": 15,
-                "lon": -24
+                "value": 100.0,
+                "lat": 15.0,
+                "lon": -24.0
               }
             },
-            "Budapest": 30.3
+            "Budapest": 30.3,
+            "Kaposvar": 25.3,
+            "regions": {
+              "Hungary_box": {
+                "min": 7.9,
+                "max": 89.5,
+                "median": 41.25
+              },
+              "Carpathian_Basin": {
+                "min": 4.4,
+                "max": 100.0,
+                "median": 45.6
+              },
+              "Western_Mediterranean": {
+                "min": 2.6,
+                "max": 100.0,
+                "median": 29.1
+              },
+              "Central_Mediterranean": {
+                "min": 2.7,
+                "max": 96.9,
+                "median": 13.2
+              },
+              "Eastern_Mediterranean": {
+                "min": 15.7,
+                "max": 100.0,
+                "median": 52.3
+              },
+              "North_Africa": {
+                "min": 5.1,
+                "max": 100.0,
+                "median": 42.3
+              }
+            }
           },
           "T2m": {
             "unit": "C",
@@ -1536,7 +5535,7 @@
               "min": {
                 "value": -42.79,
                 "lat": 74.5,
-                "lon": -35
+                "lon": -35.0
               },
               "max": {
                 "value": 28.21,
@@ -1544,23 +5543,285 @@
                 "lon": 41.25
               }
             },
-            "Budapest": 11.01
+            "Budapest": 11.01,
+            "Kaposvar": 9.81,
+            "regions": {
+              "Hungary_box": {
+                "min": 1.21,
+                "max": 14.11,
+                "median": 9.51
+              },
+              "Carpathian_Basin": {
+                "min": -2.19,
+                "max": 14.21,
+                "median": 6.51
+              },
+              "Western_Mediterranean": {
+                "min": -7.19,
+                "max": 15.71,
+                "median": 9.91
+              },
+              "Central_Mediterranean": {
+                "min": 0.51,
+                "max": 19.81,
+                "median": 14.41
+              },
+              "Eastern_Mediterranean": {
+                "min": -6.39,
+                "max": 18.51,
+                "median": 12.81
+              },
+              "North_Africa": {
+                "min": -1.09,
+                "max": 22.41,
+                "median": 13.71
+              }
+            }
           },
           "high_cloud": {
             "unit": "%",
             "extrema": {
               "min": {
-                "value": 0,
-                "lat": 15,
+                "value": 0.0,
+                "lat": 15.0,
                 "lon": 25.25
               },
               "max": {
-                "value": 100,
-                "lat": 15,
-                "lon": -30
+                "value": 100.0,
+                "lat": 15.0,
+                "lon": -30.0
               }
             },
-            "Budapest": 100
+            "Budapest": 100.0,
+            "Kaposvar": 100.0,
+            "regions": {
+              "Hungary_box": {
+                "min": 5.4,
+                "max": 100.0,
+                "median": 100.0
+              },
+              "Carpathian_Basin": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 100.0
+              },
+              "Western_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 5.0
+              },
+              "Central_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 2.4
+              },
+              "Eastern_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 5.0
+              },
+              "North_Africa": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 5.0
+              }
+            }
+          },
+          "T250": {
+            "unit": "C",
+            "extrema": {
+              "min": {
+                "value": -65.19,
+                "lat": 56.75,
+                "lon": 50.0
+              },
+              "max": {
+                "value": -40.98,
+                "lat": 15.0,
+                "lon": -16.5
+              }
+            },
+            "Budapest": -59.22,
+            "Kaposvar": -58.83,
+            "regions": {
+              "Hungary_box": {
+                "min": -59.56,
+                "max": -54.39,
+                "median": -57.65
+              },
+              "Carpathian_Basin": {
+                "min": -60.03,
+                "max": -50.39,
+                "median": -56.8
+              },
+              "Western_Mediterranean": {
+                "min": -56.1,
+                "max": -48.2,
+                "median": -53.56
+              },
+              "Central_Mediterranean": {
+                "min": -60.03,
+                "max": -46.49,
+                "median": -52.02
+              },
+              "Eastern_Mediterranean": {
+                "min": -57.9,
+                "max": -45.91,
+                "median": -50.66
+              },
+              "North_Africa": {
+                "min": -55.17,
+                "max": -42.51,
+                "median": -48.93
+              }
+            }
+          },
+          "T200": {
+            "unit": "C",
+            "extrema": {
+              "min": {
+                "value": -71.21,
+                "lat": 70.25,
+                "lon": 48.0
+              },
+              "max": {
+                "value": -46.62,
+                "lat": 59.25,
+                "lon": -19.75
+              }
+            },
+            "Budapest": -59.77,
+            "Kaposvar": -59.74,
+            "regions": {
+              "Hungary_box": {
+                "min": -63.76,
+                "max": -56.03,
+                "median": -61.36
+              },
+              "Carpathian_Basin": {
+                "min": -65.69,
+                "max": -53.3,
+                "median": -61.63
+              },
+              "Western_Mediterranean": {
+                "min": -66.87,
+                "max": -48.96,
+                "median": -59.92
+              },
+              "Central_Mediterranean": {
+                "min": -64.71,
+                "max": -49.48,
+                "median": -55.91
+              },
+              "Eastern_Mediterranean": {
+                "min": -64.65,
+                "max": -58.06,
+                "median": -60.79
+              },
+              "North_Africa": {
+                "min": -65.43,
+                "max": -51.71,
+                "median": -59.37
+              }
+            }
+          },
+          "Z300": {
+            "unit": "m",
+            "extrema": {
+              "min": {
+                "value": 8414.26,
+                "lat": 75.0,
+                "lon": -17.5
+              },
+              "max": {
+                "value": 9731.82,
+                "lat": 15.0,
+                "lon": 34.75
+              }
+            },
+            "Budapest": 9075.86,
+            "Kaposvar": 9051.1,
+            "regions": {
+              "Hungary_box": {
+                "min": 8976.54,
+                "max": 9171.58,
+                "median": 9088.36
+              },
+              "Carpathian_Basin": {
+                "min": 8937.62,
+                "max": 9226.02,
+                "median": 9114.86
+              },
+              "Western_Mediterranean": {
+                "min": 8853.18,
+                "max": 9445.74,
+                "median": 9096.1
+              },
+              "Central_Mediterranean": {
+                "min": 8857.94,
+                "max": 9452.9,
+                "median": 9080.02
+              },
+              "Eastern_Mediterranean": {
+                "min": 9133.42,
+                "max": 9544.78,
+                "median": 9394.9
+              },
+              "North_Africa": {
+                "min": 9039.62,
+                "max": 9701.74,
+                "median": 9536.26
+              }
+            }
+          },
+          "surface_pressure": {
+            "unit": "hPa",
+            "extrema": {
+              "min": {
+                "value": 660.3,
+                "lat": 73.0,
+                "lon": -35.0
+              },
+              "max": {
+                "value": 1068.27,
+                "lat": 31.5,
+                "lon": 35.5
+              }
+            },
+            "Budapest": 982.88,
+            "Kaposvar": 982.99,
+            "regions": {
+              "Hungary_box": {
+                "min": 878.86,
+                "max": 999.42,
+                "median": 986.73
+              },
+              "Carpathian_Basin": {
+                "min": 835.57,
+                "max": 1008.42,
+                "median": 971.07
+              },
+              "Western_Mediterranean": {
+                "min": 794.62,
+                "max": 1026.26,
+                "median": 999.7
+              },
+              "Central_Mediterranean": {
+                "min": 835.6,
+                "max": 1018.62,
+                "median": 1004.96
+              },
+              "Eastern_Mediterranean": {
+                "min": 761.33,
+                "max": 1068.27,
+                "median": 1015.06
+              },
+              "North_Africa": {
+                "min": 745.86,
+                "max": 1033.47,
+                "median": 980.43
+              }
+            }
           },
           "wind850": {
             "unit": "m/s",
@@ -1568,15 +5829,48 @@
               "min": {
                 "value": 0.01,
                 "lat": 37.5,
-                "lon": 46
+                "lon": 46.0
               },
               "max": {
                 "value": 38.49,
                 "lat": 40.5,
-                "lon": 0
+                "lon": 0.0
               }
             },
-            "Budapest": 16.81
+            "Budapest": 16.81,
+            "Kaposvar": 11.91,
+            "regions": {
+              "Hungary_box": {
+                "min": 0.86,
+                "max": 22.12,
+                "median": 15.03
+              },
+              "Carpathian_Basin": {
+                "min": 0.25,
+                "max": 23.75,
+                "median": 10.45
+              },
+              "Western_Mediterranean": {
+                "min": 0.26,
+                "max": 38.49,
+                "median": 13.71
+              },
+              "Central_Mediterranean": {
+                "min": 0.26,
+                "max": 33.68,
+                "median": 12.7
+              },
+              "Eastern_Mediterranean": {
+                "min": 0.21,
+                "max": 24.73,
+                "median": 4.24
+              },
+              "North_Africa": {
+                "min": 0.02,
+                "max": 25.01,
+                "median": 5.1
+              }
+            }
           },
           "u850": {
             "unit": "m/s",
@@ -1589,10 +5883,43 @@
               "max": {
                 "value": 36.52,
                 "lat": 58.75,
-                "lon": -21
+                "lon": -21.0
               }
             },
-            "Budapest": 6.9
+            "Budapest": 6.9,
+            "Kaposvar": -1.54,
+            "regions": {
+              "Hungary_box": {
+                "min": -2.57,
+                "max": 9.84,
+                "median": 5.61
+              },
+              "Carpathian_Basin": {
+                "min": -6.19,
+                "max": 11.78,
+                "median": 3.33
+              },
+              "Western_Mediterranean": {
+                "min": -7.5,
+                "max": 27.31,
+                "median": 9.87
+              },
+              "Central_Mediterranean": {
+                "min": -12.26,
+                "max": 21.59,
+                "median": 8.7
+              },
+              "Eastern_Mediterranean": {
+                "min": -6.88,
+                "max": 16.5,
+                "median": 1.17
+              },
+              "North_Africa": {
+                "min": -15.33,
+                "max": 20.95,
+                "median": -0.18
+              }
+            }
           },
           "v850": {
             "unit": "m/s",
@@ -1604,19 +5931,199 @@
               },
               "max": {
                 "value": 32.34,
-                "lat": 43,
+                "lat": 43.0,
                 "lon": 17.75
               }
             },
-            "Budapest": 15.33
+            "Budapest": 15.33,
+            "Kaposvar": 11.81,
+            "regions": {
+              "Hungary_box": {
+                "min": -2.32,
+                "max": 21.24,
+                "median": 13.77
+              },
+              "Carpathian_Basin": {
+                "min": -4.46,
+                "max": 23.54,
+                "median": 9.41
+              },
+              "Western_Mediterranean": {
+                "min": -33.77,
+                "max": 9.24,
+                "median": -7.54
+              },
+              "Central_Mediterranean": {
+                "min": -8.84,
+                "max": 32.34,
+                "median": 4.02
+              },
+              "Eastern_Mediterranean": {
+                "min": -2.15,
+                "max": 20.79,
+                "median": 3.56
+              },
+              "North_Africa": {
+                "min": -19.43,
+                "max": 16.75,
+                "median": -1.11
+              }
+            }
+          },
+          "wind700": {
+            "unit": "m/s",
+            "extrema": {
+              "min": {
+                "value": 0.03,
+                "lat": 40.25,
+                "lon": 46.5
+              },
+              "max": {
+                "value": 35.78,
+                "lat": 44.0,
+                "lon": 17.25
+              }
+            },
+            "Budapest": 14.9,
+            "Kaposvar": 19.68,
+            "regions": {
+              "Hungary_box": {
+                "min": 7.65,
+                "max": 24.94,
+                "median": 12.71
+              },
+              "Carpathian_Basin": {
+                "min": 3.47,
+                "max": 35.78,
+                "median": 13.5
+              },
+              "Western_Mediterranean": {
+                "min": 0.53,
+                "max": 28.46,
+                "median": 16.43
+              },
+              "Central_Mediterranean": {
+                "min": 0.11,
+                "max": 35.78,
+                "median": 17.57
+              },
+              "Eastern_Mediterranean": {
+                "min": 0.72,
+                "max": 27.03,
+                "median": 8.71
+              },
+              "North_Africa": {
+                "min": 0.13,
+                "max": 33.71,
+                "median": 8.29
+              }
+            }
+          },
+          "u700": {
+            "unit": "m/s",
+            "extrema": {
+              "min": {
+                "value": -24.7,
+                "lat": 63.5,
+                "lon": -19.0
+              },
+              "max": {
+                "value": 34.81,
+                "lat": 58.5,
+                "lon": -21.0
+              }
+            },
+            "Budapest": 5.5,
+            "Kaposvar": 7.56,
+            "regions": {
+              "Hungary_box": {
+                "min": 0.74,
+                "max": 11.47,
+                "median": 5.6
+              },
+              "Carpathian_Basin": {
+                "min": -7.85,
+                "max": 13.75,
+                "median": 6.11
+              },
+              "Western_Mediterranean": {
+                "min": -3.49,
+                "max": 25.69,
+                "median": 9.72
+              },
+              "Central_Mediterranean": {
+                "min": -7.85,
+                "max": 27.04,
+                "median": 10.84
+              },
+              "Eastern_Mediterranean": {
+                "min": 0.51,
+                "max": 15.97,
+                "median": 6.86
+              },
+              "North_Africa": {
+                "min": -6.49,
+                "max": 27.04,
+                "median": 5.14
+              }
+            }
+          },
+          "v700": {
+            "unit": "m/s",
+            "extrema": {
+              "min": {
+                "value": -27.46,
+                "lat": 61.0,
+                "lon": -26.25
+              },
+              "max": {
+                "value": 35.69,
+                "lat": 44.0,
+                "lon": 17.25
+              }
+            },
+            "Budapest": 13.85,
+            "Kaposvar": 18.17,
+            "regions": {
+              "Hungary_box": {
+                "min": 5.38,
+                "max": 23.28,
+                "median": 11.31
+              },
+              "Carpathian_Basin": {
+                "min": 1.81,
+                "max": 35.69,
+                "median": 11.69
+              },
+              "Western_Mediterranean": {
+                "min": -26.53,
+                "max": 9.05,
+                "median": -11.98
+              },
+              "Central_Mediterranean": {
+                "min": -7.69,
+                "max": 35.69,
+                "median": 8.44
+              },
+              "Eastern_Mediterranean": {
+                "min": -9.58,
+                "max": 24.64,
+                "median": 2.93
+              },
+              "North_Africa": {
+                "min": -24.51,
+                "max": 23.26,
+                "median": -1.41
+              }
+            }
           },
           "wind300": {
             "unit": "m/s",
             "extrema": {
               "min": {
                 "value": 0.04,
-                "lat": 67,
-                "lon": 45
+                "lat": 67.0,
+                "lon": 45.0
               },
               "max": {
                 "value": 93.18,
@@ -1624,23 +6131,89 @@
                 "lon": -25.5
               }
             },
-            "Budapest": 32.07
+            "Budapest": 32.07,
+            "Kaposvar": 34.39,
+            "regions": {
+              "Hungary_box": {
+                "min": 13.53,
+                "max": 40.33,
+                "median": 30.99
+              },
+              "Carpathian_Basin": {
+                "min": 11.08,
+                "max": 44.09,
+                "median": 27.8
+              },
+              "Western_Mediterranean": {
+                "min": 0.35,
+                "max": 59.53,
+                "median": 39.96
+              },
+              "Central_Mediterranean": {
+                "min": 8.07,
+                "max": 55.97,
+                "median": 37.94
+              },
+              "Eastern_Mediterranean": {
+                "min": 5.06,
+                "max": 47.44,
+                "median": 26.35
+              },
+              "North_Africa": {
+                "min": 1.03,
+                "max": 58.77,
+                "median": 28.38
+              }
+            }
           },
           "u300": {
             "unit": "m/s",
             "extrema": {
               "min": {
                 "value": -14.72,
-                "lat": 43,
+                "lat": 43.0,
                 "lon": 14.75
               },
               "max": {
                 "value": 90.48,
                 "lat": 57.25,
-                "lon": -34
+                "lon": -34.0
               }
             },
-            "Budapest": 4.58
+            "Budapest": 4.58,
+            "Kaposvar": 1.88,
+            "regions": {
+              "Hungary_box": {
+                "min": 0.58,
+                "max": 12.68,
+                "median": 5.28
+              },
+              "Carpathian_Basin": {
+                "min": -10.52,
+                "max": 20.38,
+                "median": 5.58
+              },
+              "Western_Mediterranean": {
+                "min": -2.12,
+                "max": 34.88,
+                "median": 21.58
+              },
+              "Central_Mediterranean": {
+                "min": -14.72,
+                "max": 47.98,
+                "median": 23.18
+              },
+              "Eastern_Mediterranean": {
+                "min": 2.58,
+                "max": 46.18,
+                "median": 23.48
+              },
+              "North_Africa": {
+                "min": -2.22,
+                "max": 48.18,
+                "median": 24.38
+              }
+            }
           },
           "v300": {
             "unit": "m/s",
@@ -1656,10 +6229,294 @@
                 "lon": 16.5
               }
             },
-            "Budapest": 31.74
+            "Budapest": 31.74,
+            "Kaposvar": 34.34,
+            "regions": {
+              "Hungary_box": {
+                "min": 10.64,
+                "max": 40.24,
+                "median": 30.09
+              },
+              "Carpathian_Basin": {
+                "min": 6.24,
+                "max": 43.74,
+                "median": 26.04
+              },
+              "Western_Mediterranean": {
+                "min": -55.26,
+                "max": 12.54,
+                "median": -32.56
+              },
+              "Central_Mediterranean": {
+                "min": -5.16,
+                "max": 42.84,
+                "median": 25.94
+              },
+              "Eastern_Mediterranean": {
+                "min": -15.96,
+                "max": 36.04,
+                "median": 5.74
+              },
+              "North_Africa": {
+                "min": -54.86,
+                "max": 33.54,
+                "median": -1.26
+              }
+            }
+          },
+          "T850_advection": {
+            "unit": "K/day",
+            "extrema": {
+              "min": {
+                "value": -376.66,
+                "lat": 40.75,
+                "lon": 0.25
+              },
+              "max": {
+                "value": 148.46,
+                "lat": 55.75,
+                "lon": -7.75
+              }
+            },
+            "Budapest": 16.18,
+            "Kaposvar": 5.01,
+            "regions": {
+              "Hungary_box": {
+                "min": -46.09,
+                "max": 55.3,
+                "median": 4.04
+              },
+              "Carpathian_Basin": {
+                "min": -111.97,
+                "max": 55.3,
+                "median": -0.36
+              },
+              "Western_Mediterranean": {
+                "min": -376.66,
+                "max": 126.16,
+                "median": -1.18
+              },
+              "Central_Mediterranean": {
+                "min": -87.58,
+                "max": 72.02,
+                "median": -0.93
+              },
+              "Eastern_Mediterranean": {
+                "min": -102.18,
+                "max": 60.68,
+                "median": 1.49
+              },
+              "North_Africa": {
+                "min": -209.12,
+                "max": 81.0,
+                "median": -0.61
+              }
+            }
+          },
+          "T850_gradient": {
+            "unit": "K/100km",
+            "extrema": {
+              "min": {
+                "value": 0.0,
+                "lat": 23.75,
+                "lon": -16.25
+              },
+              "max": {
+                "value": 69.02,
+                "lat": 73.25,
+                "lon": -26.75
+              }
+            },
+            "Budapest": 2.48,
+            "Kaposvar": 1.71,
+            "regions": {
+              "Hungary_box": {
+                "min": 0.12,
+                "max": 5.64,
+                "median": 1.76
+              },
+              "Carpathian_Basin": {
+                "min": 0.08,
+                "max": 18.06,
+                "median": 1.91
+              },
+              "Western_Mediterranean": {
+                "min": 0.02,
+                "max": 18.17,
+                "median": 1.55
+              },
+              "Central_Mediterranean": {
+                "min": 0.03,
+                "max": 9.89,
+                "median": 1.45
+              },
+              "Eastern_Mediterranean": {
+                "min": 0.0,
+                "max": 18.45,
+                "median": 1.46
+              },
+              "North_Africa": {
+                "min": 0.02,
+                "max": 15.21,
+                "median": 1.05
+              }
+            }
+          },
+          "moist_ascent_proxy": {
+            "unit": "% indicator (0 or 100)",
+            "extrema": {
+              "min": {
+                "value": 0.0,
+                "lat": 15.0,
+                "lon": -35.0
+              },
+              "max": {
+                "value": 100.0,
+                "lat": 30.5,
+                "lon": 17.5
+              }
+            },
+            "Budapest": 0.0,
+            "Kaposvar": 100.0,
+            "regions": {
+              "Hungary_box": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0,
+                "grid_fraction_percent": 37.6
+              },
+              "Carpathian_Basin": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0,
+                "grid_fraction_percent": 25.3
+              },
+              "Western_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0,
+                "grid_fraction_percent": 0.1
+              },
+              "Central_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0,
+                "grid_fraction_percent": 22.3
+              },
+              "Eastern_Mediterranean": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0,
+                "grid_fraction_percent": 3.2
+              },
+              "North_Africa": {
+                "min": 0.0,
+                "max": 100.0,
+                "median": 0.0,
+                "grid_fraction_percent": 1.6
+              }
+            }
+          },
+          "RHi250": {
+            "unit": "% w.r.t. ice (derived)",
+            "extrema": {
+              "min": {
+                "value": 2.0,
+                "lat": 57.75,
+                "lon": -21.25
+              },
+              "max": {
+                "value": 99.82,
+                "lat": 22.25,
+                "lon": 21.25
+              }
+            },
+            "Budapest": 99.0,
+            "Kaposvar": 98.96,
+            "regions": {
+              "Hungary_box": {
+                "min": 24.47,
+                "max": 99.2,
+                "median": 95.92
+              },
+              "Carpathian_Basin": {
+                "min": 23.45,
+                "max": 99.3,
+                "median": 89.34
+              },
+              "Western_Mediterranean": {
+                "min": 4.72,
+                "max": 99.37,
+                "median": 54.04
+              },
+              "Central_Mediterranean": {
+                "min": 5.75,
+                "max": 99.5,
+                "median": 22.92
+              },
+              "Eastern_Mediterranean": {
+                "min": 10.26,
+                "max": 99.56,
+                "median": 47.21
+              },
+              "North_Africa": {
+                "min": 5.67,
+                "max": 99.82,
+                "median": 38.35
+              }
+            }
+          },
+          "RHi200": {
+            "unit": "% w.r.t. ice (derived)",
+            "extrema": {
+              "min": {
+                "value": 1.44,
+                "lat": 59.75,
+                "lon": -21.0
+              },
+              "max": {
+                "value": 99.42,
+                "lat": 15.25,
+                "lon": -9.25
+              }
+            },
+            "Budapest": 29.9,
+            "Kaposvar": 25.01,
+            "regions": {
+              "Hungary_box": {
+                "min": 7.83,
+                "max": 88.29,
+                "median": 40.63
+              },
+              "Carpathian_Basin": {
+                "min": 4.33,
+                "max": 98.67,
+                "median": 44.98
+              },
+              "Western_Mediterranean": {
+                "min": 2.55,
+                "max": 98.7,
+                "median": 28.74
+              },
+              "Central_Mediterranean": {
+                "min": 2.68,
+                "max": 95.86,
+                "median": 13.08
+              },
+              "Eastern_Mediterranean": {
+                "min": 15.54,
+                "max": 98.91,
+                "median": 51.69
+              },
+              "North_Africa": {
+                "min": 5.06,
+                "max": 99.25,
+                "median": 41.82
+              }
+            }
           }
         },
-        "url": "https://nomads.ncep.noaa.gov/cgi-bin/filter_gfs_0p25.pl?dir=%2Fgfs.20261218%2F06%2Fatmos&file=gfs.t06z.pgrb2.0p25.f072&subregion=&leftlon=-35&rightlon=50&toplat=75&bottomlat=15&var_PRMSL=on&var_TMP=on&var_UGRD=on&var_VGRD=on&var_HGT=on&var_RH=on&var_VVEL=on&var_HCDC=on&var_TCDC=on&var_DSWRF=on&lev_mean_sea_level=on&lev_2_m_above_ground=on&lev_850_mb=on&lev_700_mb=on&lev_500_mb=on&lev_300_mb=on&lev_250_mb=on&lev_200_mb=on&lev_surface=on&lev_high_cloud_layer=on&lev_entire_atmosphere=on"
+        "url": "https://nomads.ncep.noaa.gov/cgi-bin/filter_gfs_0p25.pl?dir=%2Fgfs.20261218%2F06%2Fatmos&file=gfs.t06z.pgrb2.0p25.f072&subregion=&leftlon=-35&rightlon=50&toplat=75&bottomlat=15&var_PRMSL=on&var_TMP=on&var_UGRD=on&var_VGRD=on&var_HGT=on&var_RH=on&var_VVEL=on&var_HCDC=on&var_TCDC=on&var_DSWRF=on&var_SPFH=on&var_PRES=on&var_APCP=on&lev_mean_sea_level=on&lev_2_m_above_ground=on&lev_850_mb=on&lev_700_mb=on&lev_500_mb=on&lev_300_mb=on&lev_250_mb=on&lev_200_mb=on&lev_surface=on&lev_high_cloud_layer=on&lev_entire_atmosphere=on&lev_entire_atmosphere_%28considered_as_a_single_layer%29=on"
       }
     ],
     "errors": [],
@@ -1668,15 +6525,16 @@
   "dod_legend": {
     "source": "https://dust.aemet.es/resources/model-intercomparison-and-evaluation-of-dust-forecasts/@@images/file#page=16",
     "class_ranges": {
-      "1": "0.8–1.2",
       "0.05": "0–0.1",
       "0.15": "0.1–0.2",
       "0.3": "0.2–0.4",
       "0.6": "0.4–0.8",
+      "1": "0.8–1.2",
       "1.4": "1.2–1.6",
       "2.4": "1.6–3.2",
       "4.8": "3.2–6.4",
       "8.2": ">6.4"
-    }
+    },
+    "note": "Published SDS-WAS palette; GeoJSON class representative values, not point values or area means. Exact validity time requires separate verification."
   }
 }
