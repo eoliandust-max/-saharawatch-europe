@@ -2,6 +2,8 @@ import datetime as dt
 import json
 from pathlib import Path
 import requests
+from shapely.geometry import shape, box, Point
+from shapely import make_valid
 
 out=Path("daily-evidence")
 out.mkdir(exist_ok=True)
@@ -18,6 +20,20 @@ for offset in (0,1):
         if not features: raise ValueError("Empty feature collection")
         (out/f"dod-{day}.geojson").write_text(json.dumps(data))
         entry={"url":url,"file_date":day,"feature_count":len(features),"sample_properties":[f.get("properties") for f in features[:20]],"valid_time":"unverified"}
+        regions={"Hungary vicinity":(16,45.7,23,48.7),"Carpathian Basin":(15,44,26,50),"Western Mediterranean":(-6,35,10,44),"Central Mediterranean":(10,30,20,45),"Eastern Mediterranean":(20,30,36,42),"North Africa":(-15,20,35,35),"Central Europe":(8,47,25,55),"Western Europe":(-10,43,8,55)}
+        entry["regions"]={}
+        for name,bounds in regions.items():
+            region=box(*bounds)
+            hits=[]
+            for feature in features:
+                if feature.get("properties",{}).get("nan_data") or not feature.get("geometry"): continue
+                geom=make_valid(shape(feature["geometry"]))
+                if geom.intersects(region) and geom.intersection(region).area>0:
+                    hits.append(feature["properties"].get("value"))
+            entry["regions"][name]={"bounds":bounds,"intersecting_class_values":sorted(set(v for v in hits if isinstance(v,(int,float))))}
+        entry["point_classes"]={}
+        for name,xy in {"Budapest":(19.04,47.5),"Kaposvar":(17.79,46.36)}.items():
+            entry["point_classes"][name]=[f["properties"].get("value") for f in features if f.get("geometry") and not f.get("properties",{}).get("nan_data") and make_valid(shape(f["geometry"])).covers(Point(*xy))]
         report["dust"].append(entry)
         break
     except Exception as e:
@@ -26,7 +42,7 @@ from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
     browser=p.chromium.launch()
     page=browser.new_page(viewport={"width":1600,"height":1200})
-    for name,url in [("HungaroMet","https://www.met.hu/idojaras/elorejelzes/"),("ECMWF","https://charts.ecmwf.int/"),("DWD","https://www.dwd.de/EN/weather/weather_climate_local/europe_forecast/europe_forecast_node.html"),("CAMS","https://atmosphere.copernicus.eu/charts/packages/cams/")]:
+    for name,url in [("HungaroMet","https://www.met.hu/idojaras/elorejelzes/orszagos_elorejelzes/"),("ECMWF","https://charts.ecmwf.int/"),("DWD","https://www.dwd.de/EN/weather/weather_climate_local/europe_forecast/europe_forecast_node.html"),("CAMS","https://atmosphere.copernicus.eu/charts/packages/cams/")]:
         try:
             response=page.goto(url,wait_until="domcontentloaded",timeout=45000)
             page.wait_for_timeout(5000)
