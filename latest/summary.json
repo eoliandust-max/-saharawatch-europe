@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "workflow_run_id": "50462561631",
-  "published_utc": "2026-12-19T08:00:36.525237+00:00",
+  "workflow_run_id": "50474119715",
+  "published_utc": "2026-12-19T10:07:43.816980+00:00",
   "dust": [
     {
       "model": "median",
@@ -932,7 +932,7 @@
   ],
   "dust_collection_error": null,
   "bsc_products": {
-    "retrieved_utc": "2026-12-19T07:59:18.076838+00:00",
+    "retrieved_utc": "2026-12-19T10:06:16.863403+00:00",
     "provider": "WMO Barcelona Dust Regional Center and SDS-WAS NAMEE partners",
     "documentation": "https://dust.aemet.es/products/user-guide",
     "median_dod": [
@@ -1873,7 +1873,7 @@
     "monarch_note": "MONARCH public point-profile charts are collected separately by bsc_profiles.py; map canvas is not a classified GeoJSON layer."
   },
   "bsc_profiles": {
-    "retrieved_utc": "2026-12-19T07:59:35.156207+00:00",
+    "retrieved_utc": "2026-12-19T10:06:34.403513+00:00",
     "provider": "WMO Barcelona Dust Regional Center and SDS-WAS NAMEE partners",
     "model": "MONARCH",
     "unit": "ug/m3",
@@ -2749,7 +2749,7 @@
       "url": "https://mobil.met.hu/",
       "status": 200,
       "chart_verified": false,
-      "visible_text_unverified_time": "HungaroMet Magyar Meteorológiai Szolgáltató Nonprofit Zrt.\n\nFigyelmeztető előrejelzés\nFigyelmeztetés vasárnapra\nAktuális időjárás\nBudapest\nborult\n\t\n9°C\n\t\nDebrecen\nerősen felhős\n\t\n9°C\n\t\nGyőr\n-\n\t\n12°C\n\t\nMiskolc\nborult, párás\n\t\n4°C\n\t\nPécs\nerősen felhős\n\t\n8°C\n\t\nSzeged\nborult\n\t\n7°C\n\t\nTovábbi települések\nOrszágos előrejelzés\n2026.12.19.\n\t\n-2, 9°C\n\t\n\n\nSzombat\n\t\n4, 17°C\n2026.12.20.\n\t\n-1, 10°C\n\t\n\n\nVasárnap\n\t\n4, 20°C\n2026.12.21.\n\t\n2, 10°C\n\t\n\n\nHétfő\n\t\n6, 18°C\n2026.12.22.\n\t\n1, 8°C\n\t\n\n\nKedd\n\t\n3, 11°C\n2026.12.23.\n\t\n-2, 4°C\n\t\n\n\nSzerda\n\t\n3, 10°C\n2026.12.24.\n\t\n-3, 4°C\n\t\n\n\nCsütörtök\n\t\n1, 7°C\n2026.12.25.\n\t\n-2, +4°C\n\t\n\n\nPéntek\n\t\n1, 6°C\nRiasztás\n    \nFigyelmeztető előrejelzés\nFigyelmeztetés szombatra\nFigyelmeztetés hétfőre\nFigyelmeztetés keddre\nLinkek\nRadar\nMűhold\nÉgképek\nNapijelentés\nMET-ÉSZ adatok\nMET-ÉSZ bejelentkezés\nOrvosmeteorológia\nTavi viharjelzés\nVízhőmérsékletek\nBalatoni időjárás\nTisza-tavi időjárás\nVelencei-tavi időjárás\nUV sugárzás\nHójelentés\nRSS csatornák\nElérhetőségek\nTeljes oldal\n\nCopyright © 2026\nHungaroMet Magyar Meteorológiai Szolgáltató Nonprofit Zrt.\nAll Rights Reserved.\n\nAdatvédelmi tájékoztató\nA jobb felhasználói élmény érdekében weboldalunkon sütiket használunk.\nElfogadomAdatvédelmi nyilatkozat\nx"
+      "visible_text_unverified_time": "HungaroMet Magyar Meteorológiai Szolgáltató Nonprofit Zrt.\n\nFigyelmeztető előrejelzés\nFigyelmeztetés vasárnapra\nAktuális időjárás\nBudapest\nerősen felhős\n\t\n8°C\n\t\nDebrecen\nerősen felhős\n\t\n10°C\n\t\nGyőr\n-\n\t\n14°C\n\t\nMiskolc\nszitálás\n\t\n5°C\n\t\nPécs\nerősen felhős\n\t\n10°C\n\t\nSzeged\nerősen felhős\n\t\n8°C\n\t\nTovábbi települések\nOrszágos előrejelzés\n2026.12.19.\n\t\n-2, 9°C\n\t\n\n\nSzombat\n\t\n4, 17°C\n2026.12.20.\n\t\n-1, 10°C\n\t\n\n\nVasárnap\n\t\n4, 20°C\n2026.12.21.\n\t\n2, 10°C\n\t\n\n\nHétfő\n\t\n6, 18°C\n2026.12.22.\n\t\n1, 8°C\n\t\n\n\nKedd\n\t\n3, 11°C\n2026.12.23.\n\t\n-2, 4°C\n\t\n\n\nSzerda\n\t\n3, 10°C\n2026.12.24.\n\t\n-3, 4°C\n\t\n\n\nCsütörtök\n\t\n1, 7°C\n2026.12.25.\n\t\n-2, +4°C\n\t\n\n\nPéntek\n\t\n1, 6°C\nRiasztás\n    \nFigyelmeztető előrejelzés\nFigyelmeztetés szombatra\nFigyelmeztetés hétfőre\nFigyelmeztetés keddre\nLinkek\nRadar\nMűhold\nÉgképek\nNapijelentés\nMET-ÉSZ adatok\nMET-ÉSZ bejelentkezés\nOrvosmeteorológia\nTavi viharjelzés\nVízhőmérsékletek\nBalatoni időjárás\nTisza-tavi időjárás\nVelencei-tavi időjárás\nUV sugárzás\nHójelentés\nRSS csatornák\nElérhetőségek\nTeljes oldal\n\nCopyright © 2026\nHungaroMet Magyar Meteorológiai Szolgáltató Nonprofit Zrt.\nAll Rights Reserved.\n\nAdatvédelmi tájékoztató\nA jobb felhasználói élmény érdekében weboldalunkon sütiket használunk.\nElfogadomAdatvédelmi nyilatkozat\nx"
     },
     {
       "source": "ECMWF",
@@ -2771,7 +2771,7 @@
     }
   ],
   "gfs": {
-    "retrieved_utc": "2026-12-19T07:59:55.536095+00:00",
+    "retrieved_utc": "2026-12-19T10:07:02.642139+00:00",
     "source": "NOAA GFS 0.25 degree",
     "forecasts": [],
     "errors": [
