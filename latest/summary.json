@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "workflow_run_id": "52302100099",
-  "published_utc": "2026-12-28T13:15:34.431352+00:00",
+  "workflow_run_id": "52311886727",
+  "published_utc": "2026-12-28T14:13:05.638769+00:00",
   "dust": [
     {
       "model": "median",
@@ -861,7 +861,7 @@
   ],
   "dust_collection_error": null,
   "bsc_products": {
-    "retrieved_utc": "2026-12-28T13:13:03.283828+00:00",
+    "retrieved_utc": "2026-12-28T14:10:32.192830+00:00",
     "provider": "WMO Barcelona Dust Regional Center and SDS-WAS NAMEE partners",
     "documentation": "https://dust.aemet.es/products/user-guide",
     "median_dod": [
@@ -1731,7 +1731,7 @@
     "monarch_note": "MONARCH public point-profile charts are collected separately by bsc_profiles.py; map canvas is not a classified GeoJSON layer."
   },
   "bsc_profiles": {
-    "retrieved_utc": "2026-12-28T13:13:16.883760+00:00",
+    "retrieved_utc": "2026-12-28T14:10:46.006402+00:00",
     "provider": "WMO Barcelona Dust Regional Center and SDS-WAS NAMEE partners",
     "model": "MONARCH",
     "unit": "ug/m3",
@@ -2629,7 +2629,7 @@
     }
   ],
   "gfs": {
-    "retrieved_utc": "2026-12-28T13:13:36.042101+00:00",
+    "retrieved_utc": "2026-12-28T14:11:04.873909+00:00",
     "source": "NOAA GFS 0.25 degree",
     "forecasts": [
       {
