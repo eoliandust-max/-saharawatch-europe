@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "workflow_run_id": "52732367462",
-  "published_utc": "2026-12-30T10:42:33.285299+00:00",
+  "workflow_run_id": "52744677397",
+  "published_utc": "2026-12-30T11:59:23.917230+00:00",
   "dust": [
     {
       "model": "median",
@@ -11,18 +11,18 @@
       "height_m": null,
       "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&step=00",
       "displayed_variable": "Dust Optical Depth (550nm)",
-      "valid_utc": "2026-12-29T00:00:00+00:00",
-      "nominal_base_utc": "2026-12-29T00:00:00+00:00",
+      "valid_utc": "2026-12-30T00:00:00+00:00",
+      "nominal_base_utc": "2026-12-30T00:00:00+00:00",
       "valid_time": "verified_dashboard_label",
-      "displayed_validity": "Valid: 00h 29 Dec 2026 (H+00)",
-      "file_date": "20261229",
+      "displayed_validity": "Valid: 00h 30 Dec 2026 (H+00)",
+      "file_date": "20261230",
       "layer_requests": [
         {
-          "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261229/00_20261229_OD550_DUST.geojson",
+          "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261230/00_20261230_OD550_DUST.geojson",
           "status": 200
         }
       ],
-      "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261229/00_20261229_OD550_DUST.geojson",
+      "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261230/00_20261230_OD550_DUST.geojson",
       "http_status": 200,
       "file_step_index": 0,
       "feature_count": 9,
@@ -219,20 +219,20 @@
       "lead_hours": 24,
       "unit": "dimensionless",
       "height_m": null,
-      "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&date=20261229&view=light&layer=countries&step=24",
+      "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&date=20261230&view=light&layer=countries&step=24",
       "displayed_variable": "Dust Optical Depth (550nm)",
-      "valid_utc": "2026-12-30T00:00:00+00:00",
-      "nominal_base_utc": "2026-12-29T00:00:00+00:00",
+      "valid_utc": "2026-12-31T00:00:00+00:00",
+      "nominal_base_utc": "2026-12-30T00:00:00+00:00",
       "valid_time": "verified_dashboard_label",
-      "displayed_validity": "Valid: 00h 30 Dec 2026 (H+24)",
-      "file_date": "20261229",
+      "displayed_validity": "Valid: 00h 31 Dec 2026 (H+24)",
+      "file_date": "20261230",
       "layer_requests": [
         {
-          "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261229/08_20261229_OD550_DUST.geojson",
+          "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261230/08_20261230_OD550_DUST.geojson",
           "status": 200
         }
       ],
-      "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261229/08_20261229_OD550_DUST.geojson",
+      "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261230/08_20261230_OD550_DUST.geojson",
       "http_status": 200,
       "file_step_index": 8,
       "feature_count": 9,
@@ -429,29 +429,30 @@
       "lead_hours": 48,
       "unit": "dimensionless",
       "height_m": null,
-      "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&date=20261229&view=light&layer=countries&step=48",
+      "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&date=20261230&view=light&layer=countries&step=48",
       "displayed_variable": "Dust Optical Depth (550nm)",
-      "valid_utc": "2026-12-31T00:00:00+00:00",
-      "nominal_base_utc": "2026-12-29T00:00:00+00:00",
+      "valid_utc": "2027-01-01T00:00:00+00:00",
+      "nominal_base_utc": "2026-12-30T00:00:00+00:00",
       "valid_time": "verified_dashboard_label",
-      "displayed_validity": "Valid: 00h 31 Dec 2026 (H+48)",
-      "file_date": "20261229",
+      "displayed_validity": "Valid: 00h 01 Jan 2027 (H+48)",
+      "file_date": "20261230",
       "layer_requests": [
         {
-          "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261229/16_20261229_OD550_DUST.geojson",
+          "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261230/16_20261230_OD550_DUST.geojson",
           "status": 200
         }
       ],
-      "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261229/16_20261229_OD550_DUST.geojson",
+      "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261230/16_20261230_OD550_DUST.geojson",
       "http_status": 200,
       "file_step_index": 16,
       "feature_count": 9,
-      "nonmissing_feature_count": 4,
+      "nonmissing_feature_count": 5,
       "class_values": [
         0.05,
         0.15000000000000002,
         0.30000000000000004,
-        0.6000000000000001
+        0.6000000000000001,
+        1.0
       ],
       "regions": {
         "Hungary vicinity": {
@@ -554,7 +555,8 @@
           "intersecting_class_values": [
             0.05,
             0.15000000000000002,
-            0.30000000000000004
+            0.30000000000000004,
+            0.6000000000000001
           ],
           "intersecting_class_ranges": [
             {
@@ -568,6 +570,10 @@
             {
               "lower": 0.2,
               "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.8
             }
           ],
           "coverage": "intersections_exist"
@@ -639,20 +645,20 @@
       "lead_hours": 72,
       "unit": "dimensionless",
       "height_m": null,
-      "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&date=20261229&view=light&layer=countries&step=72",
+      "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&date=20261230&view=light&layer=countries&step=72",
       "displayed_variable": "Dust Optical Depth (550nm)",
-      "valid_utc": "2027-01-01T00:00:00+00:00",
-      "nominal_base_utc": "2026-12-29T00:00:00+00:00",
+      "valid_utc": "2027-01-02T00:00:00+00:00",
+      "nominal_base_utc": "2026-12-30T00:00:00+00:00",
       "valid_time": "verified_dashboard_label",
-      "displayed_validity": "Valid: 00h 01 Jan 2027 (H+72)",
-      "file_date": "20261229",
+      "displayed_validity": "Valid: 00h 02 Jan 2027 (H+72)",
+      "file_date": "20261230",
       "layer_requests": [
         {
-          "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261229/24_20261229_OD550_DUST.geojson",
+          "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261230/24_20261230_OD550_DUST.geojson",
           "status": 200
         }
       ],
-      "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261229/24_20261229_OD550_DUST.geojson",
+      "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261230/24_20261230_OD550_DUST.geojson",
       "http_status": 200,
       "file_step_index": 24,
       "feature_count": 9,
@@ -846,7 +852,7 @@
   ],
   "dust_collection_error": null,
   "bsc_products": {
-    "retrieved_utc": "2026-12-30T10:38:36.431957+00:00",
+    "retrieved_utc": "2026-12-30T11:56:20.587275+00:00",
     "provider": "WMO Barcelona Dust Regional Center and SDS-WAS NAMEE partners",
     "documentation": "https://dust.aemet.es/products/user-guide",
     "median_dod": [
@@ -858,18 +864,18 @@
         "height_m": null,
         "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&step=00",
         "displayed_variable": "Dust Optical Depth (550nm)",
-        "valid_utc": "2026-12-29T00:00:00+00:00",
-        "nominal_base_utc": "2026-12-29T00:00:00+00:00",
+        "valid_utc": "2026-12-30T00:00:00+00:00",
+        "nominal_base_utc": "2026-12-30T00:00:00+00:00",
         "valid_time": "verified_dashboard_label",
-        "displayed_validity": "Valid: 00h 29 Dec 2026 (H+00)",
-        "file_date": "20261229",
+        "displayed_validity": "Valid: 00h 30 Dec 2026 (H+00)",
+        "file_date": "20261230",
         "layer_requests": [
           {
-            "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261229/00_20261229_OD550_DUST.geojson",
+            "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261230/00_20261230_OD550_DUST.geojson",
             "status": 200
           }
         ],
-        "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261229/00_20261229_OD550_DUST.geojson",
+        "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261230/00_20261230_OD550_DUST.geojson",
         "http_status": 200,
         "file_step_index": 0,
         "feature_count": 9,
@@ -1066,20 +1072,20 @@
         "lead_hours": 24,
         "unit": "dimensionless",
         "height_m": null,
-        "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&date=20261229&view=light&layer=countries&step=24",
+        "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&date=20261230&view=light&layer=countries&step=24",
         "displayed_variable": "Dust Optical Depth (550nm)",
-        "valid_utc": "2026-12-30T00:00:00+00:00",
-        "nominal_base_utc": "2026-12-29T00:00:00+00:00",
+        "valid_utc": "2026-12-31T00:00:00+00:00",
+        "nominal_base_utc": "2026-12-30T00:00:00+00:00",
         "valid_time": "verified_dashboard_label",
-        "displayed_validity": "Valid: 00h 30 Dec 2026 (H+24)",
-        "file_date": "20261229",
+        "displayed_validity": "Valid: 00h 31 Dec 2026 (H+24)",
+        "file_date": "20261230",
         "layer_requests": [
           {
-            "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261229/08_20261229_OD550_DUST.geojson",
+            "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261230/08_20261230_OD550_DUST.geojson",
             "status": 200
           }
         ],
-        "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261229/08_20261229_OD550_DUST.geojson",
+        "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261230/08_20261230_OD550_DUST.geojson",
         "http_status": 200,
         "file_step_index": 8,
         "feature_count": 9,
@@ -1276,29 +1282,30 @@
         "lead_hours": 48,
         "unit": "dimensionless",
         "height_m": null,
-        "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&date=20261229&view=light&layer=countries&step=48",
+        "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&date=20261230&view=light&layer=countries&step=48",
         "displayed_variable": "Dust Optical Depth (550nm)",
-        "valid_utc": "2026-12-31T00:00:00+00:00",
-        "nominal_base_utc": "2026-12-29T00:00:00+00:00",
+        "valid_utc": "2027-01-01T00:00:00+00:00",
+        "nominal_base_utc": "2026-12-30T00:00:00+00:00",
         "valid_time": "verified_dashboard_label",
-        "displayed_validity": "Valid: 00h 31 Dec 2026 (H+48)",
-        "file_date": "20261229",
+        "displayed_validity": "Valid: 00h 01 Jan 2027 (H+48)",
+        "file_date": "20261230",
         "layer_requests": [
           {
-            "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261229/16_20261229_OD550_DUST.geojson",
+            "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261230/16_20261230_OD550_DUST.geojson",
             "status": 200
           }
         ],
-        "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261229/16_20261229_OD550_DUST.geojson",
+        "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261230/16_20261230_OD550_DUST.geojson",
         "http_status": 200,
         "file_step_index": 16,
         "feature_count": 9,
-        "nonmissing_feature_count": 4,
+        "nonmissing_feature_count": 5,
         "class_values": [
           0.05,
           0.15000000000000002,
           0.30000000000000004,
-          0.6000000000000001
+          0.6000000000000001,
+          1.0
         ],
         "regions": {
           "Hungary vicinity": {
@@ -1401,7 +1408,8 @@
             "intersecting_class_values": [
               0.05,
               0.15000000000000002,
-              0.30000000000000004
+              0.30000000000000004,
+              0.6000000000000001
             ],
             "intersecting_class_ranges": [
               {
@@ -1415,6 +1423,10 @@
               {
                 "lower": 0.2,
                 "upper": 0.4
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.8
               }
             ],
             "coverage": "intersections_exist"
@@ -1486,20 +1498,20 @@
         "lead_hours": 72,
         "unit": "dimensionless",
         "height_m": null,
-        "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&date=20261229&view=light&layer=countries&step=72",
+        "dashboard_url": "https://dust.aemet.es/daily_dashboard/?tab=forecast&var=aod&model=median&date=20261230&view=light&layer=countries&step=72",
         "displayed_variable": "Dust Optical Depth (550nm)",
-        "valid_utc": "2027-01-01T00:00:00+00:00",
-        "nominal_base_utc": "2026-12-29T00:00:00+00:00",
+        "valid_utc": "2027-01-02T00:00:00+00:00",
+        "nominal_base_utc": "2026-12-30T00:00:00+00:00",
         "valid_time": "verified_dashboard_label",
-        "displayed_validity": "Valid: 00h 01 Jan 2027 (H+72)",
-        "file_date": "20261229",
+        "displayed_validity": "Valid: 00h 02 Jan 2027 (H+72)",
+        "file_date": "20261230",
         "layer_requests": [
           {
-            "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261229/24_20261229_OD550_DUST.geojson",
+            "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261230/24_20261230_OD550_DUST.geojson",
             "status": 200
           }
         ],
-        "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261229/24_20261229_OD550_DUST.geojson",
+        "url": "https://dust.aemet.es/daily_dashboard/assets/geojsons/median/geojson/20261230/24_20261230_OD550_DUST.geojson",
         "http_status": 200,
         "file_step_index": 24,
         "feature_count": 9,
@@ -1697,11 +1709,11 @@
     "method": "Public dashboard rendered labels paired with captured dashboard GeoJSON responses; no numerical model files or credentials.",
     "height_reference": "Dashboard labels in meters; MSL/AGL not explicitly established in the inspected guide. Surface is distinct from elevated levels.",
     "time_note": "Displayed H+xx is the dashboard forecast step. Nominal base is derived from the displayed valid time minus lead, not individual contributing model initialization. MULTI-MODEL is updated multiple times a day. MONARCH H+00 AOD/surface concentration may use the previous-day analysis per BDRC guide.",
-    "selected_date": "20261229",
+    "selected_date": "20261230",
     "monarch_note": "MONARCH public point-profile charts are collected separately by bsc_profiles.py; map canvas is not a classified GeoJSON layer."
   },
   "bsc_profiles": {
-    "retrieved_utc": "2026-12-30T10:38:53.799444+00:00",
+    "retrieved_utc": "2026-12-30T11:56:35.632322+00:00",
     "provider": "WMO Barcelona Dust Regional Center and SDS-WAS NAMEE partners",
     "model": "MONARCH",
     "unit": "ug/m3",
@@ -1711,13 +1723,13 @@
         "requested_lat": 47.5,
         "requested_lon": 19.04,
         "data_verified": false,
-        "error": "Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"EXPLORE VERTICAL PROFILES\") to be visible\n"
+        "error": "Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#monarch-levels-slider-container\") to be visible\n    39 × locator resolved to hidden <div class=\"levels-slider-container\" id=\"monarch-levels-slider-container\">…</div>\n"
       },
       "Kaposvar": {
         "requested_lat": 46.36,
         "requested_lon": 17.79,
         "data_verified": false,
-        "error": "Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"EXPLORE VERTICAL PROFILES\") to be visible\n"
+        "error": "Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#monarch-levels-slider-container\") to be visible\n    39 × locator resolved to hidden <div class=\"levels-slider-container\" id=\"monarch-levels-slider-container\">…</div>\n"
       }
     },
     "errors": [],
@@ -1743,7 +1755,7 @@
       "url": "https://mobil.met.hu/",
       "status": 200,
       "chart_verified": false,
-      "visible_text_unverified_time": "HungaroMet Magyar Meteorológiai Szolgáltató Nonprofit Zrt.\n\nAktuális időjárás\nBudapest\nerősen felhős\n\t\n6°C\n\t\nDebrecen\nerősen felhős\n\t\n6°C\n\t\nGyőr\n-\n\t\n4°C\n\t\nMiskolc\nerősen fátyolfelhős\n\t\n9°C\n\t\nPécs\nerősen felhős\n\t\n6°C\n\t\nSzeged\nerősen felhős\n\t\n4°C\n\t\nTovábbi települések\nOrszágos előrejelzés\n2026.12.30.\n\t\n-3, +4°C\n\t\n\n\nSzerda\n\t\n5, 12°C\n2026.12.31.\n\t\n-1, 8°C\n\t\n\n\nCsütörtök\n\t\n5, 15°C\n2027.01.01.\n\t\n-1, 7°C\n\t\n\n\nPéntek\n\t\n7, 11°C\n2027.01.02.\n\t\n-5, 5°C\n\t\n\n\nSzombat\n\t\n3, 13°C\n2027.01.03.\n\t\n-3, 5°C\n\t\n\n\nVasárnap\n\t\n1, 9°C\n2027.01.04.\n\t\n-2, 5°C\n\t\n\n\nHétfő\n\t\n1, 7°C\n2027.01.05.\n\t\n-6, +2°C\n\t\n\n\nKedd\n\t\n-1, +4°C\nRiasztás\n    \nFigyelmeztető előrejelzés\nFigyelmeztetés szerdára\nFigyelmeztetés csütörtökre\nFigyelmeztetés péntekre\nFigyelmeztetés szombatra\nLinkek\nRadar\nMűhold\nÉgképek\nNapijelentés\nMET-ÉSZ adatok\nMET-ÉSZ bejelentkezés\nOrvosmeteorológia\nTavi viharjelzés\nVízhőmérsékletek\nBalatoni időjárás\nTisza-tavi időjárás\nVelencei-tavi időjárás\nUV sugárzás\nHójelentés\nRSS csatornák\nElérhetőségek\nTeljes oldal\n\nCopyright © 2026\nHungaroMet Magyar Meteorológiai Szolgáltató Nonprofit Zrt.\nAll Rights Reserved.\n\nAdatvédelmi tájékoztató\nA jobb felhasználói élmény érdekében weboldalunkon sütiket használunk.\nElfogadomAdatvédelmi nyilatkozat\nx"
+      "visible_text_unverified_time": "HungaroMet Magyar Meteorológiai Szolgáltató Nonprofit Zrt.\n\nAktuális időjárás\nBudapest\nerősen felhős\n\t\n7°C\n\t\nDebrecen\nerősen felhős\n\t\n7°C\n\t\nGyőr\n-\n\t\n5°C\n\t\nMiskolc\nerősen fátyolfelhős\n\t\n7°C\n\t\nPécs\nerősen felhős\n\t\n8°C\n\t\nSzeged\nerősen felhős\n\t\n5°C\n\t\nTovábbi települések\nOrszágos előrejelzés\n2026.12.30.\n\t\n-4, +6°C\n\t\n\n\nSzerda\n\t\n5, 12°C\n2026.12.31.\n\t\n-1, 8°C\n\t\n\n\nCsütörtök\n\t\n5, 15°C\n2027.01.01.\n\t\n-1, 7°C\n\t\n\n\nPéntek\n\t\n7, 12°C\n2027.01.02.\n\t\n-2, 5°C\n\t\n\n\nSzombat\n\t\n4, 14°C\n2027.01.03.\n\t\n-1, 7°C\n\t\n\n\nVasárnap\n\t\n1, 10°C\n2027.01.04.\n\t\n-2, 5°C\n\t\n\n\nHétfő\n\t\n1, 7°C\n2027.01.05.\n\t\n-4, +2°C\n\t\n\n\nKedd\n\t\n-1, +4°C\n2027.01.06.\n\t\n-6, +2°C\n\t\n\n\nSzerda\n\t\n1, 7°C\nRiasztás\n    \nFigyelmeztető előrejelzés\nFigyelmeztetés szerdára\nFigyelmeztetés csütörtökre\nFigyelmeztetés péntekre\nFigyelmeztetés szombatra\nLinkek\nRadar\nMűhold\nÉgképek\nNapijelentés\nMET-ÉSZ adatok\nMET-ÉSZ bejelentkezés\nOrvosmeteorológia\nTavi viharjelzés\nVízhőmérsékletek\nBalatoni időjárás\nTisza-tavi időjárás\nVelencei-tavi időjárás\nUV sugárzás\nHójelentés\nRSS csatornák\nElérhetőségek\nTeljes oldal\n\nCopyright © 2026\nHungaroMet Magyar Meteorológiai Szolgáltató Nonprofit Zrt.\nAll Rights Reserved.\n\nAdatvédelmi tájékoztató\nA jobb felhasználói élmény érdekében weboldalunkon sütiket használunk.\nElfogadomAdatvédelmi nyilatkozat\nx"
     },
     {
       "source": "ECMWF",
@@ -1765,7 +1777,7 @@
     }
   ],
   "gfs": {
-    "retrieved_utc": "2026-12-30T10:39:44.392575+00:00",
+    "retrieved_utc": "2026-12-30T11:57:19.592916+00:00",
     "source": "NOAA GFS 0.25 degree",
     "forecasts": [
       {
