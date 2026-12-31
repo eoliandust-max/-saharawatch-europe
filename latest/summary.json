@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "workflow_run_id": "52963859838",
-  "published_utc": "2026-12-31T12:26:41.678098+00:00",
+  "workflow_run_id": "52969248943",
+  "published_utc": "2026-12-31T13:05:38.725283+00:00",
   "dust": [
     {
       "model": "median",
@@ -846,7 +846,7 @@
   ],
   "dust_collection_error": null,
   "bsc_products": {
-    "retrieved_utc": "2026-12-31T12:23:55.787016+00:00",
+    "retrieved_utc": "2026-12-31T13:02:43.667308+00:00",
     "provider": "WMO Barcelona Dust Regional Center and SDS-WAS NAMEE partners",
     "documentation": "https://dust.aemet.es/products/user-guide",
     "median_dod": [
@@ -1701,7 +1701,7 @@
     "monarch_note": "MONARCH public point-profile charts are collected separately by bsc_profiles.py; map canvas is not a classified GeoJSON layer."
   },
   "bsc_profiles": {
-    "retrieved_utc": "2026-12-31T12:24:09.330112+00:00",
+    "retrieved_utc": "2026-12-31T13:02:57.261308+00:00",
     "provider": "WMO Barcelona Dust Regional Center and SDS-WAS NAMEE partners",
     "model": "MONARCH",
     "unit": "ug/m3",
@@ -1711,7 +1711,7 @@
         "requested_lat": 47.5,
         "requested_lon": 19.04,
         "data_verified": false,
-        "error": "Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#monarch-levels-slider-container\") to be visible\n    39 × locator resolved to hidden <div class=\"levels-slider-container\" id=\"monarch-levels-slider-container\">…</div>\n"
+        "error": "Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#monarch-levels-slider-container\") to be visible\n    38 × locator resolved to hidden <div class=\"levels-slider-container\" id=\"monarch-levels-slider-container\">…</div>\n"
       },
       "Kaposvar": {
         "requested_lat": 46.36,
@@ -1765,7 +1765,7 @@
     }
   ],
   "gfs": {
-    "retrieved_utc": "2026-12-31T12:24:52.857064+00:00",
+    "retrieved_utc": "2026-12-31T13:03:41.524949+00:00",
     "source": "NOAA GFS 0.25 degree",
     "forecasts": [
       {
