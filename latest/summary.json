@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "workflow_run_id": "53141073194",
-  "published_utc": "2027-01-01T12:56:09.442861+00:00",
+  "workflow_run_id": "53145988290",
+  "published_utc": "2027-01-01T13:40:17.852129+00:00",
   "dust": [
     {
       "model": "median",
@@ -862,7 +862,7 @@
   ],
   "dust_collection_error": null,
   "bsc_products": {
-    "retrieved_utc": "2027-01-01T12:53:13.487126+00:00",
+    "retrieved_utc": "2027-01-01T13:37:35.936225+00:00",
     "provider": "WMO Barcelona Dust Regional Center and SDS-WAS NAMEE partners",
     "documentation": "https://dust.aemet.es/products/user-guide",
     "median_dod": [
@@ -1733,7 +1733,7 @@
     "monarch_note": "MONARCH public point-profile charts are collected separately by bsc_profiles.py; map canvas is not a classified GeoJSON layer."
   },
   "bsc_profiles": {
-    "retrieved_utc": "2027-01-01T12:53:29.727410+00:00",
+    "retrieved_utc": "2027-01-01T13:37:49.473282+00:00",
     "provider": "WMO Barcelona Dust Regional Center and SDS-WAS NAMEE partners",
     "model": "MONARCH",
     "unit": "ug/m3",
@@ -1743,13 +1743,13 @@
         "requested_lat": 47.5,
         "requested_lon": 19.04,
         "data_verified": false,
-        "error": "Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#monarch-levels-slider-container\") to be visible\n    37 × locator resolved to hidden <div class=\"levels-slider-container\" id=\"monarch-levels-slider-container\">…</div>\n"
+        "error": "Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#monarch-levels-slider-container\") to be visible\n    38 × locator resolved to hidden <div class=\"levels-slider-container\" id=\"monarch-levels-slider-container\">…</div>\n"
       },
       "Kaposvar": {
         "requested_lat": 46.36,
         "requested_lon": 17.79,
         "data_verified": false,
-        "error": "Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#monarch-levels-slider-container\") to be visible\n    38 × locator resolved to hidden <div class=\"levels-slider-container\" id=\"monarch-levels-slider-container\">…</div>\n"
+        "error": "Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#monarch-levels-slider-container\") to be visible\n    39 × locator resolved to hidden <div class=\"levels-slider-container\" id=\"monarch-levels-slider-container\">…</div>\n"
       }
     },
     "errors": [],
@@ -1775,7 +1775,7 @@
       "url": "https://mobil.met.hu/",
       "status": 200,
       "chart_verified": false,
-      "visible_text_unverified_time": "HungaroMet Magyar Meteorológiai Szolgáltató Nonprofit Zrt.\n\nFigyelmeztető előrejelzés\nFigyelmeztetés péntekre\nFigyelmeztetés szombatra\nFigyelmeztetés vasárnapra\nFigyelmeztetés hétfőre\nAktuális időjárás\nBudapest\nderült\n\t\n8°C\n\t\nDebrecen\nközepesen felhős\n\t\n7°C\n\t\nGyőr\n-\n\t\n8°C\n\t\nMiskolc\nderült\n\t\n9°C\n\t\nPécs\nderült\n\t\n7°C\n\t\nSzeged\nközepesen felhős\n\t\n10°C\n\t\nTovábbi települések\nOrszágos előrejelzés\n2027.01.01.\n\t\n1, 6°C\n\t\n\n\nPéntek\n\t\n5, 11°C\n2027.01.02.\n\t\n-3, 7°C\n\t\n\n\nSzombat\n\t\n5, 11°C\n2027.01.03.\n\t\n-1, 7°C\n\t\n\n\nVasárnap\n\t\n2, 8°C\n2027.01.04.\n\t\n-2, 3°C\n\t\n\n\nHétfő\n\t\n0, 4°C\n2027.01.05.\n\t\n-3, +2°C\n\t\n\n\nKedd\n\t\n-1, +4°C\n2027.01.06.\n\t\n-10, 0°C\n\t\n\n\nSzerda\n\t\n-1, 5°C\n2027.01.07.\n\t\n-10, 0°C\n\t\n\n\nCsütörtök\n\t\n-2, 6°C\n2027.01.08.\n\t\n-4, +1°C\n\t\n\n\nPéntek\n\t\n-1, +4°C\nRiasztás\n    \nLinkek\nRadar\nMűhold\nÉgképek\nNapijelentés\nMET-ÉSZ adatok\nMET-ÉSZ bejelentkezés\nOrvosmeteorológia\nTavi viharjelzés\nVízhőmérsékletek\nBalatoni időjárás\nTisza-tavi időjárás\nVelencei-tavi időjárás\nUV sugárzás\nHójelentés\nRSS csatornák\nElérhetőségek\nTeljes oldal\n\nCopyright © 2027\nHungaroMet Magyar Meteorológiai Szolgáltató Nonprofit Zrt.\nAll Rights Reserved.\n\nAdatvédelmi tájékoztató\nA jobb felhasználói élmény érdekében weboldalunkon sütiket használunk.\nElfogadomAdatvédelmi nyilatkozat\nx"
+      "visible_text_unverified_time": "HungaroMet Magyar Meteorológiai Szolgáltató Nonprofit Zrt.\n\nFigyelmeztető előrejelzés\nFigyelmeztetés péntekre\nFigyelmeztetés szombatra\nFigyelmeztetés vasárnapra\nFigyelmeztetés hétfőre\nAktuális időjárás\nBudapest\nderült\n\t\n9°C\n\t\nDebrecen\nkissé felhős\n\t\n8°C\n\t\nGyőr\n-\n\t\n8°C\n\t\nMiskolc\nderült\n\t\n8°C\n\t\nPécs\n-\n\t\n8°C\n\t\nSzeged\nerősen felhős\n\t\n10°C\n\t\nTovábbi települések\nOrszágos előrejelzés\n2027.01.01.\n\t\n1, 6°C\n\t\n\n\nPéntek\n\t\n5, 11°C\n2027.01.02.\n\t\n-3, 7°C\n\t\n\n\nSzombat\n\t\n5, 11°C\n2027.01.03.\n\t\n-1, 7°C\n\t\n\n\nVasárnap\n\t\n2, 8°C\n2027.01.04.\n\t\n-2, 3°C\n\t\n\n\nHétfő\n\t\n0, 4°C\n2027.01.05.\n\t\n-3, +2°C\n\t\n\n\nKedd\n\t\n-1, +4°C\n2027.01.06.\n\t\n-10, 0°C\n\t\n\n\nSzerda\n\t\n-1, 5°C\n2027.01.07.\n\t\n-10, 0°C\n\t\n\n\nCsütörtök\n\t\n-2, 6°C\n2027.01.08.\n\t\n-4, +1°C\n\t\n\n\nPéntek\n\t\n-1, +4°C\nRiasztás\n    \nLinkek\nRadar\nMűhold\nÉgképek\nNapijelentés\nMET-ÉSZ adatok\nMET-ÉSZ bejelentkezés\nOrvosmeteorológia\nTavi viharjelzés\nVízhőmérsékletek\nBalatoni időjárás\nTisza-tavi időjárás\nVelencei-tavi időjárás\nUV sugárzás\nHójelentés\nRSS csatornák\nElérhetőségek\nTeljes oldal\n\nCopyright © 2027\nHungaroMet Magyar Meteorológiai Szolgáltató Nonprofit Zrt.\nAll Rights Reserved.\n\nAdatvédelmi tájékoztató\nA jobb felhasználói élmény érdekében weboldalunkon sütiket használunk.\nElfogadomAdatvédelmi nyilatkozat\nx"
     },
     {
       "source": "ECMWF",
@@ -1797,7 +1797,7 @@
     }
   ],
   "gfs": {
-    "retrieved_utc": "2027-01-01T12:54:14.168576+00:00",
+    "retrieved_utc": "2027-01-01T13:38:34.008633+00:00",
     "source": "NOAA GFS 0.25 degree",
     "forecasts": [
       {
